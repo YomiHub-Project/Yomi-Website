@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi"
+  data-title-vi="Quyền Riêng Tư – Yomi-Game Mod Launcher"
+  data-title-en="Privacy Policy – Yomi-Game Mod Launcher"
+  data-desc-vi="Chính sách quyền riêng tư của Yomi-Game Mod Launcher: không thu thập dữ liệu, khóa API lưu mã hóa DPAPI cục bộ, chỉ kết nối GitHub và trang mod khi người dùng thao tác."
+  data-desc-en="Privacy Policy for Yomi-Game Mod Launcher: zero telemetry, DPAPI-encrypted local API keys, and network requests made only to GitHub or mod sites upon user action.">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quyền Riêng Tư – Yomi-Game Mod Launcher</title>
+  <meta name="description" content="Chính sách quyền riêng tư của Yomi-Game Mod Launcher: không thu thập dữ liệu, khóa API lưu mã hóa DPAPI cục bộ, chỉ kết nối GitHub và trang mod khi người dùng thao tác.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/privacy.html">
+  <link rel="stylesheet" href="assets/gm.css">
+  <script src="assets/gm.js"></script>
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img class="logo-img" src="assets/logo.png" alt="Yomi-Game Mod Launcher" width="34" height="34">
+      <span>Yomi-Game Mod Launcher</span>
+    </a>
+    <nav class="site-nav" aria-label="Trang / Pages">
+      <a href="index.html"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html" aria-current="page"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="../projects/"><span class="vi-only">Hệ sinh thái</span><span class="en-only">Yomi-Project</span></a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="lang-toggle" onclick="toggleLanguage()"><span class="vi-only">English</span><span class="en-only">Tiếng Việt</span></button>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode" class="btn-github">GitHub</a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="narrow">
+    <div class="policy-container">
+      <h1>
+        <span class="vi-only">Chính Sách Quyền Riêng Tư</span>
+        <span class="en-only">Privacy Policy</span>
+      </h1>
+      <div class="policy-meta">
+        <span class="vi-only">Áp dụng cho <strong>Yomi-Game Mod Launcher</strong> · Cập nhật: Tháng 11/2026</span>
+        <span class="en-only">Applicable to <strong>Yomi-Game Mod Launcher</strong> · Updated: November 2026</span>
+      </div>
+
+      <div class="warn">
+        <span class="vi-only">🛡️ <strong>Cam kết cốt lõi:</strong> Yomi-Game Mod Launcher không có máy chủ thu thập dữ liệu, không quảng cáo, không theo dõi hành vi (telemetry). Mọi thiết lập, nhật ký và khóa API đều nằm cục bộ trên máy của bạn.</span>
+        <span class="en-only">🛡️ <strong>Core Principle:</strong> Yomi-Game Mod Launcher operates no data-collection servers, serves no ads, and includes zero telemetry. All settings, logs, and API keys stay locally on your device.</span>
+      </div>
+
+      <section class="policy-section">
+        <h2>
+          <span class="vi-only">1. Không thu thập dữ liệu &amp; Không tài khoản</span>
+          <span class="en-only">1. Zero Data Collection &amp; No Account Required</span>
+        </h2>
+        <p>
+          <span class="vi-only">Ứng dụng không yêu cầu đăng ký tài khoản và không gửi bất kỳ thông tin nhận dạng cá nhân, cấu hình phần cứng hay danh sách game/mod bạn đang dùng về cho tác giả. Toàn bộ hoạt động quản lý mod (quét thư mục, bật/tắt mod, chỉnh phím skin trong INI, giải nén, lưu preset) được xử lý hoàn toàn cục bộ trên thiết bị.</span>
+          <span class="en-only">The launcher requires no account or sign-in and never sends personal identifiers, hardware telemetry, or your installed game/mod lists back to the maintainers. All mod management (scanning, toggling, INI skin editing, archive extraction, presets) runs locally on your machine.</span>
+        </p>
+      </section>
+
+      <section class="policy-section">
+        <h2>
+          <span class="vi-only">2. Lưu trữ cục bộ &amp; Mã hóa khóa API bằng DPAPI</span>
+          <span class="en-only">2. Local Storage &amp; DPAPI-Encrypted API Keys</span>
+        </h2>
+        <p>
+          <span class="vi-only">Cấu hình ứng dụng (<code>config.ini</code>), extension, gói importer, mod, preset và nhật ký lỗi chỉ lưu trên máy tại <code>%LOCALAPPDATA%\YomiGameModLauncher</code> (bản cài đặt), <code>Data\</code> (bản Portable), hoặc thư mục lưu trữ do bạn tự chọn.</span>
+          <span class="en-only">Application settings (<code>config.ini</code>), extensions, importers, mods, presets, and diagnostic logs are stored strictly locally in <code>%LOCALAPPDATA%\YomiGameModLauncher</code> (installed), <code>Data\</code> (Portable), or your custom storage folder.</span>
+        </p>
+        <ul>
+          <li>
+            <span class="vi-only"><strong>Khóa API cá nhân (Nexus Mods / CurseForge)</strong>: khi bạn tự nhập khóa API để tìm kiếm hoặc tải mod, khóa được mã hóa cục bộ bằng <strong>Windows DPAPI</strong> (<code>CryptProtectData</code>) gắn với tài khoản Windows của bạn, không lưu dạng văn bản thuần và không bao giờ được gửi đi đâu ngoài máy chủ API chính thức tương ứng khi bạn thực hiện tìm/tải mod.</span>
+            <span class="en-only"><strong>Personal API Keys (Nexus Mods / CurseForge)</strong>: if you enter an API key for searching or downloading mods, it is encrypted locally via <strong>Windows DPAPI</strong> (<code>CryptProtectData</code>) bound to your Windows user account — never stored in plaintext and only sent to the respective official API when you request a search or download.</span>
+          </li>
+          <li>
+            <span class="vi-only"><strong>Nhật ký ứng dụng</strong>: ghi cục bộ trong <code>Logs\</code> để giúp bạn tự kiểm tra lỗi treo/giải nén; ứng dụng không bao giờ tự động tải nhật ký hay crash dump lên mạng.</span>
+            <span class="en-only"><strong>Diagnostic Logs</strong>: written locally to <code>Logs\</code> so you can inspect hang/extraction errors; logs and crash dumps are never uploaded automatically.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>
+          <span class="vi-only">3. Khi nào ứng dụng kết nối Internet?</span>
+          <span class="en-only">3. When Does the App Connect to the Internet?</span>
+        </h2>
+        <p>
+          <span class="vi-only">Ứng dụng chỉ tạo kết nối HTTPS khi bạn chủ động thao tác hoặc bật tùy chọn kiểm tra cập nhật tự động:</span>
+          <span class="en-only">Network connections are made only when you trigger an action or enable optional startup update checks:</span>
+        </p>
+        <ul>
+          <li>
+            <span class="vi-only"><strong>GitHub &amp; Kho Extension</strong>: kiểm tra/tải bản cập nhật launcher (<code>api.github.com/repos/YomiHub-Project/Yomi-Game-Mode/releases/latest</code>), đọc danh mục extension (<code>yomihub-project.github.io/Yomi-Website/game-mod/extensions.json</code> hoặc các repo GitHub bạn tự thêm), và tải gói 3Dmigoto/XXMI từ GitHub Releases khi bạn bấm Cài đặt/Cập nhật.</span>
+            <span class="en-only"><strong>GitHub &amp; Extension Catalog</strong>: checking/downloading launcher updates (<code>api.github.com/repos/YomiHub-Project/Yomi-Game-Mode/releases/latest</code>), reading the extension catalog (<code>yomihub-project.github.io/Yomi-Website/game-mod/extensions.json</code> or custom GitHub repos you add), and fetching 3Dmigoto/XXMI packages from GitHub Releases when you click Install/Update.</span>
+          </li>
+          <li>
+            <span class="vi-only"><strong>Các nguồn tìm mod</strong>: chỉ kết nối tới GameBanana, Nexus Mods, CurseForge, Modrinth, Thunderstore, SpaceDock, ModWorkshop (hoặc mở trình duyệt tới ModDB, Steam Workshop, GTA5-Mods, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, AyakaMods) đúng lúc bạn bấm Tìm hoặc Tải mod. Chính sách quyền riêng tư của từng trang web đích sẽ áp dụng cho các truy vấn đó.</span>
+            <span class="en-only"><strong>Mod Sources</strong>: connects to GameBanana, Nexus Mods, CurseForge, Modrinth, Thunderstore, SpaceDock, ModWorkshop (or opens your browser for ModDB, Steam Workshop, GTA5-Mods, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, AyakaMods) strictly when you initiate a search or download. Each destination website's own privacy policy applies to those requests.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>
+          <span class="vi-only">4. Minh bạch mã nguồn mở</span>
+          <span class="en-only">4. Open-Source Transparency</span>
+        </h2>
+        <p>
+          <span class="vi-only">Toàn bộ mã nguồn của Yomi-Game Mod Launcher được phát hành công khai theo giấy phép <strong>GNU GPL v3.0</strong> tại <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">YomiHub-Project/Yomi-Game-Mode</a>. Bất kỳ ai cũng có thể kiểm tra mã nguồn hoặc tự biên dịch lại để xác minh các cam kết này.</span>
+          <span class="en-only">The entire source code of Yomi-Game Mod Launcher is publicly available under the <strong>GNU GPL v3.0</strong> license at <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">YomiHub-Project/Yomi-Game-Mode</a>. Anyone can audit or build from source to verify these practices.</span>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/releases">GitHub Releases</a>
+    </div>
+    <p>© 2026 Yomi-Project · Yomi-Game Mod Launcher · GNU GPL v3.0.</p>
+  </footer>
+  <button type="button" class="to-top" aria-label="Lên đầu trang / Back to top">↑</button>
+</body>
+</html>

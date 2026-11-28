@@ -55,9 +55,26 @@ Website của bộ ứng dụng văn phòng Yomi-Office Open Source nằm trong 
 - **WordPress** (mẫu *Blank*): nội dung sinh bằng `python3 tools/wp_inline_office.py` (style nội tuyến, không JS, nút English/Tiếng Việt chuyển giữa 2 bản, không liên kết về YomiHub) → `wp-export/yomi-office/`. Sửa trang GitHub ⇒ chạy lại lệnh này rồi cập nhật 8 trang WordPress.
 - 8 trang WordPress được tạo bằng cách **nhập tệp WXR** `wp-export/yomi-office/yomi-office-wordpress-import.xml` (trang cha `yomi-office` / `yomi-office-en`, mẫu *Blank*, mô tả SEO) qua WordPress.com MCP (`wpcom-content-import-*`) — trình duyệt tự động bị WordPress.com chặn bằng trang chống bot. Lần cập nhật sau: sửa nội dung từng trang (ID 9101–9104, 9111–9114) thay vì nhập lại để tránh tạo trùng.
 
+## Yomi-Game Mod Launcher
+
+Website của trình khởi chạy & quản lý mod native **Yomi-Game Mod Launcher** nằm trong thư mục [`game-mod/`](game-mod/) (song ngữ Việt/Anh ngay trong trang qua nút đổi ngôn ngữ, lưu `localStorage`, hỗ trợ `?lang=en` / `?lang=vi`).
+
+🌐 **https://yomihub-project.github.io/Yomi-Website/game-mod/**
+
+| Trang | GitHub Pages (song ngữ VI/EN) | Mô tả |
+|---|---|---|
+| Trang Chủ | [game-mod/index.html](https://yomihub-project.github.io/Yomi-Website/game-mod/index.html) | Giới thiệu Yomi-Game Mod Launcher 0.0.5 (12 game, Windows 7+ & Linux Wine/Proton, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod) |
+| Tải Về | [game-mod/download.html](https://yomihub-project.github.io/Yomi-Website/game-mod/download.html) | Tự động lấy link mới nhất từ GitHub API `releases/latest` (kèm fallback `v0.0.5`) và hướng dẫn cài chứng chỉ `Yomi-Project.cer` |
+| Hướng Dẫn & Kho Extension | [game-mod/guide.html](https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html) | Hướng dẫn sử dụng và danh sách 12 extension đọc động từ `game-mod/extensions.json` |
+| Chính Sách Quyền Riêng Tư | [game-mod/privacy.html](https://yomihub-project.github.io/Yomi-Website/game-mod/privacy.html) | Cam kết không thu thập dữ liệu, khóa API mã hóa DPAPI cục bộ |
+
+- Mã nguồn & bản cài: https://github.com/YomiHub-Project/Yomi-Game-Mode (mục **Releases**).
+- Kho Extension chính thức: `https://yomihub-project.github.io/Yomi-Website/game-mod/extensions.json` (tệp `extensions.json` và `icons/*.png` dùng cho launcher & trang Hướng Dẫn).
+- CSS/JS dùng chung: `game-mod/assets/gm.css`, `gm.js` (dùng phông `assets/fonts/` tự lưu trữ, không tải tài nguyên ngoài trừ GitHub Releases API trên `download.html` và `./extensions.json` trên `guide.html`).
+
 ## Hệ sinh thái Yomi-Project (`projects/` & `links/`)
 
-Hai trang tổng quan và danh bạ liên kết chính thức cho hệ sinh thái 3 dự án mã nguồn mở **Yomi-Project** (YomiHub, Yomi-Tử Vi Ứng Dụng / Yomi-Applied Astrology, Yomi-Office Open Source). Song ngữ Việt/Anh ngay trong trang (mặc định Tiếng Việt, lưu lựa chọn vào `localStorage`, hỗ trợ `?lang=en` / `?lang=vi`).
+Hai trang tổng quan và danh bạ liên kết chính thức cho hệ sinh thái 4 dự án mã nguồn mở **Yomi-Project** (YomiHub, Yomi-Tử Vi Ứng Dụng / Yomi-Applied Astrology, Yomi-Office Open Source, Yomi-Game Mod Launcher). Song ngữ Việt/Anh ngay trong trang (mặc định Tiếng Việt, lưu lựa chọn vào `localStorage`, hỗ trợ `?lang=en` / `?lang=vi`).
 
 🌐 **https://yomihub-project.github.io/Yomi-Website/projects/** · **https://yomihub-project.github.io/Yomi-Website/links/**
 

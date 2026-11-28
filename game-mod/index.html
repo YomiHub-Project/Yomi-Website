@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi"
+  data-title-vi="Yomi-Game Mod Launcher – Trình khởi chạy &amp; quản lý mod native"
+  data-title-en="Yomi-Game Mod Launcher – Native Mod Launcher &amp; Manager"
+  data-desc-vi="Yomi-Game Mod Launcher 0.0.5: launcher và trình quản lý mod native C++17/Win32 cho 12 game, Windows 7+ &amp; Linux Wine/Proton, Mod Menu skin, FOMOD, giải nén đa định dạng và 15 nguồn tìm mod."
+  data-desc-en="Yomi-Game Mod Launcher 0.0.5: lightweight native C++17/Win32 mod launcher and manager for 12 games on Windows 7+ and Linux Wine/Proton, with skin Mod Menu, FOMOD, multi-format extraction, and 15 mod sources.">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yomi-Game Mod Launcher – Trình khởi chạy &amp; quản lý mod native</title>
+  <meta name="description" content="Yomi-Game Mod Launcher 0.0.5: launcher và trình quản lý mod native C++17/Win32 cho 12 game, Windows 7+ &amp; Linux Wine/Proton, Mod Menu skin, FOMOD, giải nén đa định dạng và 15 nguồn tìm mod.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/">
+  <link rel="stylesheet" href="assets/gm.css">
+  <script src="assets/gm.js"></script>
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img class="logo-img" src="assets/logo.png" alt="Yomi-Game Mod Launcher" width="34" height="34">
+      <span>Yomi-Game Mod Launcher</span>
+    </a>
+    <nav class="site-nav" aria-label="Trang / Pages">
+      <a href="index.html" aria-current="page"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="../projects/"><span class="vi-only">Hệ sinh thái</span><span class="en-only">Yomi-Project</span></a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="lang-toggle" onclick="toggleLanguage()"><span class="vi-only">English</span><span class="en-only">Tiếng Việt</span></button>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode" class="btn-github">GitHub</a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="vi-only">🎮 Native C++17 / Win32 · Gọn nhẹ (~1,5 MB) · Phiên bản 0.0.5</span>
+        <span class="en-only">🎮 Pure Native C++17 / Win32 · Lightweight (~1.5 MB) · Version 0.0.5</span>
+      </div>
+
+      <h1>
+        <span class="vi-only">Quản lý mod <span class="hl">12 game</span> trong một trình khởi chạy duy nhất</span>
+        <span class="en-only">Manage mods for <span class="hl">12 games</span> in one tiny native launcher</span>
+      </h1>
+
+      <p>
+        <span class="vi-only">Yomi-Game Mod Launcher viết hoàn toàn bằng C++17 &amp; Win32 API (không cần .NET, Python hay Electron). Mỗi game hoạt động qua extension tách biệt, chỉ hỗ trợ mod hình ảnh/skin và tiện ích launcher an toàn — không cheat, không chỉnh sửa gameplay.</span>
+        <span class="en-only">Built purely in C++17 &amp; Win32 API (no .NET, Python, or Electron runtime). Each game is powered by an isolated extension, strictly focused on visual/skin mods and safe launcher tools — zero cheats, zero gameplay tampering.</span>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="download.html" class="btn-primary">
+          <span class="vi-only">⬇️ Tải Về v0.0.5</span>
+          <span class="en-only">⬇️ Download v0.0.5</span>
+        </a>
+        <a href="guide.html#kho-extension" class="btn-secondary">
+          <span class="vi-only">🧩 Kho Extension (12 Game)</span>
+          <span class="en-only">🧩 Extension Catalog (12 Games)</span>
+        </a>
+        <a href="guide.html" class="btn-secondary">
+          <span class="vi-only">📖 Hướng Dẫn Sử Dụng</span>
+          <span class="en-only">📖 User Guide</span>
+        </a>
+      </div>
+
+      <div class="platforms-bar">
+        <div class="platform-item">🪟 Windows 7 SP1 → 11 (x86 / x64 / ARM64)</div>
+        <div class="platform-item">🐧 Linux x86_64 (Wine ≥ 8 / Proton · AppImage &amp; tar.gz)</div>
+        <div class="platform-item">🛡️ <span class="vi-only">Chỉ mod hình ảnh/skin · Không cheat</span><span class="en-only">Visual/skin mods only · No cheats</span></div>
+        <div class="platform-item">📦 <span class="vi-only">Giải nén 10+ định dạng</span><span class="en-only">10+ archive formats</span></div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>
+        <span class="vi-only">Điểm nổi bật trên bản 0.0.5</span>
+        <span class="en-only">What's inside version 0.0.5</span>
+      </h2>
+      <p>
+        <span class="vi-only">Gọn nhẹ hơn nữa (không nhúng sẵn extension vào tệp exe), đồng bộ qua Kho Extension và bổ sung loạt công cụ cho modder lẫn người chơi</span>
+        <span class="en-only">Even leaner (extensions are fetched from the catalog rather than bundled in the exe), packed with new tools for both players and modders</span>
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🧩</div>
+        <h3>
+          <span class="vi-only">12 Game qua Kho Extension tách biệt</span>
+          <span class="en-only">12 Games via Isolated Extensions</span>
+        </h3>
+        <p>
+          <span class="vi-only">Hỗ trợ 7 game 3Dmigoto (Genshin Impact, Honkai Impact 3rd, Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, Arknights: Endfield, Tower of Fantasy) và 5 game mod skin/asset (Blue Archive, Punishing: Gray Raven, Aether Gazer, The Seven Deadly Sins, GTA V chế độ chơi đơn).</span>
+          <span class="en-only">Supports 7 3Dmigoto games (Genshin Impact, Honkai Impact 3rd, Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, Arknights: Endfield, Tower of Fantasy) and 5 asset/skin games (Blue Archive, Punishing: Gray Raven, Aether Gazer, The Seven Deadly Sins, GTA V Story Mode).</span>
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>
+          <span class="vi-only">Mod Menu (Skin Only) &amp; Sửa Hash</span>
+          <span class="en-only">Skin-Only Mod Menu &amp; Hash Fix</span>
+        </h3>
+        <p>
+          <span class="vi-only">Đổi phím tắt &amp; biến thể mặc định trong INI (tự sao lưu <code>.yomi.bak</code>), nạp lại mod F10, đổi preset bằng <code>Ctrl+Alt+PageDown/Up</code>, Skin Menu theo slot cho game asset, sửa hash sau khi game cập nhật và công cụ dọn mod thừa.</span>
+          <span class="en-only">Rebind skin toggle keys &amp; default variants in INI (with <code>.yomi.bak</code> backups), F10 reload, <code>Ctrl+Alt+PageDown/Up</code> preset cycling, slot-based Skin Menu for asset games, post-update hash fixer, and mod cleanup.</span>
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🪄</div>
+        <h3>
+          <span class="vi-only">Bộ cài FOMOD không chạy mã thực thi</span>
+          <span class="en-only">Safe XML-Only FOMOD Installer</span>
+        </h3>
+        <p>
+          <span class="vi-only">Tự nhận diện <code>fomod\ModuleConfig.xml</code> khi nhập gói mod, mở trình hướng dẫn chọn từng bước (<code>SelectExactlyOne</code>, <code>SelectAtMostOne</code>, <code>SelectAny</code>…) kèm ảnh xem trước. Chỉ đọc XML, không chạy mã C# nên rất an toàn.</span>
+          <span class="en-only">Detects <code>fomod\ModuleConfig.xml</code> on import and opens a step-by-step wizard (<code>SelectExactlyOne</code>, <code>SelectAtMostOne</code>, <code>SelectAny</code>…) with image previews. Reads XML only — never executes C# script installers.</span>
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <h3>
+          <span class="vi-only">Giải nén đa định dạng &amp; chống zip-slip</span>
+          <span class="en-only">Multi-Format Archive Extraction</span>
+        </h3>
+        <p>
+          <span class="vi-only">Nhận diện bằng magic bytes (không ngại đổi nhầm đuôi): <code>.zip</code>, <code>.7z</code>, <code>.rar</code>, <code>.tar</code>, <code>.gz</code>, <code>.xz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>, tệp chia phần (<code>.001</code>, <code>.part1.rar</code>) và tự giải nén thêm một lớp nếu gói lồng archive.</span>
+          <span class="en-only">Identifies archives by magic bytes: <code>.zip</code>, <code>.7z</code>, <code>.rar</code>, <code>.tar</code>, <code>.gz</code>, <code>.xz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>, split parts (<code>.001</code>, <code>.part1.rar</code>), and nested single-archive unpacking — with zip-slip path guards.</span>
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔎</div>
+        <h3>
+          <span class="vi-only">Tìm mod trên 15 nguồn trực tuyến</span>
+          <span class="en-only">Search Across 15 Mod Sources</span>
+        </h3>
+        <p>
+          <span class="vi-only">Tích hợp GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge (API), cùng Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge và AyakaMods (chỉ hiện khi bật xác nhận 18+).</span>
+          <span class="en-only">Built-in API search for GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge, plus browser search for Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, and AyakaMods (18+ opt-in).</span>
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>
+          <span class="vi-only">Gọn nhẹ, minh bạch &amp; tôn trọng riêng tư</span>
+          <span class="en-only">Lightweight, Open &amp; Privacy-First</span>
+        </h3>
+        <p>
+          <span class="vi-only">Không theo dõi, không quảng cáo, mã nguồn mở GNU GPL v3.0, mọi tệp thực thi ký số <code>CN=Yomi-Project</code>. Khóa API lưu cục bộ được mã hóa DPAPI; không đóng gói logo bên thứ ba vào ứng dụng.</span>
+          <span class="en-only">Zero telemetry, zero ads, GNU GPL v3.0 open source, with all Windows binaries signed by <code>CN=Yomi-Project</code>. API keys are DPAPI-encrypted locally, and no third-party logos are compiled into the executable.</span>
+        </p>
+      </div>
+    </div>
+
+    <section class="card" style="margin-top:2.4rem;">
+      <h2>
+        <span class="vi-only">12 Game hỗ trợ chính thức (cài qua Kho Extension)</span>
+        <span class="en-only">12 Official Supported Games (via Extension Catalog)</span>
+      </h2>
+      <p>
+        <span class="vi-only">Mỗi game là một tệp dữ liệu <code>extension.json</code> riêng biệt (thư mục Importer, Mods, Presets và màu nhấn riêng, không bao giờ lẫn mod giữa các game). Xem chi tiết phiên bản &amp; repo từng extension ở <a href="guide.html#kho-extension">Hướng Dẫn › Kho Extension Game Mod</a>.</span>
+        <span class="en-only">Each game is defined by an isolated <code>extension.json</code> manifest with separate Importer, Mods, Presets folders and accent color. View live versions and repositories in <a href="guide.html#kho-extension">User Guide › Extension Catalog</a>.</span>
+      </p>
+      <div class="game-pills">
+        <span class="game-pill">Genshin Impact (GIMI)</span>
+        <span class="game-pill">Honkai Impact 3rd (HIMI)</span>
+        <span class="game-pill">Honkai: Star Rail (SRMI)</span>
+        <span class="game-pill">Wuthering Waves (WWMI / .pak)</span>
+        <span class="game-pill">Zenless Zone Zero (ZZMI)</span>
+        <span class="game-pill">Arknights: Endfield (EFMI)</span>
+        <span class="game-pill">Tower of Fantasy (3Dmigoto / .pak)</span>
+        <span class="game-pill">Blue Archive (Asset Skin)</span>
+        <span class="game-pill">Punishing: Gray Raven (Asset Skin)</span>
+        <span class="game-pill">Aether Gazer (Asset Skin)</span>
+        <span class="game-pill">The Seven Deadly Sins (Asset Skin)</span>
+        <span class="game-pill">Grand Theft Auto V (Story Mode Skin)</span>
+      </div>
+
+      <div class="cta-row">
+        <a href="download.html" class="btn-primary"><span class="vi-only">Đi tới Trang Tải Về</span><span class="en-only">Go to Download Page</span></a>
+        <a href="guide.html" class="btn-secondary"><span class="vi-only">Xem Hướng Dẫn &amp; Kho Extension</span><span class="en-only">Open Guide &amp; Extensions</span></a>
+        <a href="privacy.html" class="btn-secondary"><span class="vi-only">Chính Sách Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="../projects/"><span class="vi-only">Hệ sinh thái Yomi-Project</span><span class="en-only">Yomi-Project Ecosystem</span></a>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/releases">GitHub Releases</a>
+    </div>
+    <p>© 2026 Yomi-Project · Yomi-Game Mod Launcher · GNU GPL v3.0. <span class="vi-only">Chỉ phục vụ mod hình ảnh/skin, không hỗ trợ cheat.</span><span class="en-only">Visual/skin mods only — no cheats or gameplay hacks.</span></p>
+  </footer>
+  <button type="button" class="to-top" aria-label="Lên đầu trang / Back to top">↑</button>
+</body>
+</html>

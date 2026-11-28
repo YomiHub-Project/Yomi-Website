@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi"
+  data-title-vi="Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher"
+  data-title-en="User Guide &amp; Extension Catalog – Yomi-Game Mod Launcher"
+  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.5 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
+  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.5 plus the official Game Mod Extension Catalog (12 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher</title>
+  <meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.5 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html">
+  <link rel="stylesheet" href="assets/gm.css">
+  <script src="assets/gm.js"></script>
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img class="logo-img" src="assets/logo.png" alt="Yomi-Game Mod Launcher" width="34" height="34">
+      <span>Yomi-Game Mod Launcher</span>
+    </a>
+    <nav class="site-nav" aria-label="Trang / Pages">
+      <a href="index.html"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html" aria-current="page"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="../projects/"><span class="vi-only">Hệ sinh thái</span><span class="en-only">Yomi-Project</span></a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="lang-toggle" onclick="toggleLanguage()"><span class="vi-only">English</span><span class="en-only">Tiếng Việt</span></button>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode" class="btn-github">GitHub</a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="narrow">
+    <div class="page-head">
+      <h1><span class="vi-only">Hướng Dẫn Sử Dụng &amp; Kho Extension</span><span class="en-only">User Guide &amp; Extension Catalog</span></h1>
+      <p>
+        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.5 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
+        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.5 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
+      </p>
+    </div>
+
+    <nav class="toc" aria-label="Mục lục / Contents">
+      <a href="#cai-dat"><span class="vi-only">1. Cài đặt (Win &amp; Linux)</span><span class="en-only">1. Installing (Win &amp; Linux)</span></a>
+      <a href="#kho-extension"><span class="vi-only">2. Kho Extension Game Mod</span><span class="en-only">2. Extension Catalog</span></a>
+      <a href="#mod-menu"><span class="vi-only">3. Mod Menu (Skin) &amp; FOMOD</span><span class="en-only">3. Skin Mod Menu &amp; FOMOD</span></a>
+      <a href="#tim-mod"><span class="vi-only">4. Tìm mod (15 nguồn) &amp; Giải nén</span><span class="en-only">4. Mod Search &amp; Extraction</span></a>
+      <a href="#du-lieu"><span class="vi-only">5. Dữ liệu, Sao lưu &amp; Nhật ký</span><span class="en-only">5. Data, Storage &amp; Logs</span></a>
+      <a href="#hoi-dap"><span class="vi-only">6. Câu hỏi thường gặp</span><span class="en-only">6. FAQ</span></a>
+    </nav>
+
+    <section class="card" id="cai-dat">
+      <h2><span class="vi-only">1. Cài đặt (Windows &amp; Linux)</span><span class="en-only">1. Installing (Windows &amp; Linux)</span></h2>
+      <div class="vi-only">
+        <h3>🪟 Windows 7 SP1 → 11</h3>
+        <ul>
+          <li><strong>Setup.exe (khuyên dùng)</strong>: tải ở <a href="download.html">Trang Tải Về</a> và chạy. Bộ cài tự chọn đúng bản x86, x64 hoặc ARM64. Nếu SmartScreen cảnh báo chứng chỉ tự ký, bấm <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
+          <li><strong>Portable (.zip)</strong>: giải nén vào thư mục bất kỳ (kể cả USB). Tệp <code>portable.txt</code> đi kèm giúp lưu toàn bộ dữ liệu vào thư mục <code>Data\</code> ngay cạnh ứng dụng.</li>
+          <li><strong>MSIX (.appxbundle, Windows 10 1809+ / 11)</strong>: cài <a href="download.html#cert-guide">chứng chỉ <code>Yomi-Project.cer</code></a> một lần (Admin), rồi mở tệp <code>.appxbundle</code>.</li>
+        </ul>
+        <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
+        <ul>
+          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.5-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
+          <li><strong>tar.gz</strong>: giải nén và chạy <code>./install.sh</code> để cài vào <code>~/.local/share/yomi-game-mod-launcher/</code> (gỡ bằng <code>./install.sh --uninstall</code>).</li>
+          <li><strong>Game Steam Proton</strong>: chạy <code>yomi-game-mod-launcher --steam-appid &lt;AppID&gt;</code> để launcher chạy chung prefix Wine/Proton với game giúp 3Dmigoto nạp đúng DLL.</li>
+        </ul>
+      </div>
+
+      <div class="en-only">
+        <h3>🪟 Windows 7 SP1 → 11</h3>
+        <ul>
+          <li><strong>Setup.exe (recommended)</strong>: download from the <a href="download.html">Download page</a> and run it. It auto-selects x86, x64, or ARM64. If SmartScreen warns about a self-signed certificate, click <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
+          <li><strong>Portable (.zip)</strong>: extract anywhere (even a USB drive). The included <code>portable.txt</code> keeps all config, mods, and logs inside the local <code>Data\</code> folder.</li>
+          <li><strong>MSIX (.appxbundle, Windows 10 1809+ / 11)</strong>: install <a href="download.html#cert-guide"><code>Yomi-Project.cer</code></a> once as Administrator, then open the <code>.appxbundle</code> file.</li>
+        </ul>
+        <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
+        <ul>
+          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.5-x86_64.AppImage</code> and launch it directly.</li>
+          <li><strong>tar.gz</strong>: extract and run <code>./install.sh</code> to register the app menu entry and CLI command (uninstall via <code>./install.sh --uninstall</code>).</li>
+          <li><strong>Steam Proton games</strong>: pass <code>--steam-appid &lt;AppID&gt;</code> so the launcher runs inside the game's Wine/Proton prefix for 3Dmigoto injection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="kho-extension">
+      <h2><span class="vi-only">2. Kho Extension Game Mod</span><span class="en-only">2. Game Mod Extension Catalog</span></h2>
+      <div class="vi-only">
+        <p>Từ bản <strong>0.0.5</strong>, ứng dụng <strong>không nhúng sẵn danh sách game vào tệp thực thi</strong> để giữ kích thước gọn nhẹ. Lần đầu mở ứng dụng, màn hình chính sẽ hiển thị mục <em>“Chưa có Extension Game Mod”</em> với hai nút: <span class="ui">Mở Kho Extension</span> hoặc <span class="ui">Cài tất cả extension chính thức</span> (người nâng cấp từ 0.0.4 trở xuống vẫn giữ nguyên extension đã cài).</p>
+        <h3>Cách thêm lại hoặc chia sẻ Kho Extension</h3>
+        <p>Kho chính thức được nạp sẵn mặc định trong <strong>Cài đặt → Extension</strong>. Nếu bạn muốn thêm lại hoặc nhập kho mới vào mục <span class="ui">Thêm Repo Extension</span>, sao chép đường dẫn dưới đây (ứng dụng chấp nhận cả URL tệp <code>extensions.json</code> lẫn định dạng <code>owner/name</code> trên GitHub):</p>
+      </div>
+      <div class="en-only">
+        <p>Starting in <strong>0.0.5</strong>, game manifests are <strong>no longer bundled inside the executable</strong>. On first run, the launcher shows an empty state with two buttons: <span class="ui">Open Extension Catalog</span> or <span class="ui">Install all official extensions</span> (existing extensions from 0.0.4 or earlier are preserved).</p>
+        <h3>Adding the Extension Catalog URL</h3>
+        <p>The official catalog is pre-configured in <strong>Settings → Extensions</strong>. To add it manually or share it under <span class="ui">Add Extension Repo</span>, copy the URL below (accepts either a catalog <code>extensions.json</code> URL or a GitHub <code>owner/name</code> repository):</p>
+      </div>
+
+      <div class="copy-box">
+        <code>https://yomihub-project.github.io/Yomi-Website/game-mod/extensions.json</code>
+        <button type="button" class="btn-copy" data-copy-text="https://yomihub-project.github.io/Yomi-Website/game-mod/extensions.json">
+          <span class="vi-only">Chép link kho</span>
+          <span class="en-only">Copy Repo URL</span>
+        </button>
+      </div>
+
+      <p>
+        <span class="vi-only">Muốn tự tạo extension cho game khác? Xem <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md">Hướng dẫn tạo Extension (EXTENSION_GUIDE.md) ↗</a>.</span>
+        <span class="en-only">Want to author your own game extension? Read <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md">Extension Authoring Guide (EXTENSION_GUIDE.md) ↗</a>.</span>
+      </p>
+
+      <div id="gm-ext-meta" class="ext-meta">
+        <span class="vi-only">Đang tải danh sách từ <code>./extensions.json</code>…</span>
+        <span class="en-only">Loading catalog from <code>./extensions.json</code>…</span>
+      </div>
+
+      <div id="gm-ext-grid" class="ext-grid" aria-live="polite"></div>
+
+      <div id="gm-ext-fallback" class="tip" style="display:none;">
+        <div class="vi-only">
+          <strong>Không thể đọc trực tiếp <code>./extensions.json</code></strong> (thường xảy ra khi bạn mở tệp HTML bằng giao thức <code>file://</code> trên máy cá nhân hoặc tệp danh mục chưa có sẵn trong thư mục cục bộ). Khi truy cập qua GitHub Pages hoặc máy chủ HTTP, danh sách 12 extension chính thức (7 game 3Dmigoto: Genshin Impact, Honkai Impact 3rd, Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, Arknights: Endfield, Tower of Fantasy; và 5 game Asset/Skin: Blue Archive, Punishing: Gray Raven, Aether Gazer, The Seven Deadly Sins, Grand Theft Auto V) sẽ hiển thị tự động tại đây.
+        </div>
+        <div class="en-only">
+          <strong>Could not fetch <code>./extensions.json</code> directly</strong> (common when opening local HTML via <code>file://</code> or before the catalog file is generated locally). Over HTTPS/GitHub Pages, all 12 official extensions (7 3Dmigoto games + 5 Asset/Skin games) render dynamically here with icons, versions, repositories, and notices.
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="mod-menu">
+      <h2><span class="vi-only">3. Mod Menu (Skin Only), FOMOD &amp; Bảo trì Mod</span><span class="en-only">3. Skin Mod Menu, FOMOD &amp; Mod Maintenance</span></h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>3Dmigoto (GI, HI3, HSR, WuWa, ZZZ, Endfield, ToF)</strong>:
+            <ul>
+              <li><em>Mod Menu (skin)</em>: sửa phím chuyển trang phục/biến thể và giá trị mặc định trong <code>.ini</code> (tự sao lưu <code>.yomi.bak</code> trước khi sửa lần đầu). Hỗ trợ nạp lại mod bằng phím <strong>F10</strong> và chuyển preset nhanh bằng <code>Ctrl+Alt+PageDown</code> / <code>PageUp</code>.</li>
+              <li><em>Sửa skin sau cập nhật game</em>: dùng bảng <code>hashFixes</code> của extension hoặc nạp tệp <code>.txt</code>/<code>.csv</code> dạng <code>old,new</code>, xem trước số dòng thay đổi rồi áp dụng.</li>
+              <li><em>Kiểm tra xung đột &amp; toàn vẹn</em>: phát hiện 2 mod ghi đè cùng hash; kiểm tra thiếu tệp importer; bật/tắt <em>Hunting / FrameAnalysis</em> (MIMITools).</li>
+            </ul>
+          </li>
+          <li><strong>Game Asset / Skin (BA, PGR, AG, 7DS, GTA V)</strong>:
+            <ul>
+              <li><em>Skin Menu</em>: gom các mod thay cùng tệp thành một slot để chọn biến thể hoặc trở về <em>Gốc (Original)</em> kèm ảnh xem trước.</li>
+              <li><em>FOMOD Wizard</em>: tự mở trình chọn gói tuỳ chọn nhiều bước khi nhập archive có <code>fomod\ModuleConfig.xml</code>.</li>
+              <li><em>Dọn &amp; kiểm tra mod</em>: phát hiện tệp rác (<code>Thumbs.db</code>, <code>desktop.ini</code>, <code>__MACOSX</code>, <code>*.tmp</code>), thư mục rỗng và tên section trùng lặp; bấm <em>Dọn</em> để chuyển vào Thùng rác.</li>
+              <li><em>Riêng GTA V</em>: chỉ hỗ trợ mod hình ảnh/skin ở chế độ chơi đơn (<code>-scOfflineOnly</code>), hiển thị trạng thái <strong>Script Hook V</strong> kèm liên kết trang tải chính thức (ứng dụng không tải hay đóng gói Script Hook V).</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <div class="en-only">
+        <ul>
+          <li><strong>3Dmigoto Games (GI, HI3, HSR, WuWa, ZZZ, Endfield, ToF)</strong>:
+            <ul>
+              <li><em>Skin Mod Menu</em>: rebind outfit/variant toggle keys and default <code>$var</code> values in <code>.ini</code> files (creates a <code>.yomi.bak</code> backup before first edit). Reload in-game with <strong>F10</strong> or cycle presets via <code>Ctrl+Alt+PageDown</code> / <code>PageUp</code>.</li>
+              <li><em>Fix Skins After Game Update</em>: remap outdated texture/shader hashes using extension <code>hashFixes</code> or a custom <code>.txt</code>/<code>.csv</code> table with a change-count preview.</li>
+              <li><em>Conflict &amp; Integrity Tools</em>: detect overlapping hashes across mods, verify importer files, and toggle 3Dmigoto <em>Hunting / FrameAnalysis</em>.</li>
+            </ul>
+          </li>
+          <li><strong>Asset / Skin Games (BA, PGR, AG, 7DS, GTA V)</strong>:
+            <ul>
+              <li><em>Skin Menu</em>: groups mods replacing the same game file into slots with a dropdown (Original + variants) and preview image.</li>
+              <li><em>FOMOD Wizard</em>: automatically launches a multi-step option dialog when importing archives containing <code>fomod\ModuleConfig.xml</code>.</li>
+              <li><em>Cleanup &amp; Check Mods</em>: reports and safely recycles junk files (<code>Thumbs.db</code>, <code>desktop.ini</code>, <code>__MACOSX</code>, <code>*.tmp</code>), empty folders, and duplicate INI sections.</li>
+              <li><em>GTA V Note</em>: strictly Story Mode visual/skin mods (<code>-scOfflineOnly</code>). Shows <strong>Script Hook V</strong> presence with a link to its official download page (never bundled or auto-downloaded).</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="tim-mod">
+      <h2><span class="vi-only">4. Tìm Mod (15 nguồn) &amp; Giải nén</span><span class="en-only">4. Mod Search (15 Sources) &amp; Extraction</span></h2>
+      <div class="vi-only">
+        <p>Vào mục <strong>Tìm mod</strong>: chọn <strong>Game</strong> (tất cả extension đã bật) và <strong>Nguồn</strong> phù hợp với game đó:</p>
+        <ul>
+          <li><strong>Tìm &amp; tải trực tiếp trong app (API)</strong>: GameBanana, Nexus Mods (hỗ trợ API key cá nhân để tải trực tiếp), CurseForge (cần API key), Modrinth, Thunderstore, SpaceDock, ModWorkshop.</li>
+          <li><strong>Mở tìm kiếm trên trình duyệt (Web)</strong>: ModDB, Steam Workshop, GTA5-Mods, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge và AyakaMods (mặc định tắt, chỉ hiện khi bật <em>Hiển thị NSFW 18+</em>).</li>
+          <li><strong>Giải nén</strong>: hỗ trợ <code>.zip</code>, <code>.7z</code> (LZMA SDK nhúng), <code>.rar</code>, <code>.tar</code>, <code>.gz</code>, <code>.xz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>, tệp chia phần (<code>.001</code>, <code>.part1.rar</code>) và tự giải nén tiếp nếu bên trong chứa đúng 1 tệp nén khác. Xem trạng thái công cụ (7-Zip / PeaZip / WinRAR / <code>tar.exe</code>) ở <em>Cài đặt → Giới thiệu</em>.</li>
+        </ul>
+      </div>
+
+      <div class="en-only">
+        <p>Open <strong>Find Mods</strong>, pick any installed <strong>Game</strong>, and select a matching <strong>Source</strong>:</p>
+        <ul>
+          <li><strong>In-app API search &amp; download</strong>: GameBanana, Nexus Mods (optional personal API key for direct file downloads), CurseForge (API key), Modrinth, Thunderstore, SpaceDock, ModWorkshop.</li>
+          <li><strong>Browser web search</strong>: ModDB, Steam Workshop, GTA5-Mods, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, and AyakaMods (hidden by default; requires enabling the 18+ NSFW toggle).</li>
+          <li><strong>Archive Extraction</strong>: detects format by magic bytes (<code>.zip</code>, <code>.7z</code>, <code>.rar</code>, <code>.tar</code>, <code>.gz</code>, <code>.xz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>), handles split archives (<code>.001</code>, <code>.part1.rar</code>), and unpacks single nested archives automatically.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="du-lieu">
+      <h2><span class="vi-only">5. Dữ liệu, Di chuyển thư mục lưu &amp; Nhật ký</span><span class="en-only">5. Data Paths, Storage Move &amp; Logs</span></h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>Bản cài đặt (Setup / MSIX)</strong>: cấu hình, extension và nhật ký nằm ở <code>%LOCALAPPDATA%\YomiGameModLauncher</code>.</li>
+          <li><strong>Bản Portable</strong>: toàn bộ dữ liệu nằm ở thư mục <code>Data\</code> cạnh <code>YomiGameModLauncher.exe</code>.</li>
+          <li><strong>Di chuyển kho mod</strong>: vào <em>Cài đặt → Lưu trữ</em> để chuyển <code>Importers\</code>, <code>Presets\</code>, <code>Packages\</code> sang ổ đĩa khác dung lượng lớn hơn.</li>
+          <li><strong>Nhật ký ứng dụng</strong>: xem, sao chép hoặc xuất tệp nhật ký (<code>Data\Logs\</code>) khi cần báo lỗi trên GitHub Issues.</li>
+        </ul>
+      </div>
+      <div class="en-only">
+        <ul>
+          <li><strong>Installed (Setup / MSIX)</strong>: config, extensions, and logs are stored in <code>%LOCALAPPDATA%\YomiGameModLauncher</code>.</li>
+          <li><strong>Portable</strong>: everything lives in <code>Data\</code> next to <code>YomiGameModLauncher.exe</code>.</li>
+          <li><strong>Move Mod Storage</strong>: open <em>Settings → Storage</em> to move <code>Importers\</code>, <code>Presets\</code>, and <code>Packages\</code> to another drive.</li>
+          <li><strong>Application Logs</strong>: view, copy, or export logs (<code>Data\Logs\</code>) when reporting issues on GitHub.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="hoi-dap">
+      <h2><span class="vi-only">6. Câu hỏi thường gặp (FAQ)</span><span class="en-only">6. Frequently Asked Questions</span></h2>
+      <div class="vi-only">
+        <h3>Mở app lần đầu không thấy game nào?</h3>
+        <p>Đó là thiết kế mới từ bản 0.0.5 để giảm dung lượng exe và tách dữ liệu khỏi ứng dụng. Chỉ cần bấm <span class="ui">Cài tất cả extension chính thức</span> hoặc vào <span class="ui">Kho Extension</span> chọn các game bạn chơi.</p>
+        <h3>Cài gói .appxbundle báo lỗi chứng chỉ (0x800B0109)?</h3>
+        <p>Bạn cần cài <code>Yomi-Project.cer</code> vào kho <em>Trusted Root Certification Authorities</em> và <em>Trusted People</em> trên <em>Local Machine</em> trước — xem hướng dẫn chi tiết ở <a href="download.html#cert-guide">Trang Tải Về</a>.</p>
+        <h3>Vì sao GTA V không có các tính năng mod menu tiền/cấp độ/bất tử?</h3>
+        <p>Yomi-Game Mod Launcher tuân thủ nguyên tắc an toàn: <strong>không làm cheat hay mod online</strong>. Với GTA V, ứng dụng chỉ hỗ trợ quản lý mod hình ảnh/skin (xe, nhân vật, preset đồ hoạ) ở chế độ chơi đơn (<code>-scOfflineOnly</code>).</p>
+      </div>
+      <div class="en-only">
+        <h3>Why is the game list empty on first launch?</h3>
+        <p>Starting in 0.0.5, game manifests are fetched from the extension catalog instead of being compiled into the exe. Click <span class="ui">Install all official extensions</span> or open the <span class="ui">Extension Catalog</span> to pick the games you play.</p>
+        <h3>Installing .appxbundle fails with certificate error 0x800B0109?</h3>
+        <p>Install <code>Yomi-Project.cer</code> into <em>Local Machine → Trusted Root Certification Authorities</em> and <em>Trusted People</em> first — see the <a href="download.html#cert-guide">Download page</a>.</p>
+        <h3>Why doesn't GTA V include money/god-mode/online mod menus?</h3>
+        <p>Yomi-Game Mod Launcher strictly prohibits cheats and online modding tools. GTA V support is limited to Story Mode (<code>-scOfflineOnly</code>) visual/skin and texture mods.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html"><span class="vi-only">Trang Chủ</span><span class="en-only">Home</span></a>
+      <a href="download.html"><span class="vi-only">Tải Về</span><span class="en-only">Download</span></a>
+      <a href="guide.html"><span class="vi-only">Hướng Dẫn</span><span class="en-only">User Guide</span></a>
+      <a href="privacy.html"><span class="vi-only">Quyền Riêng Tư</span><span class="en-only">Privacy Policy</span></a>
+      <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/releases">GitHub Releases</a>
+    </div>
+    <p>© 2026 Yomi-Project · Yomi-Game Mod Launcher · GNU GPL v3.0.</p>
+  </footer>
+  <button type="button" class="to-top" aria-label="Lên đầu trang / Back to top">↑</button>
+</body>
+</html>
