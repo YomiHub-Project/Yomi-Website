@@ -220,10 +220,10 @@
           statusEl.textContent = '';
           var spanVi = document.createElement('span');
           spanVi.className = 'vi-only';
-          spanVi.textContent = 'Không lấy được API GitHub lúc này — đang dùng liên kết dự phòng cố định v0.0.5.';
+          spanVi.textContent = 'Không lấy được API GitHub lúc này — đang dùng liên kết dự phòng cố định v0.0.5.1.';
           var spanEn = document.createElement('span');
           spanEn.className = 'en-only';
-          spanEn.textContent = 'Could not reach GitHub API right now — showing static v0.0.5 fallback links.';
+          spanEn.textContent = 'Could not reach GitHub API right now — showing static v0.0.5.1 fallback links.';
           var link = document.createElement('a');
           link.href = REPO_URL + '/releases';
           link.textContent = 'GitHub Releases ↗';

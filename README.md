@@ -63,13 +63,13 @@ Website của trình khởi chạy & quản lý mod native **Yomi-Game Mod Launc
 
 | Trang | GitHub Pages (song ngữ VI/EN) | Nội dung |
 |---|---|---|
-| Trang Chủ | [game-mod/index.html](https://yomihub-project.github.io/Yomi-Website/game-mod/index.html) | Giới thiệu 0.0.5: 12 game, Windows 7+ (x86/x64, ARM64 từ Windows 10) & Linux qua Wine/Proton, Skin Menu, FOMOD, 7-Zip đi kèm, 15 nguồn tìm mod |
-| Tải Về | [game-mod/download.html](https://yomihub-project.github.io/Yomi-Website/game-mod/download.html) | Lấy link bản mới nhất từ GitHub API `releases/latest` (dự phòng `v0.0.5`) + hướng dẫn cài chứng chỉ `Yomi-Project.cer` |
+| Trang Chủ | [game-mod/index.html](https://yomihub-project.github.io/Yomi-Website/game-mod/index.html) | Giới thiệu 0.0.5.1: 12 game, Windows 7+ (x86/x64, ARM64 từ Windows 10) & Linux qua Wine/Proton, Skin Menu, FOMOD, 7-Zip đi kèm, 15 nguồn tìm mod |
+| Tải Về | [game-mod/download.html](https://yomihub-project.github.io/Yomi-Website/game-mod/download.html) | Lấy link bản mới nhất từ GitHub API `releases/latest` (dự phòng `v0.0.5.1`) + hướng dẫn cài chứng chỉ `Yomi-Project.cer` |
 | Hướng Dẫn & Kho Extension | [game-mod/guide.html](https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html) | Hướng dẫn sử dụng + danh sách extension đọc trực tiếp từ `game-mod/extensions.json` (mục `#kho-extension`) |
 | Chính Sách Quyền Riêng Tư | [game-mod/privacy.html](https://yomihub-project.github.io/Yomi-Website/game-mod/privacy.html) | Không thu thập dữ liệu; khoá API mod (Nexus…) mã hoá DPAPI trên máy; chỉ kết nối GitHub / trang mod khi người dùng thao tác |
 
-- Mã nguồn & bản cài: https://github.com/YomiHub-Project/Yomi-Game-Mode — bản mới nhất **[v0.0.5](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases/tag/v0.0.5)** (29/11/2026), 8 tệp: `Setup.exe`, `.appxbundle`, Portable x64 / x86 / arm64, `x86_64.AppImage`, `Linux-x86_64.tar.gz`, `Yomi-Project.cer`.
-- Mỗi bản phát hành: đổi phiên bản dự phòng và tên tệp trong `game-mod/download.html` (link `releases/download/v<ver>/YomiGameModLauncher-<ver>-…`) và dòng phiên bản trên `game-mod/index.html`, `guide.html`.
+- Mã nguồn & bản cài: https://github.com/YomiHub-Project/Yomi-Game-Mode — bản mới nhất **[v0.0.5.1](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases/tag/v0.0.5.1)** (29/11/2026: + công cụ sửa mod GameBanana — [Yomi-Game-Mod-Fix](https://github.com/YomiHub-Project/Yomi-Game-Mod-Fix), quản lý mod hàng loạt, cập nhật mod GameBanana, skin Simple Trainer GTA V; bản trước [v0.0.5](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases/tag/v0.0.5)), 8 tệp: `Setup.exe`, `.appxbundle`, Portable x64 / x86 / arm64, `x86_64.AppImage`, `Linux-x86_64.tar.gz`, `Yomi-Project.cer`.
+- Mỗi bản phát hành: đổi phiên bản dự phòng và tên tệp trong `game-mod/download.html` + `game-mod/assets/gm.js` (thông báo dự phòng) (link `releases/download/v<ver>/YomiGameModLauncher-<ver>-…`) và dòng phiên bản trên `game-mod/index.html`, `guide.html`.
 - CSS/JS dùng chung: `game-mod/assets/gm.css`, `gm.js`, logo `game-mod/assets/logo.png`; phông `assets/fonts/` tự lưu trữ. Tài nguyên ngoài chỉ có GitHub Releases API (`download.html`).
 - Chưa có bản WordPress cho Game Mod (chỉ GitHub Pages).
 
