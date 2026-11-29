@@ -57,20 +57,45 @@ Website của bộ ứng dụng văn phòng Yomi-Office Open Source nằm trong 
 
 ## Yomi-Game Mod Launcher
 
-Website của trình khởi chạy & quản lý mod native **Yomi-Game Mod Launcher** nằm trong thư mục [`game-mod/`](game-mod/) (song ngữ Việt/Anh ngay trong trang qua nút đổi ngôn ngữ, lưu `localStorage`, hỗ trợ `?lang=en` / `?lang=vi`).
+Website của trình khởi chạy & quản lý mod native **Yomi-Game Mod Launcher** nằm trong thư mục [`game-mod/`](game-mod/) — song ngữ Việt/Anh ngay trong trang (nút đổi ngôn ngữ, lưu `localStorage`, hỗ trợ `?lang=en` / `?lang=vi`).
 
 🌐 **https://yomihub-project.github.io/Yomi-Website/game-mod/**
 
-| Trang | GitHub Pages (song ngữ VI/EN) | Mô tả |
+| Trang | GitHub Pages (song ngữ VI/EN) | Nội dung |
 |---|---|---|
-| Trang Chủ | [game-mod/index.html](https://yomihub-project.github.io/Yomi-Website/game-mod/index.html) | Giới thiệu Yomi-Game Mod Launcher 0.0.5 (12 game, Windows 7+ & Linux Wine/Proton, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod) |
-| Tải Về | [game-mod/download.html](https://yomihub-project.github.io/Yomi-Website/game-mod/download.html) | Tự động lấy link mới nhất từ GitHub API `releases/latest` (kèm fallback `v0.0.5`) và hướng dẫn cài chứng chỉ `Yomi-Project.cer` |
-| Hướng Dẫn & Kho Extension | [game-mod/guide.html](https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html) | Hướng dẫn sử dụng và danh sách 12 extension đọc động từ `game-mod/extensions.json` |
-| Chính Sách Quyền Riêng Tư | [game-mod/privacy.html](https://yomihub-project.github.io/Yomi-Website/game-mod/privacy.html) | Cam kết không thu thập dữ liệu, khóa API mã hóa DPAPI cục bộ |
+| Trang Chủ | [game-mod/index.html](https://yomihub-project.github.io/Yomi-Website/game-mod/index.html) | Giới thiệu 0.0.5: 12 game, Windows 7+ (x86/x64, ARM64 từ Windows 10) & Linux qua Wine/Proton, Skin Menu, FOMOD, 7-Zip đi kèm, 15 nguồn tìm mod |
+| Tải Về | [game-mod/download.html](https://yomihub-project.github.io/Yomi-Website/game-mod/download.html) | Lấy link bản mới nhất từ GitHub API `releases/latest` (dự phòng `v0.0.5`) + hướng dẫn cài chứng chỉ `Yomi-Project.cer` |
+| Hướng Dẫn & Kho Extension | [game-mod/guide.html](https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html) | Hướng dẫn sử dụng + danh sách extension đọc trực tiếp từ `game-mod/extensions.json` (mục `#kho-extension`) |
+| Chính Sách Quyền Riêng Tư | [game-mod/privacy.html](https://yomihub-project.github.io/Yomi-Website/game-mod/privacy.html) | Không thu thập dữ liệu; khoá API mod (Nexus…) mã hoá DPAPI trên máy; chỉ kết nối GitHub / trang mod khi người dùng thao tác |
 
-- Mã nguồn & bản cài: https://github.com/YomiHub-Project/Yomi-Game-Mode (mục **Releases**).
-- Kho Extension chính thức: `https://yomihub-project.github.io/Yomi-Website/game-mod/extensions.json` (tệp `extensions.json` và `icons/*.png` dùng cho launcher & trang Hướng Dẫn).
-- CSS/JS dùng chung: `game-mod/assets/gm.css`, `gm.js` (dùng phông `assets/fonts/` tự lưu trữ, không tải tài nguyên ngoài trừ GitHub Releases API trên `download.html` và `./extensions.json` trên `guide.html`).
+- Mã nguồn & bản cài: https://github.com/YomiHub-Project/Yomi-Game-Mode — bản mới nhất **[v0.0.5](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases/tag/v0.0.5)** (29/11/2026), 8 tệp: `Setup.exe`, `.appxbundle`, Portable x64 / x86 / arm64, `x86_64.AppImage`, `Linux-x86_64.tar.gz`, `Yomi-Project.cer`.
+- Mỗi bản phát hành: đổi phiên bản dự phòng và tên tệp trong `game-mod/download.html` (link `releases/download/v<ver>/YomiGameModLauncher-<ver>-…`) và dòng phiên bản trên `game-mod/index.html`, `guide.html`.
+- CSS/JS dùng chung: `game-mod/assets/gm.css`, `gm.js`, logo `game-mod/assets/logo.png`; phông `assets/fonts/` tự lưu trữ. Tài nguyên ngoài chỉ có GitHub Releases API (`download.html`).
+- Chưa có bản WordPress cho Game Mod (chỉ GitHub Pages).
+
+### Kho Extension chính thức (`game-mod/extensions.json`)
+
+Từ 0.0.5 ứng dụng **không nhúng sẵn extension**: lần đầu chạy, người dùng mở *Kho Extension* và cài từ kho này (dự phòng: `raw.githubusercontent.com/YomiHub-Project/Yomi-Website/main/game-mod/extensions.json`). Logo của mỗi extension tải từ `game-mod/icons/<id>.png` (PNG 128 px, ≤ 512 KB).
+
+| Logo | ID | Game | Phiên bản | Kiểu mod | Repo extension |
+|---|---|---|---|---|---|
+| <img src="game-mod/icons/gi.png" width="24"> | `gi` | Genshin Impact | 1.0.2 | 3Dmigoto | [Genshin-Impact-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Genshin-Impact-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/hi3.png" width="24"> | `hi3` | Honkai Impact 3rd | 1.0.2 | 3Dmigoto | [Honkai-Impact-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Honkai-Impact-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/hsr.png" width="24"> | `hsr` | Honkai: Star Rail | 1.0.2 | 3Dmigoto | [Honkai-Star-Rail-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Honkai-Star-Rail-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/wuwa.png" width="24"> | `wuwa` | Wuthering Waves | 1.0.3 | 3Dmigoto | [Wuthering-Waves-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Wuthering-Waves-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/zzz.png" width="24"> | `zzz` | Zenless Zone Zero | 1.0.3 | 3Dmigoto | [Zenless-Zone-Zero-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Zenless-Zone-Zero-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/ef.png" width="24"> | `ef` | Arknights: Endfield | 1.0.2 | 3Dmigoto | [Arknight-Endfield-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Arknight-Endfield-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/tof.png" width="24"> | `tof` | Tower of Fantasy | 1.0.2 | 3Dmigoto | [Tower-Of-Fantasy-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Tower-Of-Fantasy-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/ba.png" width="24"> | `ba` | Blue Archive | 1.0.2 | mod asset (thay tệp) | [Blue-Archive-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Blue-Archive-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/pgr.png" width="24"> | `pgr` | Punishing: Gray Raven | 1.0.2 | mod asset (thay tệp) | [Punishing-Gray-Raven-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Punishing-Gray-Raven-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/ag.png" width="24"> | `ag` | Aether Gazer | 1.0.2 | mod asset (thay tệp) | [Aether-Gazer-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Aether-Gazer-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/sds.png" width="24"> | `sds` | The Seven Deadly Sins | 1.0.2 | mod asset (thay tệp) | [The-Seven-Deadly-Sins-Mod-Tool-Yomi](https://github.com/YomiHub-Project/The-Seven-Deadly-Sins-Mod-Tool-Yomi) |
+| <img src="game-mod/icons/gta5.png" width="24"> | `gta5` | Grand Theft Auto V | 1.0.0 | mod asset (thay tệp) | [Grand-Theft-Auto-V-Mod-Tool-Yomi](https://github.com/YomiHub-Project/Grand-Theft-Auto-V-Mod-Tool-Yomi) |
+
+- Cấu trúc tệp: `schema` (= 1), `name` {vi, en}, `updated`, `app`, `guide`, `extensions[]` — mỗi mục có `id`, `repo`, `version`, `name` / `description` {vi, en}, `icon` (đường dẫn tương đối), `manifest` (URL `extension.json` trong repo), `modType` (`migoto` = 3Dmigoto / `asset` = thay tệp), `nsfw`, tuỳ chọn `contentNote` {vi, en} (cảnh báo hiển thị trước khi cài, ví dụ GTA V chỉ chơi đơn).
+- **Phát hành bản mới của một extension**: sửa `extension.json` trong repo `*-Mod-Tool-Yomi` và tăng `version` → tăng đúng `version` đó trong `game-mod/extensions.json` + đổi `updated` → (nếu đổi logo) thay `game-mod/icons/<id>.png`. Launcher so phiên bản trong kho với bản đã cài để báo "Có bản cập nhật" (hoặc tự cập nhật nếu bật).
+- **Thêm game mới**: tạo repo `<Tên-Game>-Mod-Tool-Yomi` có `extension.json` (xem [EXTENSION_GUIDE](https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md)), thêm logo vào `game-mod/icons/` và một mục vào `extensions[]`. Người dùng cũng có thể thêm kho riêng trong *Cài đặt → Thêm repo extension* (link website hoặc repo GitHub).
+- Không đưa logo bên thứ ba vào exe; logo chỉ nằm ở website/kho extension. Tên và logo game thuộc về nhà phát hành tương ứng.
 
 ## Hệ sinh thái Yomi-Project (`projects/` & `links/`)
 
