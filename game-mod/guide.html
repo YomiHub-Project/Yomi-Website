@@ -2,13 +2,13 @@
 <html lang="vi"
   data-title-vi="Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher"
   data-title-en="User Guide &amp; Extension Catalog – Yomi-Game Mod Launcher"
-  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.6 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
-  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.6 plus the official Game Mod Extension Catalog (12 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
+  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.7 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
+  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.7 plus the official Game Mod Extension Catalog (12 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher</title>
-  <meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.6 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
+  <meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.7 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html">
@@ -41,8 +41,8 @@
     <div class="page-head">
       <h1><span class="vi-only">Hướng Dẫn Sử Dụng &amp; Kho Extension</span><span class="en-only">User Guide &amp; Extension Catalog</span></h1>
       <p>
-        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.6 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
-        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.6 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
+        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.7 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
+        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.7 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
       </p>
     </div>
 
@@ -66,7 +66,7 @@
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.6-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
+          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.7-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
           <li><strong>tar.gz</strong>: giải nén và chạy <code>./install.sh</code> để cài vào <code>~/.local/share/yomi-game-mod-launcher/</code> (gỡ bằng <code>./install.sh --uninstall</code>).</li>
           <li><strong>Game Steam Proton</strong>: chạy <code>yomi-game-mod-launcher --steam-appid &lt;AppID&gt;</code> để launcher chạy chung prefix Wine/Proton với game giúp 3Dmigoto nạp đúng DLL.</li>
         </ul>
@@ -81,7 +81,7 @@
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.6-x86_64.AppImage</code> and launch it directly.</li>
+          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.7-x86_64.AppImage</code> and launch it directly.</li>
           <li><strong>tar.gz</strong>: extract and run <code>./install.sh</code> to register the app menu entry and CLI command (uninstall via <code>./install.sh --uninstall</code>).</li>
           <li><strong>Steam Proton games</strong>: pass <code>--steam-appid &lt;AppID&gt;</code> so the launcher runs inside the game's Wine/Proton prefix for 3Dmigoto injection.</li>
         </ul>
@@ -128,6 +128,30 @@
         <div class="en-only">
           <strong>Could not fetch <code>./extensions.json</code> directly</strong> (common when opening local HTML via <code>file://</code> or before the catalog file is generated locally). Over HTTPS/GitHub Pages, all 12 official extensions (7 3Dmigoto games + 5 Asset/Skin games) render dynamically here with icons, versions, repositories, and notices.
         </div>
+      </div>
+    </section>
+
+    <section class="card" id="moi-0-0-7">
+      <h2><span class="vi-only">★ Mới trong 0.0.7: Công cụ Genshin, FPS native, ReShade, Sửa mod 7.2</span><span class="en-only">★ New in 0.0.7: Genshin tools, native FPS, ReShade, 7.2 mod fix</span></h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>FPS Unlocker native</strong> (<span class="ui">Cài đặt → FPS Unlocker → Loại FPS Unlocker Genshin</span>): mặc định dùng bản C++ xiaonian233/genshin-fps-unlock (MIT) đi kèm, không cần .NET; Windows hỏi UAC khi khởi chạy. Gói SpectrumQT (.NET) vẫn chọn được — thiếu .NET thì ứng dụng báo lỗi và mở game bình thường.</li>
+          <li><strong>Công cụ Genshin</strong> (nút trên trang Genshin Impact): thành tựu, nguyên liệu nhân vật/vũ khí, lịch bí cảnh theo máy chủ (chọn ở <span class="ui">Cài đặt → Công cụ Genshin</span>), xếp hạng nhân vật của riêng bạn, xác suất thánh di vật. Dữ liệu: tokafew420/genshin-impact-tools (MIT), cập nhật qua website.</li>
+          <li><strong>Nhân vật của mod</strong>: bấm <span class="ui">Cập nhật bảng nhân vật</span>, cột <span class="ui">Nhân vật</span> hiện ngay sau tên mod; lọc theo nhân vật bằng ô <span class="ui">Mọi nhân vật</span>.</li>
+          <li><strong>Sửa mod 7.2</strong> (<span class="ui">Công cụ sửa mod → Chế độ → Sửa mod 7.2</span>): xem trước → Áp dụng (có sao lưu) → Khôi phục bản trước nếu cần.</li>
+          <li><strong>ReShade</strong>: nút ReShade trên trang game — phát hiện, bật/tắt, chọn preset, nhập preset <code>.ini</code>, tải ReShade chính thức.</li>
+          <li><strong>Tìm mod</strong>: khung chi tiết (ảnh, mô tả, giấy phép), <span class="ui">Mod gợi ý</span>, khi cài lưu <code>source_url.txt</code> + ảnh preview vào thư mục mod; CurseForge tải trực tiếp.</li>
+        </ul>
+      </div>
+      <div class="en-only">
+        <ul>
+          <li><strong>Native FPS Unlocker</strong> (<span class="ui">Settings → FPS Unlocker → Genshin FPS Unlocker backend</span>): the bundled C++ xiaonian233/genshin-fps-unlock (MIT) is the default, no .NET needed; Windows asks for UAC on launch. The SpectrumQT (.NET) package is still available — without .NET the app shows an error and starts the game normally.</li>
+          <li><strong>Genshin tools</strong> (button on the Genshin Impact page): achievements, character/weapon materials, domain schedule per server, your own tier list, artifact odds. Data: tokafew420/genshin-impact-tools (MIT), updated through the website.</li>
+          <li><strong>Mod characters</strong>: press <span class="ui">Update character table</span>; the <span class="ui">Character</span> column sits right after the mod name; filter with <span class="ui">All characters</span>.</li>
+          <li><strong>7.2 mod fix</strong> (<span class="ui">Mod fix tools → Mode → Mod fix 7.2</span>): preview → Apply (with backup) → roll back if needed.</li>
+          <li><strong>ReShade</strong>: the ReShade button on each game page — detect, enable/disable, pick or import a preset, download official ReShade.</li>
+          <li><strong>Find mods</strong>: detail panel (images, description, licence), <span class="ui">Suggested mods</span>, saves <code>source_url.txt</code> + preview image into the mod folder; direct CurseForge downloads.</li>
+        </ul>
       </div>
     </section>
 
