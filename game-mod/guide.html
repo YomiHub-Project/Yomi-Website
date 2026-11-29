@@ -2,13 +2,13 @@
 <html lang="vi"
   data-title-vi="Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher"
   data-title-en="User Guide &amp; Extension Catalog – Yomi-Game Mod Launcher"
-  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.5.1 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
-  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.5.1 plus the official Game Mod Extension Catalog (12 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
+  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.6 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
+  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.6 plus the official Game Mod Extension Catalog (12 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher</title>
-  <meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.5.1 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
+  <meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.6 và Kho Extension Game Mod chính thức (12 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html">
@@ -41,8 +41,8 @@
     <div class="page-head">
       <h1><span class="vi-only">Hướng Dẫn Sử Dụng &amp; Kho Extension</span><span class="en-only">User Guide &amp; Extension Catalog</span></h1>
       <p>
-        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.5.1 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
-        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.5.1 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
+        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.6 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
+        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.6 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
       </p>
     </div>
 
@@ -66,7 +66,7 @@
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.5.1-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
+          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.6-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
           <li><strong>tar.gz</strong>: giải nén và chạy <code>./install.sh</code> để cài vào <code>~/.local/share/yomi-game-mod-launcher/</code> (gỡ bằng <code>./install.sh --uninstall</code>).</li>
           <li><strong>Game Steam Proton</strong>: chạy <code>yomi-game-mod-launcher --steam-appid &lt;AppID&gt;</code> để launcher chạy chung prefix Wine/Proton với game giúp 3Dmigoto nạp đúng DLL.</li>
         </ul>
@@ -81,7 +81,7 @@
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.5.1-x86_64.AppImage</code> and launch it directly.</li>
+          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.6-x86_64.AppImage</code> and launch it directly.</li>
           <li><strong>tar.gz</strong>: extract and run <code>./install.sh</code> to register the app menu entry and CLI command (uninstall via <code>./install.sh --uninstall</code>).</li>
           <li><strong>Steam Proton games</strong>: pass <code>--steam-appid &lt;AppID&gt;</code> so the launcher runs inside the game's Wine/Proton prefix for 3Dmigoto injection.</li>
         </ul>
@@ -128,6 +128,35 @@
         <div class="en-only">
           <strong>Could not fetch <code>./extensions.json</code> directly</strong> (common when opening local HTML via <code>file://</code> or before the catalog file is generated locally). Over HTTPS/GitHub Pages, all 12 official extensions (7 3Dmigoto games + 5 Asset/Skin games) render dynamically here with icons, versions, repositories, and notices.
         </div>
+      </div>
+    </section>
+
+    <section class="card" id="moi-0-0-6">
+      <h2><span class="vi-only">★ Mới trong 0.0.6: Quản lý mod, điều khiển từ điện thoại, thanh Tải xuống</span><span class="en-only">★ New in 0.0.6: mod manager, phone remote, download bar</span></h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>Tiết kiệm dung lượng</strong> (<span class="ui">Cài đặt → Quản lý mod</span>): mod bị tắt được nén thành <code>.zip</code> trong <code>ModArchive</code>; bật lại tự giải nén. Mod tắt sẵn: chuột phải → <span class="ui">Nén lại</span>.</li>
+          <li><strong>Loại trừ</strong>: chuột phải mod → <span class="ui">Loại trừ khỏi thao tác hàng loạt</span> — preset, playlist, “Chỉ bật mod này” không đụng tới mod đó.</li>
+          <li><strong>Playlist</strong> <code>.yomiplaylist.json</code>: lưu / nạp / xuất / nhập để chia sẻ bộ mod; khi nạp, mod thiếu được liệt kê kèm link GameBanana.</li>
+          <li><strong>Texture thay thế</strong>: thư mục con <code>Alt*</code>/<code>Texture*</code>/<code>Variant*</code> có <code>.dds</code> → chuột phải → <span class="ui">Texture thay thế…</span>.</li>
+          <li><strong>Điều khiển từ điện thoại</strong> (mặc định tắt): bật trong <span class="ui">Cài đặt → Quản lý mod</span>, quét mã QR bằng điện thoại cùng mạng Wi-Fi để bật/tắt mod, nạp playlist, gửi F10. Có mã truy cập; tạo mã mới để vô hiệu đường dẫn cũ.</li>
+          <li><strong>Ứng dụng chạy kèm</strong> + <strong>Lối tắt không UAC</strong> ở trang game; <strong>cảnh báo game đang chạy</strong> khi bấm Khởi chạy.</li>
+          <li><strong>Công cụ sửa mod</strong> mới: Sửa mod 4.1, Gộp skin giữ độ trong suốt, NSFW ON/OFF cho skin gộp (phím N, chỉ khi bật NSFW 18+).</li>
+          <li><strong>Thanh Tải xuống</strong> bo tròn ở cuối cửa sổ: %, tốc độ, thời gian còn lại, nút ✕ huỷ. <strong>Cài đặt</strong> dạng thu gọn: bấm tiêu đề nhóm để mở.</li>
+          <li>Bảng hash cộng đồng cho <em>Sửa skin sau cập nhật</em>: <a href="https://github.com/YomiHub-Project/Yomi-Website/tree/main/game-mod/hashfix">game-mod/hashfix</a> — mời đóng góp.</li>
+        </ul>
+      </div>
+      <div class="en-only">
+        <ul>
+          <li><strong>Space saver</strong> (<span class="ui">Settings → Mod manager</span>): disabled mods are packed into <code>.zip</code> files in <code>ModArchive</code> and unpacked when enabled again.</li>
+          <li><strong>Exclusions</strong>: right-click a mod → <span class="ui">Exclude from batch actions</span>.</li>
+          <li><strong>Playlists</strong> <code>.yomiplaylist.json</code>: save / load / export / import; missing mods are listed with their GameBanana link.</li>
+          <li><strong>Alternative textures</strong>: <code>Alt*</code>/<code>Texture*</code>/<code>Variant*</code> sub-folders with <code>.dds</code> files.</li>
+          <li><strong>Phone remote</strong> (off by default): enable it, scan the QR code on the same Wi-Fi, toggle mods / load playlists / send F10. Token protected.</li>
+          <li><strong>Companion apps</strong>, <strong>no-UAC shortcut</strong> and a <strong>game-running warning</strong> on the game page.</li>
+          <li>New mod-fix tools: 4.1 fix, merge with per-skin transparency, NSFW ON/OFF toggle for merged skins.</li>
+          <li>Rounded <strong>download bar</strong> with %, speed, time left and cancel; collapsible <strong>Settings</strong>.</li>
+        </ul>
       </div>
     </section>
 

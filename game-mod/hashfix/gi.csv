@@ -1,0 +1,4 @@
+# Yomi-Game Mod Launcher - community hash table for "gi" (skin-fix after a game update)
+# Format: old_hash,new_hash,note   (one pair per line, lower-case 8 hex digits; lines starting with # are comments)
+# The app downloads this file (cached 24 h) and merges it with the extension manifest "hashFixes".
+# Contribute: open a pull request on https://github.com/YomiHub-Project/Yomi-Website (game-mod/hashfix/gi.csv)
