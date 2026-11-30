@@ -1003,3 +1003,11 @@ footer a:hover {
     display: none;
   }
 }
+
+/* 0.0.8 credits page */
+.credits table { width: 100%; border-collapse: collapse; margin: 0 0 1.6rem; font-size: .9rem; }
+.credits th, .credits td { padding: .45rem .6rem; border-bottom: 1px solid rgba(127,127,127,.25); text-align: left; vertical-align: top; }
+.credits h2 { margin: 1.6rem 0 .6rem; font-size: 1.1rem; }
+.credits td.st { white-space: nowrap; font-weight: 600; }
+.credits td.Integrated, .credits td.Bundled { color: #1f9d55; }
+.credits td.NotIntegrated, .credits td.Unavailable { color: #c0392b; }
