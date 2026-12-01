@@ -174,6 +174,7 @@
           }
 
           if (matched && matched.browser_download_url) {
+            card.hidden = false;
             card.setAttribute('href', matched.browser_download_url);
             card.setAttribute('title', matched.name);
             var codeEl = card.querySelector('.dl-filename');
@@ -184,6 +185,8 @@
               if (formatted) sizeEl.textContent = ' · ' + formatted;
             }
             updatedCount++;
+          } else {
+            card.hidden = true;
           }
         });
 
@@ -220,10 +223,10 @@
           statusEl.textContent = '';
           var spanVi = document.createElement('span');
           spanVi.className = 'vi-only';
-          spanVi.textContent = 'Không lấy được API GitHub lúc này — đang dùng liên kết dự phòng cố định v0.0.5.1.';
+          spanVi.textContent = 'Không lấy được API GitHub lúc này — đang dùng liên kết dự phòng cố định v0.0.8; MSI và Android chưa được xác minh.';
           var spanEn = document.createElement('span');
           spanEn.className = 'en-only';
-          spanEn.textContent = 'Could not reach GitHub API right now — showing static v0.0.5.1 fallback links.';
+          spanEn.textContent = 'Could not reach GitHub API right now — showing static v0.0.8 fallback links; MSI and Android availability is unverified.';
           var link = document.createElement('a');
           link.href = REPO_URL + '/releases';
           link.textContent = 'GitHub Releases ↗';

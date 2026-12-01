@@ -589,6 +589,7 @@ pre {
   gap: 14px;
 }
 
+.dl-card[hidden] { display: none; }
 .dl-card {
   display: flex;
   gap: 14px;
