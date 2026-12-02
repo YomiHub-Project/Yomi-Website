@@ -461,6 +461,16 @@ def convert(page, lang):
         if props.get('display') == 'none':
             el.decompose()
             return
+        # WordPress.com bỏ overflow-x, overflow-wrap, list-style trong style="…" → đổi sang thuộc tính được giữ lại
+        if 'overflow-x' in props:
+            props.setdefault('overflow', props.pop('overflow-x'))
+        if 'overflow-wrap' in props:
+            props.pop('overflow-wrap')
+            props.setdefault('word-break', 'break-word')
+        if 'list-style' in props:
+            ls = props.pop('list-style')
+            if 'none' in ls:
+                props.setdefault('list-style-type', 'none')
         if props.get('position') == 'sticky':
             props['position'] = 'relative'
         inh2 = dict(inh)
