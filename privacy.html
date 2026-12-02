@@ -1,14 +1,20 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<!-- yomi:head:start -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YomiHub – Chính sách quyền riêng tư / Privacy Policy</title>
-<meta name="description" content="Chính sách quyền riêng tư của ứng dụng YomiHub (Android, Android TV, Windows).">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
+<meta name="theme-color" content="#6a4ce0">
+<meta name="yomi-mode" content="pair">
+<link rel="icon" type="image/x-icon" sizes="any" href="assets/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/yomi.css">
+<script src="assets/yomi.js"></script>
+<!-- yomi:head:end -->
+<title>YomiHub – Chính sách quyền riêng tư / Privacy Policy</title>
+<meta name="description" content="Chính sách quyền riêng tư của ứng dụng YomiHub (Android, Android TV, Windows).">
 <meta property="og:title" content="YomiHub – Chính sách quyền riêng tư / Privacy Policy">
 <meta property="og:description" content="Chính sách quyền riêng tư của ứng dụng YomiHub (Android, Android TV, Windows).">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -17,51 +23,47 @@
 <link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/privacy.html">
 <link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/en/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://yomihub-project.github.io/Yomi-Website/privacy.html">
-<meta name="theme-color" content="#2371e1">
-<link rel="prefetch" href="index.html">
-<link rel="prefetch" href="download.html">
-<link rel="prefetch" href="guide.html">
-<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-
-<!-- Dải banner dốc màu tím -> xanh dương -> ngọc -->
-<header class="banner-band">
-  <div class="banner-container">
-    <div class="top-bar">
-      <a class="brand-link" href="index.html">
-        <img class="brand-logo" src="assets/icon-512.png" alt="Logo YomiHub" width="40" height="40">
-        <span>YomiHub</span>
-      </a>
-      <div class="top-actions">
-        <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
-          <a class="lang-opt active" href="privacy.html" hreflang="vi" lang="vi" aria-current="true">VI</a>
-          <a class="lang-opt" href="en/privacy.html" hreflang="en" lang="en">EN</a>
-        </div>
-        <a class="btn-top" href="download.html">Tải bản mới nhất</a>
-      </div>
+<body class="p-hub page-privacy">
+<!-- yomi:header:start -->
+<a class="skip-link" href="#content">Bỏ qua tới nội dung</a>
+<header class="site-header">
+<div class="eco-bar">
+  <div class="container eco-inner">
+    <a class="eco-brand" href="projects/index.html"><img src="assets/yomi-project-logo.png" alt="" width="26" height="26"><span>Yomi-Project</span></a>
+    <nav class="eco-nav" id="eco-nav" aria-label="Các dự án">
+      <a class="eco-link" href="index.html" aria-current="true"><img src="assets/icon-512.png" alt="" width="20" height="20" loading="lazy"><span>YomiHub</span></a><a class="eco-link" href="applied-astrology/index.html"><img src="applied-astrology/assets/logo-68.png" alt="" width="20" height="20" loading="lazy"><span>Tử Vi</span></a><a class="eco-link" href="yomi-office/index.html"><img src="yomi-office/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Office</span></a><a class="eco-link" href="game-mod/index.html"><img src="game-mod/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Game Mod</span></a><a class="eco-link eco-text" href="projects/index.html"><span>Giới thiệu</span></a><a class="eco-link eco-text" href="links/index.html"><span>Liên kết</span></a>
+    </nav>
+    <div class="eco-actions">
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language"><a class="lang-opt active" aria-current="true" href="privacy.html" hreflang="vi" lang="vi">VI</a><a class="lang-opt" href="en/privacy.html" hreflang="en" lang="en">EN</a></div>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối"><span class="i-sun" aria-hidden="true">☀</span><span class="i-moon" aria-hidden="true">☾</span></button>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="eco-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span><span class="menu-label">Menu</span></button>
     </div>
-
-    <!-- Hero Compact Chính Sách -->
-    <div class="hero-compact">
+  </div>
+</div>
+<div class="product-bar">
+  <div class="container product-inner">
+    <a class="product-brand" href="index.html"><img src="assets/icon-512.png" alt="" width="34" height="34"><span class="product-name">YomiHub</span></a>
+    <nav class="tabs" aria-label="Các trang">
+      <a class="tab" href="index.html">Trang chủ</a><a class="tab" href="download.html">Tải về</a><a class="tab" href="guide.html">Hướng dẫn</a><a class="tab" href="privacy.html" aria-current="page">Quyền riêng tư</a>
+    </nav>
+    <div class="product-actions"><a class="btn btn-ghost btn-sm" href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a><a class="btn btn-primary btn-sm" href="download.html">Tải về</a></div>
+  </div>
+</div>
+</header>
+<!-- yomi:header:end -->
+<div id="content" class="site-content">
+<section class="page-head page-head-icon">
       <div class="hero-compact-text">
         <h1>Chính sách quyền riêng tư</h1>
         <p class="hero-compact-lead">Cập nhật: 20/11/2026 · Áp dụng cho ứng dụng YomiHub (Android, YumiHub Android TV, Windows 10/11 x64)</p>
       </div>
       <img class="hero-compact-icon" src="assets/icon-512.png" alt="Biểu tượng YomiHub" width="72" height="72">
-    </div>
+    </section>
+<!-- Dải banner dốc màu tím -> xanh dương -> ngọc -->
 
-    <!-- 4 mấu đánh dấu trang (bookmark tabs) -->
-    <nav class="bookmark-nav" aria-label="Trang">
-      <a class="tab-link" href="index.html">Trang Chủ</a>
-      <a class="tab-link" href="download.html">Tải Về</a>
-      <a class="tab-link" href="guide.html">Hướng Dẫn</a>
-      <a class="tab-link active" href="privacy.html" aria-current="page">Chính Sách</a>
-    </nav>
-  </div>
-</header>
 
-<!-- Tờ giấy nội dung -->
+
 <main class="wrap">
   <div class="doc-privacy">
     <!-- Mục lục nhỏ đầu trang -->
@@ -119,19 +121,25 @@
     <p style="margin-top: 32px;"><a class="btn btn-secondary" style="color: var(--blue); border-color: var(--blue);" href="index.html">← Về Trang chủ</a></p>
   </div>
 </main>
-
-<footer>
-  <div class="footer-nav">
-    <a href="index.html">Trang Chủ</a>
-    <a href="download.html">Tải về</a>
-    <a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a>
-    <a href="guide.html">Hướng dẫn sử dụng</a>
-    <a href="privacy.html">Chính sách quyền riêng tư</a>
-    <a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Báo lỗi</a>
+</div>
+<!-- yomi:footer:start -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="eco-brand" href="projects/index.html"><img src="assets/yomi-project-logo.png" alt="" width="30" height="30" loading="lazy"><span>Yomi-Project</span></a>
+        <p>Hệ sinh thái ứng dụng mã nguồn mở, miễn phí và tôn trọng quyền riêng tư cho Android, Windows và Linux.</p>
+      </div>
+      <div class="footer-col"><h2 class="footer-title"><img src="assets/icon-512.png" alt="" width="18" height="18" loading="lazy">YomiHub</h2><ul><li><a href="index.html">Trang chủ</a></li><li><a href="download.html">Tải về</a></li><li><a href="guide.html">Hướng dẫn</a></li><li><a href="privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="applied-astrology/assets/logo-68.png" alt="" width="18" height="18" loading="lazy">Yomi-Tử Vi Ứng Dụng</h2><ul><li><a href="applied-astrology/index.html">Trang chủ</a></li><li><a href="applied-astrology/download.html">Tải về</a></li><li><a href="applied-astrology/guide.html">Hướng dẫn</a></li><li><a href="applied-astrology/privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="yomi-office/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Office Open Source</h2><ul><li><a href="yomi-office/index.html">Trang chủ</a></li><li><a href="yomi-office/download.html">Tải về</a></li><li><a href="yomi-office/guide.html">Hướng dẫn</a></li><li><a href="yomi-office/privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="game-mod/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Game Mod Launcher</h2><ul><li><a href="game-mod/index.html">Trang chủ</a></li><li><a href="game-mod/download.html">Tải về</a></li><li><a href="game-mod/guide.html">Hướng dẫn</a></li><li><a href="game-mod/privacy.html">Quyền riêng tư</a></li><li><a href="game-mod/credits.html">Tác giả</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="assets/yomi-project-logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Project</h2><ul><li><a href="projects/index.html">Giới thiệu</a></li><li><a href="links/index.html">Liên kết</a></li><li><a href="https://github.com/YomiHub-Project">GitHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-note">YomiHub là phần mềm mã nguồn mở. Nội dung truyện/phim đến từ trang nguồn của tiện ích bạn tự cài; YomiHub không có máy chủ lưu nội dung.</p>
+      <p>© 2026 Yomi-Project · GNU GPL v3.0 · <a href="https://github.com/YomiHub-Project/Yomi-Website">Mã nguồn website</a></p>
+    </div>
   </div>
-  <p class="footer-disclaimer">YomiHub là phần mềm mã nguồn mở. Nội dung truyện/phim đến từ trang nguồn của tiện ích bạn tự cài; YomiHub không có máy chủ lưu nội dung.</p>
 </footer>
-
+<button type="button" class="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
 <script src="assets/site.js"></script>
+<!-- yomi:footer:end -->
 </body>
 </html>

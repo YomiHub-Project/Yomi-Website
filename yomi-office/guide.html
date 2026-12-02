@@ -1,34 +1,52 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hướng Dẫn Sử Dụng – Yomi-Office Open Source v0.1.8</title>
-  <meta name="description" content="Hướng dẫn cài đặt và sử dụng Yomi-Office Open Source v0.1.8 trên Android và Windows: Word, Excel 525 hàm, PowerPoint, PDF/OCR, CamScanner, MathType, Trợ lý A.I (Free Claude Code), DeX và Cập nhật.">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/guide.html">
-  <link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/guide.html">
-  <link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/en/guide.html">
-  <link rel="stylesheet" href="assets/office.css">
-  <script src="assets/office.js" defer></script>
+<!-- yomi:head:start -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2563eb">
+<meta name="yomi-mode" content="pair">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="stylesheet" href="../assets/yomi.css">
+<script src="../assets/yomi.js"></script>
+<!-- yomi:head:end -->
+<title>Hướng Dẫn Sử Dụng – Yomi-Office Open Source v0.1.8</title>
+<meta name="description" content="Hướng dẫn cài đặt và sử dụng Yomi-Office Open Source v0.1.8 trên Android và Windows: Word, Excel 525 hàm, PowerPoint, PDF/OCR, CamScanner, MathType, Trợ lý A.I (Free Claude Code), DeX và Cập nhật.">
+<link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/guide.html">
+<link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/guide.html">
+<link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/yomi-office/en/guide.html">
 </head>
-<body>
-  <header>
-    <a href="index.html" class="logo"><img src="assets/logo.png" alt=""><span>Yomi-Office Open Source</span></a>
-    <nav class="site-nav" aria-label="Các trang">
-      <a href="index.html">Trang Chủ</a>
-      <a href="download.html">Tải Xuống</a>
-      <a href="guide.html" aria-current="page">Hướng Dẫn Sử Dụng</a>
-      <a href="privacy.html">Chính Sách Quyền Riêng Tư</a>
+<body class="p-office page-guide">
+<!-- yomi:header:start -->
+<a class="skip-link" href="#content">Bỏ qua tới nội dung</a>
+<header class="site-header">
+<div class="eco-bar">
+  <div class="container eco-inner">
+    <a class="eco-brand" href="../projects/index.html"><img src="../assets/yomi-project-logo.png" alt="" width="26" height="26"><span>Yomi-Project</span></a>
+    <nav class="eco-nav" id="eco-nav" aria-label="Các dự án">
+      <a class="eco-link" href="../index.html"><img src="../assets/icon-512.png" alt="" width="20" height="20" loading="lazy"><span>YomiHub</span></a><a class="eco-link" href="../applied-astrology/index.html"><img src="../applied-astrology/assets/logo-68.png" alt="" width="20" height="20" loading="lazy"><span>Tử Vi</span></a><a class="eco-link" href="index.html" aria-current="true"><img src="assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Office</span></a><a class="eco-link" href="../game-mod/index.html"><img src="../game-mod/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Game Mod</span></a><a class="eco-link eco-text" href="../projects/index.html"><span>Giới thiệu</span></a><a class="eco-link eco-text" href="../links/index.html"><span>Liên kết</span></a>
     </nav>
-    <div class="nav-actions">
-      <a class="lang-switch" href="en/guide.html" hreflang="en" lang="en">🌐 English</a>
-      <a class="btn-github" href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="eco-actions">
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language"><a class="lang-opt active" aria-current="true" href="guide.html" hreflang="vi" lang="vi">VI</a><a class="lang-opt" href="en/guide.html" hreflang="en" lang="en">EN</a></div>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối"><span class="i-sun" aria-hidden="true">☀</span><span class="i-moon" aria-hidden="true">☾</span></button>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="eco-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span><span class="menu-label">Menu</span></button>
     </div>
-  </header>
-
-  <main>
+  </div>
+</div>
+<div class="product-bar">
+  <div class="container product-inner">
+    <a class="product-brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span class="product-name">Yomi-Office Open Source</span></a>
+    <nav class="tabs" aria-label="Các trang">
+      <a class="tab" href="index.html">Trang chủ</a><a class="tab" href="download.html">Tải về</a><a class="tab" href="guide.html" aria-current="page">Hướng dẫn</a><a class="tab" href="privacy.html">Quyền riêng tư</a>
+    </nav>
+    <div class="product-actions"><a class="btn btn-ghost btn-sm" href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a><a class="btn btn-primary btn-sm" href="download.html">Tải về</a></div>
+  </div>
+</div>
+</header>
+<!-- yomi:header:end -->
+<div id="content" class="site-content">
+<main>
     <section class="hero page-hero">
       <div class="hero-inner">
         <div class="hero-badge">Hướng dẫn chi tiết · Phiên bản 0.1.8</div>
@@ -184,22 +202,25 @@
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-brand"><img src="assets/logo.png" alt=""><span>Yomi-Office Open Source</span></div>
-      <nav class="footer-links" aria-label="Liên kết">
-        <a href="index.html">Trang Chủ</a>
-        <a href="download.html">Tải Xuống</a>
-        <a href="guide.html">Hướng Dẫn Sử Dụng</a>
-        <a href="privacy.html">Chính Sách Quyền Riêng Tư</a>
-        <a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/releases">Tất cả phiên bản</a>
-        <a href="en/guide.html" hreflang="en" lang="en">English</a>
-        <a href="../index.html">YomiHub</a>
-      </nav>
-      <div class="footer-note">© 2026 YomiHub Project · Phần mềm mã nguồn mở, miễn phí. Microsoft Office, Word, Excel, PowerPoint là nhãn hiệu của Microsoft; Yomi-Office Open Source không liên kết với Microsoft.</div>
+</div>
+<!-- yomi:footer:start -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="eco-brand" href="../projects/index.html"><img src="../assets/yomi-project-logo.png" alt="" width="30" height="30" loading="lazy"><span>Yomi-Project</span></a>
+        <p>Hệ sinh thái ứng dụng mã nguồn mở, miễn phí và tôn trọng quyền riêng tư cho Android, Windows và Linux.</p>
+      </div>
+      <div class="footer-col"><h2 class="footer-title"><img src="../assets/icon-512.png" alt="" width="18" height="18" loading="lazy">YomiHub</h2><ul><li><a href="../index.html">Trang chủ</a></li><li><a href="../download.html">Tải về</a></li><li><a href="../guide.html">Hướng dẫn</a></li><li><a href="../privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../applied-astrology/assets/logo-68.png" alt="" width="18" height="18" loading="lazy">Yomi-Tử Vi Ứng Dụng</h2><ul><li><a href="../applied-astrology/index.html">Trang chủ</a></li><li><a href="../applied-astrology/download.html">Tải về</a></li><li><a href="../applied-astrology/guide.html">Hướng dẫn</a></li><li><a href="../applied-astrology/privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Office Open Source</h2><ul><li><a href="index.html">Trang chủ</a></li><li><a href="download.html">Tải về</a></li><li><a href="guide.html">Hướng dẫn</a></li><li><a href="privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../game-mod/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Game Mod Launcher</h2><ul><li><a href="../game-mod/index.html">Trang chủ</a></li><li><a href="../game-mod/download.html">Tải về</a></li><li><a href="../game-mod/guide.html">Hướng dẫn</a></li><li><a href="../game-mod/privacy.html">Quyền riêng tư</a></li><li><a href="../game-mod/credits.html">Tác giả</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../assets/yomi-project-logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Project</h2><ul><li><a href="../projects/index.html">Giới thiệu</a></li><li><a href="../links/index.html">Liên kết</a></li><li><a href="https://github.com/YomiHub-Project">GitHub</a></li></ul></div>
     </div>
-  </footer>
-  <button class="to-top" aria-label="Về đầu trang">↑</button>
+    <div class="footer-bottom">
+      <p class="footer-note">Microsoft Office, Word, Excel, PowerPoint là nhãn hiệu của Microsoft; Yomi-Office Open Source không liên kết với Microsoft.</p>
+      <p>© 2026 Yomi-Project · GNU GPL v3.0 · <a href="https://github.com/YomiHub-Project/Yomi-Website">Mã nguồn website</a></p>
+    </div>
+  </div>
+</footer>
+<button type="button" class="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
+<script src="assets/office.js"></script>
+<!-- yomi:footer:end -->
 </body>
 </html>

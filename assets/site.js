@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
 /**
  * 1. Language Switcher:
  * - Preserves #hash anchor when switching languages
- * - Saves user language preference to localStorage['yh-lang']
+ * - Saves user language preference to localStorage['yomi-lang']
  */
 function initLanguageSwitcher() {
   const switchContainer = document.querySelector('.lang-switch');
@@ -73,7 +73,7 @@ function initLanguageSwitcher() {
     link.addEventListener('click', (e) => {
       const targetLang = link.getAttribute('lang') || (link.getAttribute('hreflang') === 'en' ? 'en' : 'vi');
       try {
-        localStorage.setItem('yh-lang', targetLang);
+        localStorage.setItem('yomi-lang', targetLang);
       } catch (_) {}
 
       // Preserve hash anchor on navigation
@@ -97,7 +97,7 @@ function initSuggestionBanner() {
 
   let storedLang = null;
   try {
-    storedLang = localStorage.getItem('yh-lang');
+    storedLang = localStorage.getItem('yomi-lang');
   } catch (_) {}
 
   // Only show if user has not explicitly made a language choice yet
@@ -126,7 +126,7 @@ function initSuggestionBanner() {
   if (actionLink) {
     actionLink.addEventListener('click', () => {
       try {
-        localStorage.setItem('yh-lang', 'en');
+        localStorage.setItem('yomi-lang', 'en');
       } catch (_) {}
     });
   }
@@ -136,13 +136,13 @@ function initSuggestionBanner() {
     closeBtn.addEventListener('click', () => {
       banner.remove();
       try {
-        localStorage.setItem('yh-lang', 'vi');
+        localStorage.setItem('yomi-lang', 'vi');
       } catch (_) {}
     });
   }
 
   // Insert banner right below banner band
-  const bannerBand = document.querySelector('.banner-band');
+  const bannerBand = document.querySelector('.site-header');
   if (bannerBand && bannerBand.nextSibling) {
     bannerBand.parentNode.insertBefore(banner, bannerBand.nextSibling);
   } else {

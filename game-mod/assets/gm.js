@@ -1,63 +1,10 @@
-/* Yomi-Game Mod Launcher website – bilingual switch, GitHub Releases loader, Extensions catalog loader */
+/* Yomi-Game Mod Launcher website – GitHub Releases loader, Extensions catalog loader, copy buttons */
 (function () {
-  var LANG_KEY = 'gm_landing_lang';
   var REPO_API = 'https://api.github.com/repos/YomiHub-Project/Yomi-Game-Mode/releases/latest';
   var REPO_URL = 'https://github.com/YomiHub-Project/Yomi-Game-Mode';
   var EXT_CATALOG_URL = 'https://yomihub-project.github.io/Yomi-Website/game-mod/extensions.json';
   var html = document.documentElement;
-
-  function readStorage(k) {
-    try {
-      return window.localStorage.getItem(k);
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function writeStorage(k, v) {
-    try {
-      window.localStorage.setItem(k, v);
-    } catch (_) {}
-  }
-
-  function syncMeta(lang) {
-    var tAttr = lang === 'en' ? 'data-title-en' : 'data-title-vi';
-    var dAttr = lang === 'en' ? 'data-desc-en' : 'data-desc-vi';
-    var nextTitle = html.getAttribute(tAttr);
-    if (nextTitle) document.title = nextTitle;
-    var nextDesc = html.getAttribute(dAttr);
-    if (nextDesc) {
-      var meta = document.querySelector('meta[name="description"]');
-      if (meta) meta.setAttribute('content', nextDesc);
-    }
-  }
-
-  function setLang(l) {
-    var norm = l === 'en' ? 'en' : 'vi';
-    html.setAttribute('lang', norm);
-    writeStorage(LANG_KEY, norm);
-    syncMeta(norm);
-  }
-
-  // Apply initial language immediately before paint
-  (function initLang() {
-    var q = '';
-    try {
-      q = (window.location.search.match(/[?&]lang=(vi|en)\b/i) || [])[1] || '';
-      q = q.toLowerCase();
-    } catch (_) {}
-    var saved = q || readStorage(LANG_KEY);
-    if (saved === 'vi' || saved === 'en') {
-      html.setAttribute('lang', saved);
-      if (q) writeStorage(LANG_KEY, q);
-    } else {
-      html.setAttribute('lang', 'vi');
-    }
-  })();
-
-  window.toggleLanguage = function () {
-    setLang((html.getAttribute('lang') || 'vi') === 'vi' ? 'en' : 'vi');
-  };
+  // Ngôn ngữ, menu, nút lên đầu trang: xử lý chung trong assets/yomi.js
 
   function formatBytes(bytes) {
     if (typeof bytes !== 'number' || !isFinite(bytes) || bytes <= 0) return '';
@@ -66,26 +13,6 @@
     return bytes + ' B';
   }
 
-  function initHeaderAndScroll() {
-    var hd = document.querySelector('header');
-    var bt = document.querySelector('.nav-toggle');
-    if (hd && bt) {
-      bt.addEventListener('click', function () {
-        var open = hd.classList.toggle('open');
-        bt.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-    }
-
-    var topBtn = document.querySelector('.to-top');
-    if (topBtn) {
-      window.addEventListener('scroll', function () {
-        topBtn.classList.toggle('show', window.scrollY > 520);
-      }, { passive: true });
-      topBtn.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    }
-  }
 
   function initCopyButtons() {
     var buttons = document.querySelectorAll('.btn-copy[data-copy-text]');
@@ -403,8 +330,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    syncMeta((html.getAttribute('lang') || 'vi') === 'en' ? 'en' : 'vi');
-    initHeaderAndScroll();
     initCopyButtons();
     initReleaseLoader();
     initExtensionsCatalog();
