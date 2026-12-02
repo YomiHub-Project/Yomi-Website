@@ -7,11 +7,12 @@ WordPress.com gói Free không chạy JavaScript và không nạp tệp CSS riê
   * tách trang song ngữ thành 2 bản (vi / en); nút VI/EN thành liên kết sang trang WordPress kia;
   * đổi liên kết nội bộ sang đường dẫn WordPress (trang không có bản WordPress → link GitHub Pages);
   * bỏ phần chỉ chạy được bằng JS (nút sáng/tối, menu điện thoại, tìm kiếm, nút chép, SHA-256 chờ xác minh…);
-  * bản WordPress của Tử Vi và Office không chứa liên kết tới YomiHub (giữ quy ước cũ).
+  * bản WordPress của Tử Vi và Office không chứa liên kết tới YomiHub (giữ quy ước cũ);
+  * Game Mod: Kho Extension (JS đọc extensions.json) được dựng sẵn thành thẻ tĩnh, bỏ dòng "đang kiểm tra bản mới".
 
 Dùng (cần beautifulsoup4 + soupsieve):
     python3 tools/wp_export.py                 # xuất tất cả vào wp-export/
-    python3 tools/wp_export.py hub aa          # chỉ một số phần: hub, aa, office, yp
+    python3 tools/wp_export.py hub aa          # chỉ một số phần: hub, aa, office, gm, yp
 Sau đó dán nội dung từng tệp vào trang WordPress tương ứng (mẫu Blank) – sửa theo ID trang, không tạo trang mới.
 """
 import os
@@ -43,7 +44,10 @@ WP = {
                       'privacy': '/yomi-office-en/privacy/'}},
     'yp': {'vi': {'about': '/yomi-project/', 'links': '/yomi-project/lien-ket/'},
            'en': {'about': '/yomi-project-en/', 'links': '/yomi-project-en/links/'}},
-    # Game Mod chưa có bản WordPress → liên kết về GitHub Pages
+    'gm': {'vi': {'index': '/game-mod/', 'download': '/game-mod/tai-ve/', 'guide': '/game-mod/huong-dan/',
+                  'privacy': '/game-mod/chinh-sach-quyen-rieng-tu/', 'credits': '/game-mod/tac-gia/'},
+           'en': {'index': '/game-mod-en/', 'download': '/game-mod-en/download/', 'guide': '/game-mod-en/guide/',
+                  'privacy': '/game-mod-en/privacy/', 'credits': '/game-mod-en/credits/'}},
 }
 # Bản WordPress không liên kết tới YomiHub
 NO_HUB = {'aa', 'office'}
@@ -56,6 +60,8 @@ def out_name(pid, key, lang):
         return f'applied-astrology/{lang}_{key}.html'
     if pid == 'office':
         return f'yomi-office/{lang}_{key}.html'
+    if pid == 'gm':
+        return f'game-mod/{lang}_{key}.html'
     if pid == 'yp':
         return f'yomi-project/{"projects" if key == "about" else key}-{lang}.html'
     raise KeyError(pid)
@@ -316,6 +322,53 @@ def convert(page, lang):
                 a.string = h.get_text(' ', strip=True)
                 li.append(a)
                 ul.append(li)
+    # Game Mod: dựng sẵn Kho Extension từ game-mod/extensions.json
+    grid = body.select_one('#gm-ext-grid')
+    if grid is not None:
+        import json
+        cat = json.load(open(os.path.join(ROOT, 'game-mod/extensions.json'), encoding='utf-8'))
+        exts = cat.get('extensions', [])
+        meta = body.select_one('#gm-ext-meta')
+        if meta is not None:
+            meta.clear()
+            meta.append(f'{len(exts)} extension chính thức · cập nhật {cat.get("updated", "")}' if lang == 'vi'
+                        else f'{len(exts)} official extensions · updated {cat.get("updated", "")}')
+        for e in exts:
+            name = (e.get('name') or {}).get(lang) or (e.get('name') or {}).get('en') or e.get('id')
+            card = soup.new_tag('div', attrs={'class': 'ext-card'})
+            head = soup.new_tag('div', attrs={'class': 'ext-head'})
+            head.append(soup.new_tag('img', attrs={'class': 'ext-icon', 'src': 'icons/%s.png' % e.get('id'), 'alt': name, 'width': '38', 'height': '38'}))
+            tw = soup.new_tag('div')
+            nm = soup.new_tag('div', attrs={'class': 'ext-name'})
+            nm.string = name
+            ver = soup.new_tag('div', attrs={'class': 'ext-ver'})
+            ver.string = 'ID: %s · v%s' % (e.get('id'), e.get('version', ''))
+            tw.append(nm)
+            tw.append(ver)
+            head.append(tw)
+            card.append(head)
+            badges = soup.new_tag('div', attrs={'class': 'ext-badges'})
+            if e.get('modType'):
+                t = soup.new_tag('span', attrs={'class': 'ext-tag'})
+                t.string = str(e['modType']).upper()
+                badges.append(t)
+            if e.get('contentNote'):
+                t = soup.new_tag('span', attrs={'class': 'ext-tag ext-tag-warn'})
+                t.string = 'Lưu ý' if lang == 'vi' else 'Notice'
+                badges.append(t)
+            card.append(badges)
+            note = e.get('contentNote')
+            if note:
+                n = soup.new_tag('div', attrs={'class': 'ext-note'})
+                n.string = note.get(lang) or note.get('en', '') if isinstance(note, dict) else str(note)
+                card.append(n)
+            if e.get('repo'):
+                a = soup.new_tag('a', attrs={'class': 'ext-repo', 'href': 'https://github.com/' + e['repo']})
+                a.string = e['repo'] + ' ↗'
+                card.append(a)
+            grid.append(card)
+    for t in body.select('#gm-ext-fallback, #gm-rel-status'):
+        t.decompose()
     for t in body.select('.dl-size'):
         if re.search(r'Chờ|[Pp]ending', t.get_text()):
             t.decompose()

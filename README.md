@@ -100,22 +100,23 @@ Một số trang có bản sao trên https://yomihubproject.wordpress.com (mẫu
 
 | Phần | Tiếng Việt | English | ID trang WordPress |
 |---|---|---|---|
-| YomiHub | [/](https://yomihubproject.wordpress.com/) | [/en/](https://yomihubproject.wordpress.com/en/) | — |
-| Tử Vi | [/tu-vi-ung-dung/](https://yomihubproject.wordpress.com/tu-vi-ung-dung/) | [/applied-astrology/](https://yomihubproject.wordpress.com/applied-astrology/) | — |
+| YomiHub | [/](https://yomihubproject.wordpress.com/) | [/en/](https://yomihubproject.wordpress.com/en/) | 4–11 |
+| Tử Vi | [/tu-vi-ung-dung/](https://yomihubproject.wordpress.com/tu-vi-ung-dung/) | [/applied-astrology/](https://yomihubproject.wordpress.com/applied-astrology/) | 53, 55–61 |
 | Office | [/yomi-office/](https://yomihubproject.wordpress.com/yomi-office/) | [/yomi-office-en/](https://yomihubproject.wordpress.com/yomi-office-en/) | 9101–9104, 9111–9114 |
+| Game Mod | [/game-mod/](https://yomihubproject.wordpress.com/game-mod/) | [/game-mod-en/](https://yomihubproject.wordpress.com/game-mod-en/) | 9172–9176, 9177–9181 |
 | Yomi-Project | [/yomi-project/](https://yomihubproject.wordpress.com/yomi-project/) | [/yomi-project-en/](https://yomihubproject.wordpress.com/yomi-project-en/) | 9123–9126 |
 
 Nội dung WordPress sinh tự động từ các trang GitHub Pages bằng **một lệnh duy nhất** (cần `beautifulsoup4` và `soupsieve`):
 
 ```bash
-python3 tools/wp_export.py              # xuất cả 28 trang vào wp-export/
-python3 tools/wp_export.py aa office    # chỉ một số phần: hub, aa, office, yp
+python3 tools/wp_export.py              # xuất cả 38 trang vào wp-export/
+python3 tools/wp_export.py aa office    # chỉ một số phần: hub, aa, office, gm, yp
 ```
 
 - Script đọc `assets/yomi.css`, tính sẵn màu (chế độ sáng) rồi ghi vào `style="…"` của từng phần tử, vì WordPress.com không chạy JavaScript và không nạp CSS riêng. Giao diện bản WordPress vì vậy giống hệt GitHub Pages, có đủ thanh menu và chân trang.
-- Trang song ngữ được tách thành bản Việt và bản Anh. Nút VI/EN và các liên kết nội bộ trỏ sang đường dẫn WordPress (bảng `WP` ở đầu script). Trang chưa có bản WordPress (Game Mod) thì trỏ về GitHub Pages.
+- Trang song ngữ được tách thành bản Việt và bản Anh. Nút VI/EN và các liên kết nội bộ trỏ sang đường dẫn WordPress (bảng `WP` ở đầu script). Trang không có trong bảng thì trỏ về GitHub Pages.
 - Bản WordPress của Tử Vi và Office không chứa liên kết tới YomiHub (danh sách `NO_HUB`).
-- Tệp xuất: `wp-export/*.html` (YomiHub), `wp-export/applied-astrology/{vi,en}_*.html`, `wp-export/yomi-office/{vi,en}_*.html`, `wp-export/yomi-project/{projects,links}-{vi,en}.html`. Mỗi tệp là một khối `<!-- wp:html -->`; dán vào trang WordPress tương ứng (mẫu *Blank*).
+- Tệp xuất: `wp-export/*.html` (YomiHub), `wp-export/applied-astrology/{vi,en}_*.html`, `wp-export/yomi-office/{vi,en}_*.html`, `wp-export/game-mod/{vi,en}_*.html`, `wp-export/yomi-project/{projects,links}-{vi,en}.html`. Mỗi tệp là một khối `<!-- wp:html -->`; dán vào trang WordPress tương ứng (mẫu *Blank*).
 - Sửa trang GitHub ⇒ chạy lại lệnh trên rồi **cập nhật nội dung theo ID trang** (không nhập lại hay tạo trang mới, để tránh trùng). `wp-export/yomi-office/yomi-office-wordpress-import.xml` chỉ dùng cho lần nhập đầu tiên.
 
 ## Lịch sử địa chỉ
