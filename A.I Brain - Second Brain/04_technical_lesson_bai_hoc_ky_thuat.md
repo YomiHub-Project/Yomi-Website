@@ -1,0 +1,41 @@
+# 04 · Bài học kỹ thuật (đọc kỹ)
+
+Mỗi mục: **Hiện tượng → Nguyên nhân → Cách xử lý / phòng tránh**. Thêm bài học mới ở cuối, ghi ngày.
+
+## CSS & giao diện
+
+1. **Toàn bộ trang mất CSS, chữ Times New Roman** (02/12/2026) → khi ghép phần `@font-face` cắt từ tệp cũ, khối cuối thiếu `}` nên mọi quy tắc phía sau bị nuốt. → Sau khi ghép/sửa CSS, đếm `{` và `}` (`python3 -c "s=open('assets/yomi.css').read();print(s.count('{'),s.count('}'))"`) và chụp màn hình kiểm tra.
+2. **Trùng tên class giữa các sản phẩm** (`.dl-group` là thẻ ở YomiHub nhưng là tiêu đề ở Tử Vi/Game Mod; `.toc`, `.dl`, `.steps`, `.note`…) → khi gộp CSS phải đặt phạm vi `.p-hub …`, `.p-aa …`, `.p-office …`.
+3. Hero cũ của YomiHub và Yomi-Project nằm **trong `<header>`** – khi đổi khung phải tách ra đưa vào nội dung (`hero-index` → `section.hero.hero-split`, `hero-compact` → `section.page-head.page-head-icon`, `yp-hero` → `section.hero`).
+4. Trang chính sách/tác giả của Tử Vi & Game Mod để `<h1>` trong `.policy-container` → đã đưa ra `.page-head` cho đồng nhất.
+5. Huy hiệu (`.hero-badge`) dài bị xuống dòng trên điện thoại → dùng `border-radius: 14px` thay vì 999px ở màn hẹp; `.platform-item` dùng `inline-block` để chữ không vỡ cột.
+
+## WordPress.com
+
+6. **Không chạy JavaScript, không nạp CSS, lọc thẻ `<style>`** → mọi thứ phải nội tuyến; nội dung do JS dựng (Kho Extension, mục lục hướng dẫn, trạng thái bản phát hành) phải dựng sẵn hoặc bỏ.
+7. **kses lọc các thuộc tính trong `style=""`**: `overflow-x`, `overflow-y`, `overflow-wrap`, `word-break`, `list-style`, `counter-reset`, `counter-increment`, `background-clip`/`-webkit-text-fill-color` (chữ gradient). → `wp_export.py` đổi `overflow-x`→`overflow`, `list-style:none`→`list-style-type:none`; số bước `.steps` viết sẵn bằng `<span>`; không dùng chữ gradient. `word-break` không thay được → URL rất dài có thể tràn ngang trên điện thoại.
+8. `color-mix()` và `var()` không được tính trên WordPress → `wp_export.py` tự tính ra màu hex/rgba.
+9. Không có `@media` → bố cục WordPress là bản máy tính + lưới `repeat(auto-fit, minmax(min(Npx,100%),1fr))` để tự co giãn; thêm `flex-wrap` cho thanh menu.
+10. **Gửi nội dung lớn (50–350 KB/trang) qua công cụ MCP WordPress là không khả thi** → để trình duyệt (đã đăng nhập) tự `fetch` tệp từ GitHub Pages (CORS `*`) rồi `wp.apiFetch` ghi vào trang. Nội dung không đi qua AI.
+11. Cập nhật trang WordPress tạo **revision**, nên có thể hoàn tác trong trình soạn thảo nếu lỡ ghi sai.
+
+## Trình duyệt & điều khiển máy
+
+12. `javascript_tool` (Claude in Chrome) **hết giờ sau 45 giây** dù script vẫn chạy tiếp trong trang → luôn chạy vòng lặp dài ở chế độ nền, ghi kết quả vào `window.__xxx`, rồi đọc lại định kỳ. Trước khi chạy lại, kiểm tra trang đã được sửa chưa (tránh ghi 2 lần).
+13. **Trình duyệt tích hợp của Claude desktop không có phiên đăng nhập WordPress**; lần đầu gọi có thể báo "Could not verify the remote session" (thử lại sau). → Ưu tiên **Claude in Chrome** trên Cốc Cốc của người dùng (đã đăng nhập sẵn).
+14. **Computer use không được thao tác website trong trình duyệt cài trên máy** (Cốc Cốc, Chrome…) – chỉ xem. Muốn thao tác web phải dùng Claude in Chrome hoặc trình duyệt tích hợp, kể cả khi người dùng "cho phép".
+15. **GitHub Desktop qua computer use không dùng được** (02/12/2026): cửa sổ Electron chụp ra trắng/cũ, nhấp và gõ không có tác dụng; còn phải cấp quyền cho cả `githubdesktop.exe` trong thư mục `app-3.7.1`. → Push bằng đường cloud (tệp 02 mục D).
+16. Một số trang trả về JS bị chặn đọc (`[BLOCKED: Cookie/query string data]`) khi kết quả chứa URL có query → đừng trả về `location.href` hay chuỗi có `?…`; trả về số liệu đã tóm tắt.
+
+## Git trên máy người dùng (thư mục kết nối qua `device_bash`)
+
+17. Ổ Windows gắn vào máy ảo làm mọi tệp có quyền thực thi → `git status` báo sửa tất cả. → `git config core.fileMode false` (đã đặt trong repo này).
+18. Mặc định **không xoá được tệp** trong thư mục kết nối (`rm` báo Operation not permitted) – cả git cũng hỏng vì không xoá được `.lock`. → Gọi `device_request_delete_permission` một lần cho thư mục repo trước khi commit/xoá.
+19. Máy ảo trên máy người dùng và máy cloud **đều không vào được `yomihub-project.github.io`** bằng curl (proxy 403). Máy cloud **clone/push GitHub được** qua git proxy (`add_repo`). Kiểm tra website thì dùng trình duyệt.
+20. Ghi đè hàng loạt tệp vào thư mục máy người dùng: tar ở cloud → `device_commit_files` → `tar --overwrite -xf` (không giải nén kiểu thường vì tar sẽ xoá rồi tạo lại tệp).
+21. GitHub báo repo đã đổi địa chỉ → remote chuẩn: `https://github.com/YomiHub-Project/Yomi-Website.git`.
+
+## Nội dung
+
+22. Số liệu dễ lệch giữa các nơi (README ghi Game Mod 0.0.5.1 / 12 game trong khi website đã 0.0.9 / 14 game; trang Liên kết ghi "3 dự án" khi đã có 4). → Khi đổi một con số, `grep` toàn repo tìm mọi nơi nhắc tới.
+23. Khi làm lại giao diện, kiểm chứng **không mất chữ nào**: so tập từ (Counter) của nội dung cũ (bỏ header/footer) với nội dung mới – chỉ được phép mất chữ của menu cũ.

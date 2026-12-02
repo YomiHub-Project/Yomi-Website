@@ -12,6 +12,8 @@ Website chính thức của **Yomi-Project**, hệ sinh thái ứng dụng mã n
 | <img src="game-mod/assets/logo.png" width="20"> **Yomi-Game Mod Launcher** | Trình khởi chạy & quản lý mod hình ảnh/skin cho 14 game · Windows, Android, Linux (Wine/Proton) | [game-mod/](https://yomihub-project.github.io/Yomi-Website/game-mod/) | [Yomi-Game-Mode](https://github.com/YomiHub-Project/Yomi-Game-Mode) |
 | <img src="assets/yomi-project-logo.png" width="20"> **Yomi-Project** | Giới thiệu hệ sinh thái và danh bạ liên kết chính thức | [Giới thiệu](https://yomihub-project.github.io/Yomi-Website/projects/) · [Liên kết](https://yomihub-project.github.io/Yomi-Website/links/) | [Tổ chức GitHub](https://github.com/YomiHub-Project) |
 
+> 🤖 **Dành cho AI / người đóng góp:** đọc thư mục [`A.I Brain - Second Brain/`](A.I%20Brain%20-%20Second%20Brain/00_README_READ_FIRST_DOC_TRUOC.md) (kiến trúc, quy trình, bài học kinh nghiệm, nhật ký) trước khi sửa repo – quy định trong `CLAUDE.md` / `AGENTS.md`.
+
 ## Giao diện và điều hướng
 
 Mọi trang (27 tệp HTML) dùng chung một bộ khung:
@@ -41,6 +43,7 @@ game-mod/assets/gm.js                                 Tải bản mới nhất t
 yomi-office/assets/office.js                          Hiển thị số phiên bản mới nhất
 tools/build_site.py                                   Sinh header / menu / footer cho mọi trang
 tools/wp_export.py, wp-export/                        Xuất trang sang WordPress.com (xem mục Bản WordPress)
+A.I Brain - Second Brain/, CLAUDE.md, AGENTS.md       Bộ nhớ dự án cho AI: kiến trúc, quy trình, bài học, nhật ký
 ```
 
 ## Sửa website
