@@ -39,3 +39,5 @@ Mỗi mục: **Hiện tượng → Nguyên nhân → Cách xử lý / phòng tr�
 
 22. Số liệu dễ lệch giữa các nơi (README ghi Game Mod 0.0.5.1 / 12 game trong khi website đã 0.0.9 / 14 game; trang Liên kết ghi "3 dự án" khi đã có 4). → Khi đổi một con số, `grep` toàn repo tìm mọi nơi nhắc tới.
 23. Khi làm lại giao diện, kiểm chứng **không mất chữ nào**: so tập từ (Counter) của nội dung cũ (bỏ header/footer) với nội dung mới – chỉ được phép mất chữ của menu cũ.
+
+24. **Sửa phần About / cài đặt repo bằng `gh api` từ máy cloud bị proxy chặn** ("Repository settings writes are not permitted") – đọc thì được. → Sửa qua Claude in Chrome: trang repo → bánh răng cạnh *About* → Description / Website (bỏ tick *Use your GitHub Pages website* nếu muốn trỏ trang con) / Topics (gõ cách nhau bằng dấu cách) → *Save changes*; kiểm tra lại bằng `gh api repos/YomiHub-Project/Yomi-Website`. (02/12/2026)

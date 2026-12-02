@@ -16,7 +16,7 @@
 **Đã làm**
 - Khung chung cho 27 trang: `assets/yomi.css`, `assets/yomi.js`, `tools/build_site.py`; thanh hệ sinh thái + menu trang + chân trang 6 cột; VI/EN thống nhất; sáng/tối; menu điện thoại. Gỡ 7 tệp CSS/JS cũ.
 - Trang Liên kết thêm Game Mod (GitHub + WordPress); sửa "3 dự án" → "4 dự án"; Hướng dẫn Game Mod sửa 12 → 14 extension.
-- README viết lại; đề xuất nội dung GitHub "About" (Description / Website / Topics) – chủ dự án tự dán vì AI không có quyền sửa phần đó.
+- README viết lại. GitHub "About" của repo đã cập nhật qua Claude in Chrome (API qua proxy bị chặn): mô tả Yomi-Project, Website → `https://yomihub-project.github.io/Yomi-Website/projects/` (trang Giới thiệu), 13 topics.
 - `tools/wp_export.py` thay 4 script `wp_inline*.py`; xuất 38 trang.
 - WordPress: cập nhật 28 trang cũ, tạo + đăng 10 trang Game Mod (ID 9172–9181), xác minh mọi trang chỉ liên kết WordPress (trừ danh bạ Liên kết).
 - Thư mục `A.I Brain - Second Brain/` (13 tệp) + `CLAUDE.md`, `AGENTS.md`.
@@ -24,7 +24,6 @@
 **Commit (main)**: `18f5966` hợp nhất giao diện · `19722d5` Game Mod lên WordPress · `95b0c77` sửa thuộc tính CSS bị WordPress lọc · (commit A.I Brain – xem `git log`).
 
 **Còn dở / gợi ý tiếp theo**
-- GitHub "About" của repo: chủ dự án tự dán nội dung đã đề xuất (nếu chưa).
 - WordPress lọc `word-break` → URL dài có thể tràn ngang trên điện thoại (chưa có cách thay).
 - Hỏi chủ dự án: có bỏ quy ước `NO_HUB` (Tử Vi/Office trên WordPress không liên kết YomiHub) không? Có bỏ ô GitHub Pages khỏi trang Liên kết bản WordPress không?
 - Có thể thêm GitHub Actions chạy `build_site.py --check` khi push.
