@@ -4,14 +4,14 @@
     "vi": "Yomi-Game Mod — Kho Extension chính thức",
     "en": "Yomi-Game Mod — Official extension catalog"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "app": "https://github.com/YomiHub-Project/Yomi-Game-Mode",
   "guide": "https://github.com/YomiHub-Project/Yomi-Game-Mode/blob/main/docs/EXTENSION_GUIDE.md",
   "extensions": [
     {
       "id": "gi",
       "repo": "YomiHub-Project/Genshin-Impact-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Genshin Impact",
         "en": "Genshin Impact"
@@ -28,7 +28,7 @@
     {
       "id": "hi3",
       "repo": "YomiHub-Project/Honkai-Impact-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Honkai Impact 3rd",
         "en": "Honkai Impact 3rd"
@@ -45,7 +45,7 @@
     {
       "id": "hsr",
       "repo": "YomiHub-Project/Honkai-Star-Rail-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Honkai: Star Rail",
         "en": "Honkai: Star Rail"
@@ -62,7 +62,7 @@
     {
       "id": "wuwa",
       "repo": "YomiHub-Project/Wuthering-Waves-Mod-Tool-Yomi",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "name": {
         "vi": "Wuthering Waves",
         "en": "Wuthering Waves"
@@ -79,7 +79,7 @@
     {
       "id": "zzz",
       "repo": "YomiHub-Project/Zenless-Zone-Zero-Mod-Tool-Yomi",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "name": {
         "vi": "Zenless Zone Zero",
         "en": "Zenless Zone Zero"
@@ -96,7 +96,7 @@
     {
       "id": "ef",
       "repo": "YomiHub-Project/Arknight-Endfield-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Arknights: Endfield",
         "en": "Arknights: Endfield"
@@ -113,7 +113,7 @@
     {
       "id": "tof",
       "repo": "YomiHub-Project/Tower-Of-Fantasy-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Tower of Fantasy",
         "en": "Tower of Fantasy"
@@ -130,7 +130,7 @@
     {
       "id": "ba",
       "repo": "YomiHub-Project/Blue-Archive-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Blue Archive",
         "en": "Blue Archive"
@@ -147,7 +147,7 @@
     {
       "id": "pgr",
       "repo": "YomiHub-Project/Punishing-Gray-Raven-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Punishing: Gray Raven",
         "en": "Punishing: Gray Raven"
@@ -164,7 +164,7 @@
     {
       "id": "ag",
       "repo": "YomiHub-Project/Aether-Gazer-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "Aether Gazer",
         "en": "Aether Gazer"
@@ -181,7 +181,7 @@
     {
       "id": "sds",
       "repo": "YomiHub-Project/The-Seven-Deadly-Sins-Mod-Tool-Yomi",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "name": {
         "vi": "The Seven Deadly Sins",
         "en": "The Seven Deadly Sins"
@@ -198,7 +198,7 @@
     {
       "id": "gta5",
       "repo": "YomiHub-Project/Grand-Theft-Auto-V-Mod-Tool-Yomi",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "vi": "Grand Theft Auto V",
         "en": "Grand Theft Auto V"
@@ -219,7 +219,7 @@
     {
       "id": "w3",
       "repo": "YomiHub-Project/The-Witcher-3-Mod-Tool-Yomi",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "vi": "The Witcher 3: Wild Hunt",
         "en": "The Witcher 3: Wild Hunt"
@@ -241,7 +241,7 @@
     {
       "id": "lol",
       "repo": "YomiHub-Project/League-Of-Legend-Mod-Tool-Yomi",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "vi": "League of Legends",
         "en": "League of Legends"
