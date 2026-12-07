@@ -47,7 +47,7 @@
 <main class="narrow">
     <div class="page-head">
       <h1><span class="vi-only">Hướng Dẫn Sử Dụng</span><span class="en-only">User Guide</span></h1>
-      <p><span class="vi-only">Hướng dẫn cho Yomi-Tử Vi Ứng Dụng v0.0.7 trên Android và Windows: cài đặt, lập lá số, Âm lịch, thư viện, luận giải, cài đặt và sao lưu.</span><span class="en-only">Guide to Yomi-Applied Astrology v0.0.7 on Android and Windows: installing, building a chart, the lunar calendar, library, reading assistant, settings and backup.</span></p>
+      <p><span class="vi-only">Hướng dẫn cho Yomi-Tử Vi Ứng Dụng v0.0.8 trên Android và Windows: cài đặt, lập lá số, Âm lịch, thư viện, luận giải, cài đặt và sao lưu.</span><span class="en-only">Guide to Yomi-Applied Astrology v0.0.8 on Android and Windows: installing, building a chart, the lunar calendar, library, reading assistant, settings and backup.</span></p>
     </div>
     <nav class="toc" aria-label="Mục lục / Contents">
       <a href="#cai-dat"><span class="vi-only">1. Cài đặt</span><span class="en-only">1. Installing</span></a>
@@ -74,14 +74,14 @@
 <div class="tip">Đã có bản cũ? Cài đè trực tiếp, hồ sơ và cài đặt được giữ nguyên.</div>
 <h3>🪟 Windows – Setup.exe (khuyên dùng)</h3>
 <ol>
-  <li>Tải <code>Yomi-AppliedAstrology-0.0.7-windows-Setup.exe</code> và chạy.</li>
+  <li>Tải <code>Yomi-AppliedAstrology-0.0.8-windows-Setup.exe</code> và chạy.</li>
   <li>Nếu SmartScreen cảnh báo (bộ cài dùng chứng chỉ tự ký): bấm <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
   <li>Bộ cài <b>không cần quyền Admin</b>, cài vào <code>%LOCALAPPDATA%\Programs\Applied Astrology</code>, tạo lối tắt trên Desktop và Start Menu, có trình gỡ trong <span class="ui">Apps &amp; features</span>.</li>
 </ol>
 <h3>💼 Windows – Portable (không cần cài)</h3>
 <p>Giải nén <code>windows-portable.zip</code> vào thư mục bất kỳ (kể cả USB), chạy <code>AppliedAstrology.exe</code>. Dữ liệu lưu ngay trong thư mục <code>userdata</code> cạnh tệp chạy, nên có thể mang sang máy khác.</p>
 <h3>🏢 Windows – MSI</h3>
-<p>Chọn đúng kiến trúc: <code>x64</code> (phổ biến), <code>x86</code> (Windows 32-bit), <code>arm64</code> (Windows 10/11 trên ARM). Nhấp đúp để cài, hoặc cài im lặng: <code>msiexec /i Yomi-AppliedAstrology-0.0.7-windows-x64.msi /passive</code>.</p>
+<p>Chọn đúng kiến trúc: <code>x64</code> (phổ biến), <code>x86</code> (Windows 32-bit), <code>arm64</code> (Windows 10/11 trên ARM). Nhấp đúp để cài, hoặc cài im lặng: <code>msiexec /i Yomi-AppliedAstrology-0.0.8-windows-x64.msi /passive</code>.</p>
 <h3>🧩 Windows 10/11 – gói AppX</h3>
 <ol>
   <li>Tải <b>cả 3 tệp</b> <code>.appxbundle</code>, <code>windows-appx-install.bat</code>, <code>signing-certificate.cer</code> vào <b>cùng một thư mục</b>.</li>
@@ -97,14 +97,14 @@
 <div class="tip">Already have an older version? Install over it; profiles and settings are kept.</div>
 <h3>🪟 Windows – Setup.exe (recommended)</h3>
 <ol>
-  <li>Download <code>Yomi-AppliedAstrology-0.0.7-windows-Setup.exe</code> and run it.</li>
+  <li>Download <code>Yomi-AppliedAstrology-0.0.8-windows-Setup.exe</code> and run it.</li>
   <li>If SmartScreen warns you (the installer uses a self-signed certificate): click <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
   <li>The installer needs <b>no admin rights</b>, installs to <code>%LOCALAPPDATA%\Programs\Applied Astrology</code>, adds Desktop and Start Menu shortcuts, and registers an uninstaller in <span class="ui">Apps &amp; features</span>.</li>
 </ol>
 <h3>💼 Windows – Portable (no install)</h3>
 <p>Unzip <code>windows-portable.zip</code> anywhere (a USB stick works), run <code>AppliedAstrology.exe</code>. Data is stored in the <code>userdata</code> folder next to the program, so you can carry it to another PC.</p>
 <h3>🏢 Windows – MSI</h3>
-<p>Pick the right architecture: <code>x64</code> (most PCs), <code>x86</code> (32-bit Windows), <code>arm64</code> (Windows 10/11 on ARM). Double-click to install, or silently: <code>msiexec /i Yomi-AppliedAstrology-0.0.7-windows-x64.msi /passive</code>.</p>
+<p>Pick the right architecture: <code>x64</code> (most PCs), <code>x86</code> (32-bit Windows), <code>arm64</code> (Windows 10/11 on ARM). Double-click to install, or silently: <code>msiexec /i Yomi-AppliedAstrology-0.0.8-windows-x64.msi /passive</code>.</p>
 <h3>🧩 Windows 10/11 – AppX package</h3>
 <ol>
   <li>Download <b>all 3 files</b> <code>.appxbundle</code>, <code>windows-appx-install.bat</code>, <code>signing-certificate.cer</code> into <b>the same folder</b>.</li>
@@ -207,13 +207,15 @@
   <li>611 bài nguyên văn trong 13 chương: Chính Tinh, Can Tinh, Chi Tinh, Các Sao Khác, Các Cung, 72 Cách, An Sao, Hạn, Lá Số Nam, Lá Số Nữ, Từ Điển Tử Vi, 2 Chính Tinh, Các Bộ Sao.</li>
   <li><b>Tìm kiếm</b>: gõ có dấu hoặc không dấu (ví dụ <code>thai duong</code> tìm được “Thái Dương”). Kết quả hiện theo trang, bấm <span class="ui">Xem thêm</span> để hiện tiếp.</li>
   <li>Khi đọc: <span class="ui">Bài trước</span> / <span class="ui">Bài sau</span>, <span class="ui">Đánh dấu</span>, chỉnh <span class="ui">Cỡ chữ</span>. Mở lại thư viện sẽ có nút <span class="ui">Đọc tiếp</span>.</li>
-  <li>Nội dung giữ nguyên văn tiếng Việt. Khi giao diện ở ngôn ngữ khác, nút <span class="ui">Dịch trực tuyến</span> mở Google Dịch trong trình duyệt (cần mạng).</li>
+  <li><b>Bản dịch (từ v0.0.8)</b>: khi giao diện ở ngôn ngữ khác tiếng Việt, mở chương nào thì ứng dụng tải bản dịch của chương đó từ GitHub (cần mạng lần đầu, kiểm tra SHA-256, sau đó đọc được không cần mạng). Bài chưa dịch hiện nguyên văn tiếng Việt kèm thông báo. Nút <span class="ui">Xem bản gốc</span> / <span class="ui">Xem bản dịch</span> chuyển qua lại. Tắt tính năng hoặc xóa bản dịch đã tải trong <span class="ui">Cài Đặt › Ngôn ngữ</span>. Bản dịch mới được bổ sung dần, ứng dụng tự nhận không cần cập nhật.</li>
+  <li>Nút <span class="ui">Dịch trực tuyến</span> mở Google Dịch trong trình duyệt với nguyên văn tiếng Việt (cần mạng).</li>
 </ul></div>
       <div class="en-only"><ul>
   <li>611 original articles in 13 chapters: Major Stars, Stem Stars, Branch Stars, Other Stars, The Palaces, 72 Patterns, Placing the Stars, Periods, Male Charts, Female Charts, Tử Vi Dictionary, Major Star Pairs, Star Groups.</li>
   <li><b>Search</b> with or without Vietnamese accents (e.g. <code>thai duong</code> finds “Thái Dương”). Results come in pages; press <span class="ui">Show more</span> for the next ones.</li>
   <li>While reading: <span class="ui">Previous</span> / <span class="ui">Next</span>, <span class="ui">Bookmark</span>, <span class="ui">Font size</span>. Reopening the library offers <span class="ui">Continue reading</span>.</li>
-  <li>Articles stay in the author's original Vietnamese. With another interface language, <span class="ui">Translate online</span> opens Google Translate in your browser (needs Internet).</li>
+  <li><b>Translations (since v0.0.8)</b>: with an interface language other than Vietnamese, opening a chapter downloads its translation from GitHub (Internet needed the first time, SHA-256 verified, then readable offline). Articles not yet translated show the Vietnamese original with a note. <span class="ui">Show original</span> / <span class="ui">Show translation</span> switches between them. Turn the feature off or delete downloaded translations in <span class="ui">Settings › Language</span>. New translations are added over time and the app picks them up without an update.</li>
+  <li><span class="ui">Translate online</span> opens Google Translate in your browser with the Vietnamese original (needs Internet).</li>
 </ul></div>
     </section>
 

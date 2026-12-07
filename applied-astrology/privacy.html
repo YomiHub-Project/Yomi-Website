@@ -12,7 +12,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>Chính Sách Quyền Riêng Tư - Yomi-Applied Astrology</title>
-<meta name="description" content="Chính sách quyền riêng tư của Yomi-Tử Vi Ứng Dụng: dữ liệu lưu trên máy, kết nối mạng duy nhất là kiểm tra bản cập nhật trên GitHub.">
+<meta name="description" content="Chính sách quyền riêng tư của Yomi-Tử Vi Ứng Dụng: dữ liệu lưu trên máy, chỉ kết nối GitHub để kiểm tra bản cập nhật và tải bản dịch thư viện khi cần.">
 <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html">
 </head>
 <body class="p-aa page-privacy">
@@ -95,16 +95,17 @@
       <!-- Section 3 -->
       <div class="policy-section">
         <h2>
-          <span class="vi-only">3. Kết Nối Mạng Tự Động Duy Nhất: Kiểm Tra Cập Nhật</span>
-          <span class="en-only">3. The Only Automatic Connection: Update Checking</span>
+          <span class="vi-only">3. Kết Nối Mạng Tự Động: Kiểm Tra Cập Nhật &amp; Bản Dịch Thư Viện</span>
+          <span class="en-only">3. Automatic Connections: Update Checking &amp; Library Translations</span>
         </h2>
         <p>
-          <span class="vi-only">Kết nối mạng duy nhất mà ứng dụng tự thực hiện là đọc thông tin bản phát hành mới nhất từ API công khai của GitHub (HTTPS): <code>https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest</code>.</span>
-          <span class="en-only">The only network connection performed by the application is a secure read query to GitHub's public API endpoint: <code>https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest</code>.</span>
+          <span class="vi-only">Ứng dụng tự thực hiện hai loại kết nối, đều tới GitHub qua HTTPS. Thứ nhất là đọc thông tin bản phát hành mới nhất từ API công khai của GitHub (HTTPS): <code>https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest</code>.</span>
+          <span class="en-only">The app makes two kinds of connections on its own, both to GitHub over HTTPS. The first is a read query to GitHub's public API endpoint: <code>https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest</code>.</span>
         </p>
         <ul>
           <li><span class="vi-only">Chỉ xảy ra khi bạn chủ động nhấn "Kiểm Tra Cập Nhật" hoặc khởi chạy app (nếu bạn bật tùy chọn tự kiểm tra).</span><span class="en-only">Triggered only when you manually click "Check for Updates" or upon launch (if update checking is enabled).</span></li>
           <li><span class="vi-only">Ứng dụng chỉ đọc thông tin phiên bản mới nhất; khi bạn đồng ý cập nhật, tệp cài đặt được tải từ GitHub Releases. Ứng dụng không gửi kèm mã nhận dạng thiết bị, tài khoản hay dữ liệu lá số. Như mọi máy chủ web, GitHub nhận được địa chỉ IP của kết nối và tuân theo chính sách quyền riêng tư của GitHub.</span><span class="en-only">The app only reads the latest version information; when you accept an update, the installer is downloaded from GitHub Releases. No device identifier, account or chart data is sent. Like any web server, GitHub sees the IP address of the connection and handles it under GitHub's own privacy policy.</span></li>
+          <li><span class="vi-only"><b>Bản dịch thư viện (từ v0.0.8)</b>: khi bạn chọn ngôn ngữ khác tiếng Việt và mở một chương thư viện, ứng dụng tải tệp bản dịch của chương đó và chỉ mục bản dịch (tối đa 1 lần/ngày) từ <code>https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/</code>, kiểm tra SHA-256 rồi lưu trên máy. Yêu cầu chỉ chứa đường dẫn tệp (mã ngôn ngữ + số chương), không có dữ liệu cá nhân hay lá số. Khi dùng tiếng Việt ứng dụng không tải gì; có thể tắt và xóa bản dịch đã tải trong <i>Cài Đặt › Ngôn ngữ</i>.</span><span class="en-only"><b>Library translations (since v0.0.8)</b>: when you pick a language other than Vietnamese and open a library chapter, the app downloads that chapter's translation file and the translation index (at most once a day) from <code>https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/</code>, verifies its SHA-256 and stores it on your device. The request only contains the file path (language code + chapter number), never personal or chart data. Nothing is downloaded while Vietnamese is selected; you can turn this off and delete downloaded translations in <i>Settings › Language</i>.</span></li>
         </ul>
       </div>
 
