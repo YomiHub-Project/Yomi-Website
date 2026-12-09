@@ -16,7 +16,7 @@
 
 **Tiếp (08:05–08:20)**: chủ dự án đồng ý cài Python → cài Python 3.12, `build_site.py --check` = 0, `wp_export.py hub` xuất 8 trang (privacy không đổi), commit `b79cd06`, đã lên GitHub Pages.
 
-**Còn dở**: chưa ghi 8 trang WordPress (ID 4–11): trình duyệt tích hợp chưa đăng nhập WordPress.com, Claude in Chrome không có trình duyệt nào kết nối. Cần chủ dự án đăng nhập rồi chạy bước E ở tệp 02.
+**WordPress (08:21–08:30)**: chủ dự án đăng nhập WordPress.com trong Cốc Cốc và bật Claude in Chrome → ghi 8 trang ID 4–11 theo bước E tệp 02 (fetch `wp-export/` từ GitHub Pages + `wp.apiFetch`), cả 8 trả `publish`. Trang công khai `/`, `/tai-ve/`, `/huong-dan/`, `/chinh-sach-quyen-rieng-tu/`, `/en/`, `/en-download/`, `/en-guide/`, `/en-privacy/` đều HTTP 200, 6 trang có 0.6.9, không có liên kết `github.io` tới trang HTML. `content.raw` ngắn hơn tệp gửi 0,2–1,4 % (WordPress lọc thuộc tính, như các lần trước). Đã chụp `/`, `/tai-ve/`, `/en/`, `/en-guide/`.
 
 ---
 ## 2026-12-02 · Claude (Opus 5.5, Claude app + Claude Code) · Hợp nhất giao diện, WordPress, A.I Brain
