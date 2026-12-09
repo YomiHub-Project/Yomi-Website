@@ -91,7 +91,7 @@
         <div class="note warn">Máy bật <b>Smart App Control</b> có thể chặn các tệp <code>.exe</code> chưa ký số (<code>Setup.exe</code> và <code>Yomi-VPN.exe</code>); hãy dùng gói <code>.appxbundle</code> kèm chứng chỉ hoặc tạm tắt Smart App Control nếu bạn tin cậy bản phát hành. <b>Windows 7 và Windows 32-bit chưa được hỗ trợ.</b></div>
 
         <h2 id="bat-dich-vu">3. Bật một dịch vụ VPN</h2>
-        <p>Vào tab <b>VPN › Dịch vụ VPN</b>. Mỗi lúc chỉ chạy <b>một</b> dịch vụ: khi bạn bật dịch vụ khác, ứng dụng hiện hộp <b>Chỉ bật được 1 dịch vụ VPN</b> để hỏi xác nhận trước khi tự tắt dịch vụ cũ và chuyển sang dịch vụ mới.</p>
+        <p>Vào tab <b>VPN</b> › <b>Dịch vụ VPN</b>. Mỗi lúc chỉ chạy <b>một</b> dịch vụ: khi bạn bật dịch vụ khác, ứng dụng hiện hộp <b>Chỉ bật được 1 dịch vụ VPN</b> để hỏi xác nhận trước khi tự tắt dịch vụ cũ và chuyển sang dịch vụ mới.</p>
         <p>Muốn nhanh nhất, vào <b>VPN › Quốc gia đích</b>, bấm <b>Chọn quốc gia</b> rồi bấm <b>Kết nối nhanh tới quốc gia này</b>: ứng dụng ưu tiên hồ sơ bạn đã có, nếu không sẽ lấy máy chủ VPN Gate phù hợp.</p>
 
         <h2 id="tor">4. Tor &amp; cầu nối</h2>
@@ -112,15 +112,16 @@
         <h2 id="cau-hinh-rieng">6. OpenVPN, WireGuard, SoftEther, Xray</h2>
         <ul>
           <li><b>OpenVPN / WireGuard:</b> bấm <b>Chọn file</b> (<code>.ovpn</code> / <code>.conf</code>) hoặc <b>Dán cấu hình</b>; dùng menu từng hồ sơ để <b>Gắn quốc gia</b> hoặc <b>Đổi tên / tài khoản</b> (OpenVPN và SoftEther có thêm ô tài khoản/mật khẩu). Trên Windows, OpenVPN dùng qua <b>OpenVPN GUI</b> (OpenVPN Community) và áp cho toàn máy; WireGuard chạy trong lõi Xray tích hợp, không cần driver hay quyền Admin.</li>
-          <li><b>SoftEther VPN / VPN Gate:</b> bấm <b>Tải danh sách máy chủ VPN Gate</b> để lọc theo quốc gia, bật <b>Tự động đổi máy chủ SoftEther</b> để tự xoay vòng theo chu kỳ, hoặc bấm <b>Thêm máy chủ SoftEther (.ovpn)</b> cho máy chủ riêng của bạn.</li>
+          <li><b>SoftEther VPN / VPN Gate:</b> chọn quốc gia ở <b>VPN › Quốc gia đích</b> rồi bấm <b>Tải danh sách máy chủ VPN Gate</b> (danh sách lọc theo quốc gia đó), bật <b>Tự động đổi máy chủ SoftEther</b> để tự xoay vòng theo chu kỳ, hoặc bấm <b>Thêm máy chủ SoftEther (.ovpn)</b> cho máy chủ riêng của bạn.</li>
           <li><b>Mihon Proxy (Xray):</b> bấm <b>Dán link</b> với <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> hoặc <code>ss://</code>. Proxy cục bộ mở tại <code>127.0.0.1:10809</code> (HTTP) và <code>127.0.0.1:10808</code> (SOCKS5).</li>
-          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Proxy riêng:</b> trong mục tương ứng, bạn có thể mở app chính thức, dùng SOCKS5 của AdGuard VPN (mặc định <code>127.0.0.1:1080</code> qua <b>Chỉ Yomi-VPN qua AdGuard VPN (SOCKS5)</b>), nhập <code>.ovpn</code> + tài khoản Urban VPN (83 vị trí), nhập cấu hình Windscribe/Hotspot Shield hoặc cấu hình <b>Proxy riêng (thay cho HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
+          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Proxy riêng:</b> trong mục tương ứng, bạn có thể mở app chính thức, dùng SOCKS5 của AdGuard VPN (mặc định <code>127.0.0.1:1080</code> qua <b>Chỉ YomiHub qua AdGuard VPN (SOCKS5)</b>), nhập <code>.ovpn</code> + tài khoản Urban VPN (83 vị trí), nhập cấu hình Windscribe/Hotspot Shield hoặc cấu hình <b>Proxy riêng (thay cho HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
         </ul>
 
         <h2 id="pham-vi">7. Phạm vi áp dụng &amp; quốc gia</h2>
         <ul>
-          <li><b>Android (<code>VPN › VPN cho ứng dụng ngoài / toàn thiết bị</code>):</b> chọn <b>Chỉ Yomi-VPN</b>, <b>Yomi-VPN và các ứng dụng đã chọn</b> (bấm <b>Chọn ứng dụng</b>, có nút lọc <b>Hiện ứng dụng hệ thống</b>), hoặc <b>Toàn bộ thiết bị</b> (mặc định). <small>(Ở bản 0.0.1, mục <b>Chỉ Yomi-VPN</b> còn hiện nhầm là "Chỉ YomiHub"; sẽ sửa ở bản sau.)</small> <i>Mihon Proxy (Xray)</i> và <i>Proxy riêng</i> chỉ áp dụng cho lưu lượng của Yomi-VPN.</li>
-          <li><b>Windows (<code>VPN › VPN cho toàn bộ máy tính</code>):</b> chọn <b>Chỉ Yomi-VPN</b> hoặc <b>Toàn bộ máy tính</b> (mặc định). Chế độ toàn máy đặt proxy hệ thống <code>127.0.0.1:10809</code> (cho Tor, WARP, WireGuard, Mihon Proxy, Proxy riêng) và khôi phục thiết lập cũ khi tắt hoặc đóng ứng dụng; OpenVPN/SoftEther qua OpenVPN GUI luôn áp cho toàn máy.</li>
+          <li><b>Android (<code>VPN › VPN cho ứng dụng ngoài / toàn thiết bị</code>):</b> chọn <b>Chỉ YomiHub</b> (chỉ chính ứng dụng), <b>YomiHub và các ứng dụng đã chọn</b> (bấm <b>Chọn ứng dụng</b>, có nút lọc <b>Hiện ứng dụng hệ thống</b>), hoặc <b>Toàn bộ thiết bị</b> (mặc định). <i>Mihon Proxy (Xray)</i> và <i>Proxy riêng</i> chỉ áp dụng cho lưu lượng của Yomi-VPN.</li>
+          <li><b>Windows (<code>VPN › VPN cho toàn bộ máy tính</code>):</b> chọn <b>Chỉ YomiHub</b> (chỉ chính ứng dụng) hoặc <b>Toàn bộ máy tính</b> (mặc định). Chế độ toàn máy đặt proxy hệ thống <code>127.0.0.1:10809</code> (cho Tor, WARP, WireGuard, Mihon Proxy, Proxy riêng) và khôi phục thiết lập cũ khi tắt hoặc đóng ứng dụng; OpenVPN/SoftEther qua OpenVPN GUI luôn áp cho toàn máy.</li>
+          <li><small>Ở bản 0.0.1, các mục phạm vi trên (Android: <b>Chỉ YomiHub</b>, <b>YomiHub và các ứng dụng đã chọn</b>; Windows: <b>Chỉ YomiHub</b>) và mục AdGuard VPN còn mang chữ "YomiHub" kế thừa từ YomiHub thay vì "Yomi-VPN"; sẽ sửa ở bản sau.</small></li>
           <li><b>Quốc gia đích (<code>VPN › Quốc gia đích</code>):</b> áp dụng cho nút thoát của Tor, máy chủ VPN Gate chọn tự động và các hồ sơ OpenVPN / WireGuard / Mihon Proxy đã gắn quốc gia. Cloudflare WARP luôn dùng máy chủ gần nhất.</li>
         </ul>
 
@@ -136,7 +137,7 @@
         <h2 id="han-che">11. Hạn chế đã biết</h2>
         <div class="note warn">
           <ul>
-            <li><b>Windows, chế độ Toàn bộ máy tính</b> dùng proxy hệ thống chứ chưa phải đường hầm TUN: ứng dụng bỏ qua proxy, và WebRTC trong trình duyệt, vẫn có thể lộ IP thật. Hãy tắt WebRTC hoặc dùng tiện ích chặn rò rỉ WebRTC (hoặc dùng OpenVPN/SoftEther qua OpenVPN GUI).</li>
+            <li><b>Windows, chế độ Toàn bộ máy tính</b> dùng proxy hệ thống chứ chưa phải đường hầm TUN (áp dụng cho Tor, WARP, WireGuard, Mihon Proxy/Xray và proxy riêng; OpenVPN/SoftEther chạy qua OpenVPN GUI): ứng dụng bỏ qua proxy, và WebRTC trong trình duyệt, vẫn có thể lộ IP thật. Hãy tắt WebRTC hoặc dùng tiện ích chặn rò rỉ WebRTC (hoặc dùng OpenVPN/SoftEther qua OpenVPN GUI).</li>
             <li>Máy Windows <b>ARM64</b> chạy bản x64 qua giả lập nên có thể chậm hơn.</li>
             <li>Trình duyệt mặc định của <b>Android 6</b> không tin chứng chỉ Let's Encrypt mới nên có thể không mở được trang tải; hãy dùng Chrome/Firefox mới hơn. Bản thân ứng dụng đã kèm chứng chỉ gốc nên không bị ảnh hưởng.</li>
           </ul>

@@ -66,12 +66,12 @@
 
         <h2 id="network">2. Network connections the app makes</h2>
         <ul>
-          <li><b>The VPN, proxy and DNS/DoH servers you choose</b> (OpenVPN, WireGuard, SoftEther or Xray profiles, your own proxy, a DoH provider or your own FlareSolverr server).</li>
+          <li><b>The VPN, proxy and DNS/DoH servers you choose</b> (OpenVPN, WireGuard, SoftEther or Xray profiles, your own proxy or a DoH provider).</li>
           <li><b>The Tor network</b> (and Snowflake/obfs4/meek bridges) when you turn on Tor.</li>
           <li><b>Cloudflare WARP</b> (<code>api.cloudflareclient.com</code>, WARP endpoints and <code>www.cloudflare.com/cdn-cgi/trace</code>) when you turn on WARP, to register a free device, verify the tunnel and route traffic.</li>
           <li><b>WireGuard / Xray tunnel probe</b>: when connecting WireGuard or Xray (Mihon Proxy), the app checks reachability via <code>www.gstatic.com/generate_204</code> inside the tunnel.</li>
           <li><b>VPN Gate</b> (<code>vpngate.net</code>, a University of Tsukuba project) when you load or refresh the public server list.</li>
-          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) to check for and download updates when <b>Check automatically on launch</b> is on or when you tap <b>Check for updates</b>.</li>
+          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) to check for and download updates when <b>Check automatically on launch</b> is on (it is on by default; you can turn it off in <b>Settings</b>) or when you tap <b>Check for updates</b>.</li>
           <li><b>Connection check &amp; proxy test</b>: only when you tap <b>Check</b>, the app sends requests to <code>ipinfo.io</code> (falling back to <code>ip-api.com</code> and <code>api.ipify.org</code> if blocked), <code>cloudflare.com</code>, <code>check.torproject.org</code> and <code>edns.ip-api.com</code>; when you tap <b>Test proxy</b>, it queries <code>api.ipify.org</code>.</li>
         </ul>
         <p>As with any Internet connection, these services see the requesting IP address and handle it under their own policies. The VPN/proxy provider you choose can see your traffic — pick one you trust.</p>
@@ -80,13 +80,15 @@
         <ul>
           <li><b>WireGuard &amp; WARP keys</b> (X25519 private key, device ID, token) are created and stored in the app's storage; the private key is never sent to Yomi-Project or any third party.</li>
           <li><b>VPN profiles</b> you import (<code>.ovpn</code>, <code>.conf</code>, Xray links, accounts) are stored locally; Urban VPN certificates and credentials are kept in the operating system's secure storage (<code>FlutterSecureStorage</code>).</li>
-          <li><b>The app log</b> and WebView data stay on your device for you to view and clear.</li>
+          <li><b>The app log</b> stays on your device for you to view and clear.</li>
         </ul>
 
         <h2 id="permissions">4. System permissions</h2>
         <ul>
           <li><b>VPN permission (Android <code>VpnService</code>):</b> used only when you turn on a tunnel (WARP, OpenVPN, WireGuard, SoftEther, or Tor for other apps/the whole device).</li>
           <li><b>Installed apps list (Android <code>QUERY_ALL_PACKAGES</code>):</b> read on the device only, so you can choose which apps use or skip the VPN.</li>
+          <li><b>Notifications and foreground service (Android):</b> show the VPN status and keep the tunnel running while the app is in the background.</li>
+          <li><b>Install packages (Android):</b> used only when you choose to download and install an update in the app.</li>
           <li><b>Install update packages (Android <code>REQUEST_INSTALL_PACKAGES</code>):</b> used only when you choose to install an update APK downloaded from GitHub Releases.</li>
           <li><b>System proxy (Windows):</b> in <b>Whole computer</b> mode, the app backs up your current WinINet proxy settings, applies <code>127.0.0.1:10809</code> and restores them when you turn it off or close the app.</li>
         </ul>

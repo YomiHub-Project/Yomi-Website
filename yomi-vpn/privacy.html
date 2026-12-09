@@ -66,12 +66,12 @@
 
         <h2 id="ket-noi-mang">2. Các kết nối mạng ứng dụng thực hiện</h2>
         <ul>
-          <li><b>Máy chủ VPN, proxy, DNS/DoH do bạn chọn</b> (hồ sơ OpenVPN, WireGuard, SoftEther, Xray, proxy riêng, nhà cung cấp DoH hoặc máy chủ FlareSolverr của bạn).</li>
+          <li><b>Máy chủ VPN, proxy, DNS/DoH do bạn chọn</b> (hồ sơ OpenVPN, WireGuard, SoftEther, Xray, proxy riêng hoặc nhà cung cấp DoH).</li>
           <li><b>Mạng Tor</b> (và cầu nối Snowflake/obfs4/meek) khi bạn bật Tor.</li>
           <li><b>Cloudflare WARP</b> (<code>api.cloudflareclient.com</code>, điểm cuối WARP và trang kiểm tra <code>www.cloudflare.com/cdn-cgi/trace</code>) khi bạn bật WARP, để đăng ký thiết bị miễn phí, xác minh đường hầm và định tuyến lưu lượng.</li>
           <li><b>Kiểm tra đường hầm WireGuard / Xray</b>: khi kết nối WireGuard hoặc Xray (Mihon Proxy), ứng dụng kiểm tra thông mạng qua <code>www.gstatic.com/generate_204</code> bên trong đường hầm.</li>
           <li><b>VPN Gate</b> (<code>vpngate.net</code>, dự án của Đại học Tsukuba) khi bạn tải hoặc làm mới danh sách máy chủ công khai.</li>
-          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) để kiểm tra và tải bản cập nhật khi bật <b>Tự kiểm tra khi mở ứng dụng</b> hoặc khi bạn bấm <b>Kiểm tra cập nhật</b>.</li>
+          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) để kiểm tra và tải bản cập nhật khi bật <b>Tự kiểm tra khi mở ứng dụng</b> (bật sẵn, có thể tắt trong <b>Cài đặt</b>) hoặc khi bạn bấm <b>Kiểm tra cập nhật</b>.</li>
           <li><b>Kiểm tra kết nối &amp; kiểm tra proxy</b>: chỉ khi bạn bấm <b>Kiểm tra</b>, ứng dụng gửi yêu cầu tới <code>ipinfo.io</code> (dự phòng <code>ip-api.com</code>, <code>api.ipify.org</code> nếu bị chặn), <code>cloudflare.com</code>, <code>check.torproject.org</code> và <code>edns.ip-api.com</code>; khi bạn bấm <b>Kiểm tra proxy</b>, ứng dụng hỏi <code>api.ipify.org</code>.</li>
         </ul>
         <p>Như mọi kết nối Internet, các dịch vụ này nhìn thấy địa chỉ IP gửi yêu cầu và xử lý nó theo chính sách riêng của họ. Nhà cung cấp VPN/proxy bạn chọn có thể thấy lưu lượng của bạn — hãy chọn nhà cung cấp bạn tin tưởng.</p>
@@ -80,13 +80,15 @@
         <ul>
           <li><b>Khoá WireGuard &amp; WARP</b> (khoá riêng X25519, mã thiết bị, token) được tạo và lưu trong bộ nhớ ứng dụng; khoá riêng không bao giờ gửi tới Yomi-Project hay bên thứ ba.</li>
           <li><b>Hồ sơ VPN</b> bạn nhập (<code>.ovpn</code>, <code>.conf</code>, liên kết Xray, tài khoản) được lưu cục bộ; chứng chỉ và tài khoản Urban VPN được bảo vệ bằng kho lưu trữ an toàn của hệ điều hành (<code>FlutterSecureStorage</code>).</li>
-          <li><b>Nhật ký ứng dụng</b> và dữ liệu WebView chỉ nằm trên máy để bạn tự xem và xoá.</li>
+          <li><b>Nhật ký ứng dụng</b> chỉ nằm trên máy để bạn tự xem và xoá.</li>
         </ul>
 
         <h2 id="quyen">4. Quyền hệ thống</h2>
         <ul>
           <li><b>Quyền VPN (Android <code>VpnService</code>):</b> chỉ dùng khi bạn bật một đường hầm (WARP, OpenVPN, WireGuard, SoftEther hoặc Tor cho ứng dụng khác/toàn thiết bị).</li>
           <li><b>Danh sách ứng dụng đã cài (Android <code>QUERY_ALL_PACKAGES</code>):</b> chỉ đọc trên máy để bạn chọn ứng dụng đi qua hoặc bỏ qua VPN.</li>
+          <li><b>Thông báo và dịch vụ chạy nền (Android):</b> hiển thị trạng thái và giữ đường hầm VPN hoạt động khi ứng dụng ở nền.</li>
+          <li><b>Cài đặt gói (Android):</b> chỉ dùng khi bạn chọn tải và cài bản cập nhật trong ứng dụng.</li>
           <li><b>Cài đặt gói cập nhật (Android <code>REQUEST_INSTALL_PACKAGES</code>):</b> chỉ dùng khi bạn chọn cài gói APK cập nhật tải từ GitHub Releases.</li>
           <li><b>Proxy hệ thống (Windows):</b> ở chế độ <b>Toàn bộ máy tính</b>, ứng dụng sao lưu thiết lập proxy WinINet hiện tại, áp dụng <code>127.0.0.1:10809</code> rồi khôi phục khi tắt hoặc đóng ứng dụng.</li>
         </ul>
@@ -96,7 +98,7 @@
 
         <h2 id="lien-he">6. Mã nguồn mở, thay đổi &amp; liên hệ</h2>
         <p>Yomi-VPN phát hành theo giấy phép GPL-3.0; bạn có thể tự kiểm tra toàn bộ mã nguồn tại <a href="https://github.com/YomiHub-Project/Yomi-VPN">github.com/YomiHub-Project/Yomi-VPN</a>.
-          Khi chính sách thay đổi, ngày hiệu lực ở đầu trang sẽ được cập nhật. Câu hỏi về quyền riêng tư, hãy gửi tại <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>.</p>
+          Khi chính sách thay đổi, ngày hiệu lực ở đầu trang sẽ được cập nhật. Nếu có câu hỏi về quyền riêng tư, hãy gửi tại <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>.</p>
       </div>
     </section>
   </main>
