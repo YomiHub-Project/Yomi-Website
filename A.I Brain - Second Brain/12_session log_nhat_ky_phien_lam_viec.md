@@ -14,7 +14,9 @@
 - `guide.html`, `en/guide.html`: cài Windows (thư mục mặc định, cài đè, giới hạn), mục mới **Gỡ cài đặt trên Windows** (`#go-cai-dat-windows`), Samsung TV thêm tính năng 0.6.9 và mục **Cài gói .wgt lên TV** (`#cai-wgt`).
 - `privacy.html`, `en/privacy.html`: không đổi (URL cố định cho Google OAuth).
 
-**Còn dở**: chưa chạy `wp_export.py` (máy không có Python) → bản WordPress của YomiHub (ID 4–11) vẫn là 0.6.7.
+**Tiếp (08:05–08:20)**: chủ dự án đồng ý cài Python → cài Python 3.12, `build_site.py --check` = 0, `wp_export.py hub` xuất 8 trang (privacy không đổi), commit `b79cd06`, đã lên GitHub Pages.
+
+**Còn dở**: chưa ghi 8 trang WordPress (ID 4–11): trình duyệt tích hợp chưa đăng nhập WordPress.com, Claude in Chrome không có trình duyệt nào kết nối. Cần chủ dự án đăng nhập rồi chạy bước E ở tệp 02.
 
 ---
 ## 2026-12-02 · Claude (Opus 5.5, Claude app + Claude Code) · Hợp nhất giao diện, WordPress, A.I Brain

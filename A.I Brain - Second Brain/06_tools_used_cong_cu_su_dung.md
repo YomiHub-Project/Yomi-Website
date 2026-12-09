@@ -27,3 +27,8 @@ Script cũ `tools/wp_inline*.py` đã bị thay bằng `wp_export.py` (02/12/202
 ## Trên máy người dùng
 
 Windows; Git, Git Bash, GitHub Desktop 3.7.1, Cốc Cốc (có Claude in Chrome), Chrome, Edge, VS Code/Antigravity.
+
+## Python trên máy chủ dự án (từ 09/12/2026)
+
+- Python 3.12.10 (cài bằng `winget install Python.Python.3.12 --scope user`, chủ dự án đồng ý) tại `%LOCALAPPDATA%\Programs\Python\Python312\python.exe`; đã cài `beautifulsoup4` + `soupsieve` (`pip --user`).
+- Lệnh `python` trong PATH có thể vẫn trỏ lối tắt Microsoft Store → gọi đường dẫn đầy đủ, đặt `PYTHONIOENCODING=utf-8` khi chạy `build_site.py` / `wp_export.py`.
