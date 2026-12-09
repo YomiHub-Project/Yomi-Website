@@ -63,6 +63,14 @@ PRODUCTS = [
          pages=['index', 'download', 'guide', 'privacy'], script='yomi-office/assets/office.js',
          note=('Microsoft Office, Word, Excel, PowerPoint là nhãn hiệu của Microsoft; Yomi-Office Open Source không liên kết với Microsoft.',
                'Microsoft Office, Word, Excel, and PowerPoint are trademarks of Microsoft; Yomi-Office Open Source is not affiliated with Microsoft.')),
+    dict(id='vpn', name=('Yomi-VPN', 'Yomi-VPN'), short=('VPN', 'VPN'),
+         tagline=('VPN, Tor & DNS mã hoá cho Android & Windows', 'VPN, Tor & encrypted DNS for Android & Windows'),
+         mode='pair', vi='yomi-vpn/', en='yomi-vpn/en/', logo='yomi-vpn/assets/logo.png',
+         icons=[('icon', 'image/png', 'yomi-vpn/assets/favicon.png', '64x64'), ('apple-touch-icon', '', 'yomi-vpn/assets/logo.png', '')],
+         repo='YomiHub-Project/Yomi-VPN', color='#4f46e5',
+         pages=['index', 'download', 'guide', 'privacy'], script=None,
+         note=('Yomi-VPN không vận hành máy chủ VPN riêng. Cloudflare WARP, Tor, VPN Gate, AdGuard, Urban VPN, Windscribe, Hotspot Shield là nhãn hiệu/dịch vụ của chủ sở hữu tương ứng; Yomi-VPN không liên kết với họ.',
+               'Yomi-VPN runs no VPN servers of its own. Cloudflare WARP, Tor, VPN Gate, AdGuard, Urban VPN, Windscribe and Hotspot Shield belong to their respective owners; Yomi-VPN is not affiliated with them.')),
     dict(id='gm', name=('Yomi-Game Mod Launcher', 'Yomi-Game Mod Launcher'), short=('Game Mod', 'Game Mod'),
          tagline=('Trình khởi chạy & quản lý mod game', 'Native game mod launcher & manager'),
          mode='bi', vi='game-mod/', en='game-mod/', logo='game-mod/assets/logo.png',
@@ -85,7 +93,7 @@ PROD = {p['id']: p for p in PRODUCTS}
 # Đường dẫn riêng cho các trang của Yomi-Project
 YP_PATHS = {'about': 'projects/index.html', 'links': 'links/index.html'}
 # Thứ tự trong thanh chuyển dự án
-SWITCHER = ['hub', 'aa', 'office', 'gm']
+SWITCHER = ['hub', 'aa', 'office', 'vpn', 'gm']
 
 
 def page_path(pid, key, lang):

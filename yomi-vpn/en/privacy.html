@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- yomi:head:start -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4f46e5">
+<meta name="yomi-mode" content="pair">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/logo.png">
+<link rel="stylesheet" href="../../assets/yomi.css">
+<script src="../../assets/yomi.js"></script>
+<!-- yomi:head:end -->
+<title>Privacy Policy – Yomi-VPN</title>
+<meta name="description" content="Yomi-VPN collects no personal data and has no ads or tracking. WireGuard/WARP keys and VPN profiles stay on your device.">
+<link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/privacy.html">
+<link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/privacy.html">
+<link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/privacy.html">
+</head>
+<body class="p-vpn page-privacy">
+<!-- yomi:header:start -->
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header">
+<div class="eco-bar">
+  <div class="container eco-inner">
+    <a class="eco-brand" href="../../projects/index.html"><img src="../../assets/yomi-project-logo.png" alt="" width="26" height="26"><span>Yomi-Project</span></a>
+    <nav class="eco-nav" id="eco-nav" aria-label="Projects">
+      <a class="eco-link" href="../../en/index.html"><img src="../../assets/icon-512.png" alt="" width="20" height="20" loading="lazy"><span>YomiHub</span></a><a class="eco-link" href="../../applied-astrology/index.html"><img src="../../applied-astrology/assets/logo-68.png" alt="" width="20" height="20" loading="lazy"><span>Astrology</span></a><a class="eco-link" href="../../yomi-office/en/index.html"><img src="../../yomi-office/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Office</span></a><a class="eco-link" href="index.html" aria-current="true"><img src="../assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>VPN</span></a><a class="eco-link" href="../../game-mod/index.html"><img src="../../game-mod/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Game Mod</span></a><a class="eco-link eco-text" href="../../projects/index.html"><span>About</span></a><a class="eco-link eco-text" href="../../links/index.html"><span>Links</span></a>
+    </nav>
+    <div class="eco-actions">
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language"><a class="lang-opt" href="../privacy.html" hreflang="vi" lang="vi">VI</a><a class="lang-opt active" aria-current="true" href="privacy.html" hreflang="en" lang="en">EN</a></div>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Toggle light/dark theme" title="Toggle light/dark theme"><span class="i-sun" aria-hidden="true">☀</span><span class="i-moon" aria-hidden="true">☾</span></button>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="eco-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+</div>
+<div class="product-bar">
+  <div class="container product-inner">
+    <a class="product-brand" href="index.html"><img src="../assets/logo.png" alt="" width="34" height="34"><span class="product-name">Yomi-VPN</span></a>
+    <nav class="tabs" aria-label="Pages">
+      <a class="tab" href="index.html">Home</a><a class="tab" href="download.html">Download</a><a class="tab" href="guide.html">Guide</a><a class="tab" href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+    <div class="product-actions"><a class="btn btn-ghost btn-sm" href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a><a class="btn btn-primary btn-sm" href="download.html">Download</a></div>
+  </div>
+</div>
+</header>
+<!-- yomi:header:end -->
+<div id="content" class="site-content">
+<main>
+    <section class="hero page-hero">
+      <div class="hero-inner">
+        <div class="hero-badge">Effective 9 Dec 2026 · Applies to Yomi-VPN on Android &amp; Windows</div>
+        <h1>Privacy Policy</h1>
+        <p>Yomi-VPN has no ads, no tracking and no log-collecting servers — every config and key stays on your device.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="prose">
+        <div class="note ok">
+          <b>In short:</b> Yomi-VPN does not collect, store on a server or sell personal data. It only connects to the VPN/DNS servers you choose, and to a few public services when you turn on the matching feature (listed in section 2).
+        </div>
+
+        <h2 id="no-collection">1. No personal data collection</h2>
+        <p>The app contains no tracking code, no analytics SDK and no ads, and needs no account. The project runs no intermediate server that receives your traffic or connection logs.</p>
+
+        <h2 id="network">2. Network connections the app makes</h2>
+        <ul>
+          <li><b>The VPN, proxy and DNS/DoH servers you choose</b> (OpenVPN, WireGuard, SoftEther or Xray profiles, your own proxy, a DoH provider or your own FlareSolverr server).</li>
+          <li><b>The Tor network</b> (and Snowflake/obfs4/meek bridges) when you turn on Tor.</li>
+          <li><b>Cloudflare WARP</b> (<code>api.cloudflareclient.com</code> and WARP endpoints) when you turn on WARP, to register a free device and route traffic.</li>
+          <li><b>VPN Gate</b> (<code>vpngate.net</code>, a University of Tsukuba project) when you load the public server list.</li>
+          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) to check for and download updates.</li>
+          <li><b>Connection check</b>: only when you tap <b>Check</b>, the app sends requests to <code>ipinfo.io</code>, <code>cloudflare.com</code>, <code>check.torproject.org</code> and <code>edns.ip-api.com</code>.</li>
+        </ul>
+        <p>As with any Internet connection, these services see the requesting IP address and handle it under their own policies. The VPN/proxy provider you choose can see your traffic — pick one you trust.</p>
+
+        <h2 id="storage">3. Keys and configs stay on your device</h2>
+        <ul>
+          <li><b>WireGuard &amp; WARP keys</b> (X25519 private key, device ID, token) are created and stored in the app's storage; the private key is never sent to Yomi-Project or any third party.</li>
+          <li><b>VPN profiles</b> you import (<code>.ovpn</code>, <code>.conf</code>, Xray links, accounts) are stored locally; Urban VPN accounts are kept in the operating system's secure storage.</li>
+          <li><b>The app log</b> and WebView data stay on your device for you to view and clear.</li>
+        </ul>
+
+        <h2 id="permissions">4. System permissions</h2>
+        <ul>
+          <li><b>VPN permission (Android VpnService):</b> used only when you turn on a tunnel (WARP, OpenVPN, WireGuard, SoftEther, or Tor for other apps/the whole device).</li>
+          <li><b>Installed apps list (Android):</b> read on the device only, so you can choose which apps use or skip the VPN.</li>
+          <li><b>System proxy (Windows):</b> in whole-computer mode, the app backs up your current proxy settings, applies <code>127.0.0.1:10809</code> and restores them when you turn it off or close the app.</li>
+        </ul>
+
+        <h2 id="children">5. Children</h2>
+        <p>The app collects no data from anyone, including children under 13.</p>
+
+        <h2 id="contact">6. Open source, changes &amp; contact</h2>
+        <p>Yomi-VPN is released under GPL-3.0; you can review all of its source code at <a href="https://github.com/YomiHub-Project/Yomi-VPN">github.com/YomiHub-Project/Yomi-VPN</a>.
+          When this policy changes, the effective date at the top is updated. Send privacy questions to <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<!-- yomi:footer:start -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="eco-brand" href="../../projects/index.html"><img src="../../assets/yomi-project-logo.png" alt="" width="30" height="30" loading="lazy"><span>Yomi-Project</span></a>
+        <p>Free, open-source and privacy-respecting apps for Android, Windows and Linux.</p>
+      </div>
+      <div class="footer-col"><h2 class="footer-title"><img src="../../assets/icon-512.png" alt="" width="18" height="18" loading="lazy">YomiHub</h2><ul><li><a href="../../en/index.html">Home</a></li><li><a href="../../en/download.html">Download</a></li><li><a href="../../en/guide.html">Guide</a></li><li><a href="../../en/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../applied-astrology/assets/logo-68.png" alt="" width="18" height="18" loading="lazy">Yomi-Applied Astrology</h2><ul><li><a href="../../applied-astrology/index.html">Home</a></li><li><a href="../../applied-astrology/download.html">Download</a></li><li><a href="../../applied-astrology/guide.html">Guide</a></li><li><a href="../../applied-astrology/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../yomi-office/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Office Open Source</h2><ul><li><a href="../../yomi-office/en/index.html">Home</a></li><li><a href="../../yomi-office/en/download.html">Download</a></li><li><a href="../../yomi-office/en/guide.html">Guide</a></li><li><a href="../../yomi-office/en/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-VPN</h2><ul><li><a href="index.html">Home</a></li><li><a href="download.html">Download</a></li><li><a href="guide.html">Guide</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../game-mod/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Game Mod Launcher</h2><ul><li><a href="../../game-mod/index.html">Home</a></li><li><a href="../../game-mod/download.html">Download</a></li><li><a href="../../game-mod/guide.html">Guide</a></li><li><a href="../../game-mod/privacy.html">Privacy</a></li><li><a href="../../game-mod/credits.html">Credits</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../assets/yomi-project-logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Project</h2><ul><li><a href="../../projects/index.html">About</a></li><li><a href="../../links/index.html">Links</a></li><li><a href="https://github.com/YomiHub-Project">GitHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-note">Yomi-VPN runs no VPN servers of its own. Cloudflare WARP, Tor, VPN Gate, AdGuard, Urban VPN, Windscribe and Hotspot Shield belong to their respective owners; Yomi-VPN is not affiliated with them.</p>
+      <p>© 2026 Yomi-Project · GNU GPL v3.0 · <a href="https://github.com/YomiHub-Project/Yomi-Website">Website source</a></p>
+    </div>
+  </div>
+</footer>
+<button type="button" class="to-top" aria-label="Back to top" title="Back to top">↑</button>
+<!-- yomi:footer:end -->
+</body>
+</html>
