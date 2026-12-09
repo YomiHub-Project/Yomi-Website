@@ -9,6 +9,7 @@ Website chính thức của **Yomi-Project**, hệ sinh thái ứng dụng mã n
 | <img src="assets/icon-512.png" width="20"> **YomiHub** | Đọc truyện tranh, tiểu thuyết, xem phim & anime, Tủ Sách Cá Nhân · Android, Android TV, Windows, Samsung TV | [Trang chủ](https://yomihub-project.github.io/Yomi-Website/) · [English](https://yomihub-project.github.io/Yomi-Website/en/) | [YomiHub-Project](https://github.com/YomiHub-Project/YomiHub-Project) |
 | <img src="applied-astrology/assets/logo-68.png" width="20"> **Yomi-Tử Vi Ứng Dụng** (Yomi-Applied Astrology) | Lá số Tử Vi theo phương pháp Bửu Đình, Âm lịch 1900–2099, chạy ngoại tuyến · Android, Windows | [applied-astrology/](https://yomihub-project.github.io/Yomi-Website/applied-astrology/) | [Applied-Astrology-T-Vi-](https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-) |
 | <img src="yomi-office/assets/logo.png" width="20"> **Yomi-Office Open Source** | Bộ văn phòng ngoại tuyến: Word, Excel, PowerPoint, PDF, OCR, MathType, Trợ lý A.I · Android, Windows | [yomi-office/](https://yomihub-project.github.io/Yomi-Website/yomi-office/) · [English](https://yomihub-project.github.io/Yomi-Website/yomi-office/en/) | [Yomi-Office-Open-Source](https://github.com/YomiHub-Project/Yomi-Office-Open-Source) |
+| <img src="yomi-vpn/assets/logo.png" width="20"> **Yomi-VPN** | VPN, Tor, Cloudflare WARP, OpenVPN, WireGuard, SoftEther/VPN Gate, Xray, DNS-over-HTTPS · Android, Windows | [yomi-vpn/](https://yomihub-project.github.io/Yomi-Website/yomi-vpn/) · [English](https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/) | [Yomi-VPN](https://github.com/YomiHub-Project/Yomi-VPN) |
 | <img src="game-mod/assets/logo.png" width="20"> **Yomi-Game Mod Launcher** | Trình khởi chạy & quản lý mod hình ảnh/skin cho 14 game · Windows, Android, Linux (Wine/Proton) | [game-mod/](https://yomihub-project.github.io/Yomi-Website/game-mod/) | [Yomi-Game-Mode](https://github.com/YomiHub-Project/Yomi-Game-Mode) |
 | <img src="assets/yomi-project-logo.png" width="20"> **Yomi-Project** | Giới thiệu hệ sinh thái và danh bạ liên kết chính thức | [Giới thiệu](https://yomihub-project.github.io/Yomi-Website/projects/) · [Liên kết](https://yomihub-project.github.io/Yomi-Website/links/) | [Tổ chức GitHub](https://github.com/YomiHub-Project) |
 
@@ -21,7 +22,7 @@ Mọi trang (27 tệp HTML) dùng chung một bộ khung:
 - **Thanh hệ sinh thái** (trên cùng): chuyển giữa YomiHub, Tử Vi, Office, Game Mod, trang Giới thiệu và Liên kết; nút **VI / EN** và nút **sáng / tối**. Trên điện thoại, danh sách dự án gom vào nút **☰ Menu**.
 - **Thanh trang của dự án**: logo, tên dự án và các trang *Trang chủ · Tải về · Hướng dẫn · Quyền riêng tư* (Game Mod thêm *Tác giả*), kèm nút GitHub và nút Tải về.
 - **Chân trang**: liên kết tới mọi trang của cả 5 mục, GitHub và trang báo lỗi của từng dự án, cùng ghi chú pháp lý của dự án đang xem.
-- **Ngôn ngữ**: YomiHub và Yomi-Office có tệp tiếng Anh riêng (`en/`); Tử Vi, Game Mod, Giới thiệu và Liên kết song ngữ ngay trong trang. Nút VI/EN hoạt động giống nhau ở mọi trang, lựa chọn được ghi nhớ (`localStorage['yomi-lang']`) khi chuyển sang dự án khác. Trang song ngữ vẫn nhận `?lang=en` / `?lang=vi`.
+- **Ngôn ngữ**: YomiHub, Yomi-Office và Yomi-VPN có tệp tiếng Anh riêng (`en/`); Tử Vi, Game Mod, Giới thiệu và Liên kết song ngữ ngay trong trang. Nút VI/EN hoạt động giống nhau ở mọi trang, lựa chọn được ghi nhớ (`localStorage['yomi-lang']`) khi chuyển sang dự án khác. Trang song ngữ vẫn nhận `?lang=en` / `?lang=vi`.
 - **Màu sắc**: giao diện chung, mỗi dự án có một màu nhấn riêng (YomiHub tím, Tử Vi vàng kim, Office xanh dương, Game Mod tím violet, Yomi-Project xanh lam). Có chế độ tối, mặc định theo hệ điều hành.
 - Website vẫn đọc và chuyển trang được khi tắt JavaScript. Phông Be Vietnam Pro tự lưu trữ (`assets/fonts`, giấy phép OFL). Tài nguyên ngoài duy nhất là GitHub Releases API, dùng để lấy phiên bản mới nhất.
 
@@ -32,6 +33,7 @@ index.html, download.html, guide.html, privacy.html   YomiHub (tiếng Việt)
 en/                                                   YomiHub (English)
 applied-astrology/                                    Yomi-Tử Vi Ứng Dụng (song ngữ)
 yomi-office/, yomi-office/en/                         Yomi-Office Open Source (Việt / English)
+yomi-vpn/, yomi-vpn/en/                               Yomi-VPN (Việt / English)
 game-mod/                                             Yomi-Game Mod Launcher (song ngữ)
   ├─ extensions.json, icons/                          Kho Extension chính thức
   └─ hashdb/, hashfix/                                Dữ liệu hash cho công cụ sửa mod
@@ -68,6 +70,7 @@ Thêm một trang mới: chép một trang cùng dự án, giữ 3 cặp chú th
 | YomiHub | Số phiên bản, tên tệp, SHA-256 trong `download.html` và `en/download.html`; mục "Có gì mới" ở `index.html` và `en/index.html`. |
 | Tử Vi | Phiên bản, tên tệp, dung lượng trong `applied-astrology/download.html` (12 liên kết `releases/download/v<ver>/…`) và nút tải ở `applied-astrology/index.html`. |
 | Office | Phiên bản, tên tệp, dung lượng trong `yomi-office/download.html` và `yomi-office/en/download.html`; huy hiệu phiên bản ở trang chủ hai thứ tiếng. |
+| VPN | Phiên bản, tên tệp, dung lượng, SHA-256 trong `yomi-vpn/download.html` và `yomi-vpn/en/download.html` (trang sinh từ một bộ nguồn nên sửa cả hai bản); huy hiệu ở trang chủ hai thứ tiếng. Chưa có trang WordPress. |
 | Game Mod | Phiên bản dự phòng và tên tệp trong `game-mod/download.html` và `game-mod/assets/gm.js`; dòng phiên bản ở `game-mod/index.html` và `guide.html`. |
 | Tất cả | Huy hiệu phiên bản trên `projects/index.html` và `links/index.html`. |
 

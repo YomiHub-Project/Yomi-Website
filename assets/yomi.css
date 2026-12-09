@@ -722,6 +722,7 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
 .yp-project-card.accent-violet { border-top-color: #6a4ce0; }
 .yp-project-card.accent-blue { border-top-color: #c98a1b; }
 .yp-project-card.accent-teal { border-top-color: #2563eb; }
+.yp-project-card.accent-indigo { border-top-color: #4f46e5; }
 .yp-project-card#game-mod, .yp-project-card[id*="game"] { border-top-color: #7c4dff; }
 .yp-project-head { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
 .yp-project-title-wrap { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 240px; }
