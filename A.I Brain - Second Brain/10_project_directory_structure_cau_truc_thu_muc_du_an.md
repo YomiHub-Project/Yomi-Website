@@ -9,6 +9,7 @@ Yomi-Website/
 ├─ en/                                                     YomiHub (en)
 ├─ applied-astrology/              Tử Vi (song ngữ) + assets/logo-68.png
 ├─ yomi-office/, yomi-office/en/   Office (vi / en) + assets/ (logo, favicon, office.js)
+├─ yomi-vpn/, yomi-vpn/en/         Yomi-VPN (vi / en) + assets/ (logo.png, favicon.png)
 ├─ game-mod/                       Game Mod (song ngữ)
 │   ├─ assets/ (logo.png, gm.js)
 │   ├─ extensions.json, icons/<id>.png    Kho Extension (launcher đọc trực tiếp – không đổi đường dẫn)

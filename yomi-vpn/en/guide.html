@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- yomi:head:start -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4f46e5">
+<meta name="yomi-mode" content="pair">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/logo.png">
+<link rel="stylesheet" href="../../assets/yomi.css">
+<script src="../../assets/yomi.js"></script>
+<!-- yomi:head:end -->
+<title>Yomi-VPN User Guide – Tor, WARP, OpenVPN, WireGuard, DoH</title>
+<meta name="description" content="How to install Yomi-VPN on Android and Windows, turn on Tor or Cloudflare WARP, import OpenVPN/WireGuard/Xray configs, pick DNS-over-HTTPS and check for IP leaks.">
+<link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/guide.html">
+<link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/guide.html">
+<link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/guide.html">
+</head>
+<body class="p-vpn page-guide">
+<!-- yomi:header:start -->
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header">
+<div class="eco-bar">
+  <div class="container eco-inner">
+    <a class="eco-brand" href="../../projects/index.html"><img src="../../assets/yomi-project-logo.png" alt="" width="26" height="26"><span>Yomi-Project</span></a>
+    <nav class="eco-nav" id="eco-nav" aria-label="Projects">
+      <a class="eco-link" href="../../en/index.html"><img src="../../assets/icon-512.png" alt="" width="20" height="20" loading="lazy"><span>YomiHub</span></a><a class="eco-link" href="../../applied-astrology/index.html"><img src="../../applied-astrology/assets/logo-68.png" alt="" width="20" height="20" loading="lazy"><span>Astrology</span></a><a class="eco-link" href="../../yomi-office/en/index.html"><img src="../../yomi-office/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Office</span></a><a class="eco-link" href="index.html" aria-current="true"><img src="../assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>VPN</span></a><a class="eco-link" href="../../game-mod/index.html"><img src="../../game-mod/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Game Mod</span></a><a class="eco-link eco-text" href="../../projects/index.html"><span>About</span></a><a class="eco-link eco-text" href="../../links/index.html"><span>Links</span></a>
+    </nav>
+    <div class="eco-actions">
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language"><a class="lang-opt" href="../guide.html" hreflang="vi" lang="vi">VI</a><a class="lang-opt active" aria-current="true" href="guide.html" hreflang="en" lang="en">EN</a></div>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Toggle light/dark theme" title="Toggle light/dark theme"><span class="i-sun" aria-hidden="true">☀</span><span class="i-moon" aria-hidden="true">☾</span></button>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="eco-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+</div>
+<div class="product-bar">
+  <div class="container product-inner">
+    <a class="product-brand" href="index.html"><img src="../assets/logo.png" alt="" width="34" height="34"><span class="product-name">Yomi-VPN</span></a>
+    <nav class="tabs" aria-label="Pages">
+      <a class="tab" href="index.html">Home</a><a class="tab" href="download.html">Download</a><a class="tab" href="guide.html" aria-current="page">Guide</a><a class="tab" href="privacy.html">Privacy</a>
+    </nav>
+    <div class="product-actions"><a class="btn btn-ghost btn-sm" href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a><a class="btn btn-primary btn-sm" href="download.html">Download</a></div>
+  </div>
+</div>
+</header>
+<!-- yomi:header:end -->
+<div id="content" class="site-content">
+<main>
+    <section class="hero page-hero">
+      <div class="hero-inner">
+        <div class="hero-badge">Step-by-step guide · Version 0.0.1</div>
+        <h1>User Guide</h1>
+        <p>From installing on Android &amp; Windows to turning on Tor or WARP, importing your own VPN configs, picking encrypted DNS and checking for IP leaks.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <nav class="toc" aria-label="Contents">
+        <b>Contents</b>
+        <ol>
+          <li><a href="#install-android">Install on Android</a></li>
+          <li><a href="#install-windows">Install on Windows</a></li>
+          <li><a href="#turn-on">Turn on a VPN service</a></li>
+          <li><a href="#tor">Tor &amp; bridges</a></li>
+          <li><a href="#warp">Cloudflare WARP</a></li>
+          <li><a href="#own-config">OpenVPN, WireGuard, SoftEther, Xray</a></li>
+          <li><a href="#scope">Scope &amp; country</a></li>
+          <li><a href="#dns">DNS &amp; DNS-over-HTTPS</a></li>
+          <li><a href="#check">Check your IP &amp; leaks</a></li>
+          <li><a href="#updates">Updating the app</a></li>
+          <li><a href="#limitations">Known limitations</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <h2 id="install-android">1. Install on Android</h2>
+        <ol class="steps">
+          <li>Open <a href="download.html#android">Download › Android</a> on your phone and get the APK for your device (on Android 6.0 pick the one labelled <b>android6</b>).</li>
+          <li>Tap the <code>.apk</code>. The first time you install outside Play Store, Android asks you to allow <b>Install unknown apps</b> for your browser — allow it, then tap <b>Install</b>.</li>
+          <li>The first time you turn on a VPN tunnel, Android shows a <b>Connection request</b> — tap <b>OK</b> to let Yomi-VPN create the tunnel.</li>
+        </ol>
+
+        <h2 id="install-windows">2. Install on Windows</h2>
+        <ul>
+          <li><b>Setup.exe (recommended):</b> run <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code> (installs to <code>%LOCALAPPDATA%\Yomi-VPN</code> with no admin rights needed, Start menu shortcut and uninstaller). If SmartScreen warns you, click <b>More info › Run anyway</b>.</li>
+          <li><b>Portable:</b> unzip <code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code> and run <code>Yomi-VPN.exe</code>.</li>
+          <li><b>.appxbundle:</b> put the 4 files <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> and <code>Install-Yomi-VPN.bat</code> in one folder, then right-click <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. The script adds the certificate to <i>TrustedPeople</i> and installs the package.</li>
+        </ul>
+        <div class="note warn">PCs with <b>Smart App Control</b> on may block unsigned <code>.exe</code> files (<code>Setup.exe</code> and <code>Yomi-VPN.exe</code>); use the <code>.appxbundle</code> package with its certificate, or disable Smart App Control only if you trust this release. <b>Windows 7 and 32-bit Windows are not supported.</b></div>
+
+        <h2 id="turn-on">3. Turn on a VPN service</h2>
+        <p>Go to <b>VPN › VPN service</b>. Only <b>one</b> service runs at a time: when you turn on another one, the app shows an <b>Only 1 VPN service can be enabled</b> dialog asking you to confirm before turning the old one off and switching.</p>
+        <p>For the quickest start, go to <b>VPN › Target country</b>, tap <b>Choose country</b>, then tap <b>Quick connect to this country</b>: the app uses one of your saved profiles first, otherwise a matching VPN Gate server.</p>
+
+        <h2 id="tor">4. Tor &amp; bridges</h2>
+        <ul>
+          <li>In <b>Tor</b>, turn on <b>Enable Tor</b> and wait for the bootstrap progress to reach 100%.</li>
+          <li>If your network blocks Tor, open <b>Bridges (when the network blocks Tor)</b>:
+            <ul>
+              <li><b>Android:</b> defaults to <b>Automatic</b> (direct first, then Snowflake → obfs4 → meek), or pick <b>Snowflake / obfs4 / meek</b>. With <b>Switch bridge automatically when Tor is stuck</b> on, the app switches bridges if bootstrap stalls and remembers the working one for 3 days.</li>
+              <li><b>Windows:</b> defaults to <b>Off</b> (direct connection); pick <b>Snowflake</b>, <b>obfs4</b> or <b>meek</b> if Tor is blocked.</li>
+            </ul>
+          </li>
+          <li>Turn on <b>Kill switch</b> to block routed traffic while Tor isn't ready; use <b>New identity (new Tor circuit)</b> to switch circuits, or turn on <b>Auto change identity</b> and pick an <b>Identity refresh interval</b> (1, 5, 10, 15, 30 or 60 min).</li>
+        </ul>
+
+        <h2 id="warp">5. Cloudflare WARP</h2>
+        <p>In <b>Cloudflare WARP</b>, turn on <b>Enable WARP</b>. The first time, the app registers a free WARP device and keeps the key on your device. If WARP fails, use <b>Recreate WARP account</b>. On both Android and Windows, the app tries several UDP ports (2408, 500, 4500, 1701, 854) and checks connectivity through Cloudflare to get past blocking networks.</p>
+
+        <h2 id="own-config">6. OpenVPN, WireGuard, SoftEther, Xray</h2>
+        <ul>
+          <li><b>OpenVPN / WireGuard:</b> tap <b>Choose file</b> (<code>.ovpn</code> / <code>.conf</code>) or <b>Paste config</b>; use the profile menu to <b>Assign country</b> or <b>Rename / account</b> (OpenVPN and SoftEther also accept username/password). On Windows, OpenVPN runs through <b>OpenVPN GUI</b> (OpenVPN Community) and covers the whole computer; WireGuard runs in the built-in Xray core without a driver or admin rights.</li>
+          <li><b>SoftEther VPN / VPN Gate:</b> choose a country in <b>VPN › Target country</b>, then tap <b>Load VPN Gate server list</b> (the list is filtered by that country), turn on <b>Auto switch SoftEther server</b> to rotate automatically on an interval, or tap <b>Add SoftEther server (.ovpn)</b> for your own server.</li>
+          <li><b>Mihon Proxy (Xray):</b> tap <b>Paste link</b> with a <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> or <code>ss://</code> link. The local proxy listens on <code>127.0.0.1:10809</code> (HTTP) and <code>127.0.0.1:10808</code> (SOCKS5).</li>
+          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Custom proxy:</b> in the matching section, open the official app, use AdGuard VPN's SOCKS5 mode (default <code>127.0.0.1:1080</code> via <b>YomiHub only via AdGuard VPN (SOCKS5)</b>), import your Urban VPN <code>.ovpn</code> + account (83 locations), import Windscribe/Hotspot Shield configs, or set up <b>Custom proxy (instead of HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
+        </ul>
+
+        <h2 id="scope">7. Scope &amp; country</h2>
+        <ul>
+          <li><b>Android (<code>VPN › VPN for external apps / whole device</code>):</b> pick <b>YomiHub only</b> (the app itself), <b>YomiHub and the selected apps</b> (tap <b>Choose app</b>; includes <b>Show system apps</b>), or <b>Whole device</b> (default). <i>Mihon Proxy (Xray)</i> and <i>Custom proxy</i> apply to Yomi-VPN's own traffic only.</li>
+          <li><b>Windows (<code>VPN › VPN for the whole computer</code>):</b> pick <b>YomiHub only</b> (the app itself) or <b>Whole computer</b> (default). Whole-computer mode sets the system proxy to <code>127.0.0.1:10809</code> (for Tor, WARP, WireGuard, Mihon Proxy, Custom proxy) and restores your old settings when you turn it off or close the app; OpenVPN/SoftEther via OpenVPN GUI always cover the whole computer.</li>
+          <li><small>In 0.0.1 the scope options above (Android: <b>YomiHub only</b>, <b>YomiHub and the selected apps</b>; Windows: <b>YomiHub only</b>) and the AdGuard VPN option still say "YomiHub", inherited from YomiHub, instead of "Yomi-VPN"; this will be fixed in the next version.</small></li>
+          <li><b>Target country (<code>VPN › Target country</code>):</b> applies to Tor exit nodes, automatically picked VPN Gate servers, and country-tagged OpenVPN / WireGuard / Mihon Proxy profiles. Cloudflare WARP always uses the nearest server.</li>
+        </ul>
+
+        <h2 id="dns">8. DNS &amp; DNS-over-HTTPS</h2>
+        <p>In the <b>DNS</b> tab, turn on <b>DNS-over-HTTPS (DoH)</b> and open <b>DNS provider</b> to pick one of 12 providers (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) or <b>Custom (your DoH URL)</b> to enter your own DoH URL. With DoH off, open <b>Regular DNS (when DoH is off)</b> to choose <b>Follow current network</b>, presets like <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>, <code>94.140.14.14</code>, <code>208.67.222.222</code>, or <b>Enter another address…</b>. Note: when WARP is on, it uses Cloudflare's <code>1.1.1.1</code> DNS; OpenVPN/WireGuard use the DNS pushed by the VPN server.</p>
+
+        <h2 id="check">9. Check your IP &amp; leaks</h2>
+        <p>In the <b>Check</b> tab (<b>Connection check</b>), tap <b>Check</b> to view <b>App route</b>, <b>Current IP address</b>, <b>Cloudflare (WARP)</b>, <b>Tor</b> and <b>DNS leak test</b> through the app's own route. To check the whole device, open <a href="https://ipleak.net">ipleak.net</a> or <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> in your browser while the VPN is on.</p>
+
+        <h2 id="updates">10. Updating the app</h2>
+        <p>Go to <b>Settings › Check for updates</b>: the app reads GitHub Releases, picks the right package for your device (Android distinguishes <code>android6</code> and CPU ABI; Windows picks <code>Setup.exe</code>) and shows <b>Download and install</b> when a new version is out. <b>Check automatically on launch</b> is on by default. On Android just install over the old version; your settings are kept.</p>
+
+        <h2 id="limitations">11. Known limitations</h2>
+        <div class="note warn">
+          <ul>
+            <li><b>Windows whole-computer mode</b> uses the system proxy, not a TUN tunnel (this applies to Tor, WARP, WireGuard, Mihon Proxy/Xray and custom proxies; OpenVPN/SoftEther run through OpenVPN GUI): apps that ignore the proxy, and WebRTC in browsers, can still reveal your real IP. Turn off WebRTC or use a WebRTC-leak blocker (or use OpenVPN/SoftEther via OpenVPN GUI).</li>
+            <li>Windows <b>ARM64</b> PCs run the x64 build under emulation, so it can be slower.</li>
+            <li>The stock <b>Android 6</b> browser does not trust newer Let's Encrypt certificates, so it may fail to open the download page; use a newer Chrome/Firefox. The app ships its own root certificates and is not affected.</li>
+          </ul>
+        </div>
+
+        <h2 id="faq">12. FAQ</h2>
+        <h3>Does Yomi-VPN run its own VPN servers?</h3>
+        <p>No. The app connects to Tor, Cloudflare WARP, VPN Gate or the servers/configs you choose. The project has no server that sees your traffic.</p>
+        <h3>Does it work with YomiHub?</h3>
+        <p>Yes. Yomi-VPN shares the <code>yomihub_plugin_vpn</code> core with YomiHub; you can use the VPN features inside YomiHub or install Yomi-VPN on its own.</p>
+        <h3>Where do I report a bug?</h3>
+        <p>Open an issue at <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, with your version, device and the contents of <b>Settings › App log</b> (hide your IP first).</p>
+      </div>
+    </section>
+  </main>
+</div>
+<!-- yomi:footer:start -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="eco-brand" href="../../projects/index.html"><img src="../../assets/yomi-project-logo.png" alt="" width="30" height="30" loading="lazy"><span>Yomi-Project</span></a>
+        <p>Free, open-source and privacy-respecting apps for Android, Windows and Linux.</p>
+      </div>
+      <div class="footer-col"><h2 class="footer-title"><img src="../../assets/icon-512.png" alt="" width="18" height="18" loading="lazy">YomiHub</h2><ul><li><a href="../../en/index.html">Home</a></li><li><a href="../../en/download.html">Download</a></li><li><a href="../../en/guide.html">Guide</a></li><li><a href="../../en/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../applied-astrology/assets/logo-68.png" alt="" width="18" height="18" loading="lazy">Yomi-Applied Astrology</h2><ul><li><a href="../../applied-astrology/index.html">Home</a></li><li><a href="../../applied-astrology/download.html">Download</a></li><li><a href="../../applied-astrology/guide.html">Guide</a></li><li><a href="../../applied-astrology/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../yomi-office/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Office Open Source</h2><ul><li><a href="../../yomi-office/en/index.html">Home</a></li><li><a href="../../yomi-office/en/download.html">Download</a></li><li><a href="../../yomi-office/en/guide.html">Guide</a></li><li><a href="../../yomi-office/en/privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-VPN</h2><ul><li><a href="index.html">Home</a></li><li><a href="download.html">Download</a></li><li><a href="guide.html">Guide</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../game-mod/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Game Mod Launcher</h2><ul><li><a href="../../game-mod/index.html">Home</a></li><li><a href="../../game-mod/download.html">Download</a></li><li><a href="../../game-mod/guide.html">Guide</a></li><li><a href="../../game-mod/privacy.html">Privacy</a></li><li><a href="../../game-mod/credits.html">Credits</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/issues">Report a bug</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../../assets/yomi-project-logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Project</h2><ul><li><a href="../../projects/index.html">About</a></li><li><a href="../../links/index.html">Links</a></li><li><a href="https://github.com/YomiHub-Project">GitHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-note">Yomi-VPN runs no VPN servers of its own. Cloudflare WARP, Tor, VPN Gate, AdGuard, Urban VPN, Windscribe and Hotspot Shield belong to their respective owners; Yomi-VPN is not affiliated with them.</p>
+      <p>© 2026 Yomi-Project · GNU GPL v3.0 · <a href="https://github.com/YomiHub-Project/Yomi-Website">Website source</a></p>
+    </div>
+  </div>
+</footer>
+<button type="button" class="to-top" aria-label="Back to top" title="Back to top">↑</button>
+<!-- yomi:footer:end -->
+</body>
+</html>

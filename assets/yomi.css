@@ -149,6 +149,10 @@ html[data-theme="dark"] {
   --accent: #2563eb; --accent-2: #06b6d4; --accent-text: #1d4ed8;
   --hero-grad: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #06b6d4 100%);
 }
+.p-vpn {
+  --accent: #4f46e5; --accent-2: #0ea5b7; --accent-text: #4338ca;
+  --hero-grad: radial-gradient(110% 130% at 88% 8%, rgba(20, 184, 196, 0.38) 0%, rgba(20, 184, 196, 0) 55%), linear-gradient(135deg, #1e1b4b 0%, #3730a3 50%, #2563eb 100%);
+}
 .p-gm {
   --accent: #7c4dff; --accent-2: #14b8a6; --accent-text: #6236e8;
   --hero-grad: radial-gradient(110% 130% at 90% 10%, rgba(42, 211, 189, 0.35) 0%, rgba(42, 211, 189, 0) 55%), linear-gradient(135deg, #1b1446 0%, #3b2a9a 55%, #5b3df0 100%);
@@ -160,12 +164,14 @@ html[data-theme="dark"] {
 html[data-theme="dark"] .p-hub { --accent-text: #b4a2ff; }
 html[data-theme="dark"] .p-aa { --accent: #e5b567; --accent-text: #e9c17f; }
 html[data-theme="dark"] .p-office { --accent: #3b82f6; --accent-text: #8ab4ff; }
+html[data-theme="dark"] .p-vpn { --accent: #6366f1; --accent-text: #a5b4fc; }
 html[data-theme="dark"] .p-gm { --accent: #8f6bff; --accent-text: #c3b2ff; }
 html[data-theme="dark"] .p-yp { --accent-text: #7fb2ff; }
 @media (prefers-color-scheme: dark) {
   html:not([data-theme="light"]) .p-hub { --accent-text: #b4a2ff; }
   html:not([data-theme="light"]) .p-aa { --accent: #e5b567; --accent-text: #e9c17f; }
   html:not([data-theme="light"]) .p-office { --accent: #3b82f6; --accent-text: #8ab4ff; }
+  html:not([data-theme="light"]) .p-vpn { --accent: #6366f1; --accent-text: #a5b4fc; }
   html:not([data-theme="light"]) .p-gm { --accent: #8f6bff; --accent-text: #c3b2ff; }
   html:not([data-theme="light"]) .p-yp { --accent-text: #7fb2ff; }
 }
@@ -502,9 +508,9 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
   color: var(--ink); font-weight: 600; font-size: 0.95rem;
 }
 .p-aa .toc a:hover, .p-gm .toc a:hover { border-color: var(--accent); color: var(--accent-text); text-decoration: none; }
-.p-office .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 0 auto 10px; max-width: 900px; box-shadow: var(--shadow); }
-.p-office .toc b { color: var(--accent-text); }
-.p-office .toc ol { columns: 2; column-gap: 28px; margin: 8px 0 0; }
+.p-office .toc, .p-vpn .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 0 auto 10px; max-width: 900px; box-shadow: var(--shadow); }
+.p-office .toc b, .p-vpn .toc b { color: var(--accent-text); }
+.p-office .toc ol, .p-vpn .toc ol { columns: 2; column-gap: 28px; margin: 8px 0 0; }
 
 /* ==========================================================================
    9. YomiHub
@@ -675,25 +681,25 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
 /* ==========================================================================
    11. Yomi-Office Open Source
    ========================================================================== */
-.p-office .section { padding: 0; margin: 0 0 8px; }
-.p-office .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: -8px 0 8px; }
+.p-office .section, .p-vpn .section { padding: 0; margin: 0 0 8px; }
+.p-office .stats, .p-vpn .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: -8px 0 8px; }
 .stat { padding: 18px; text-align: center; }
 .stat b { display: block; font-size: 1.7rem; color: var(--accent-text); line-height: 1.2; }
 .stat span { color: var(--muted); font-size: 0.88rem; }
-.p-office .card { margin: 0; }
-.p-office .card h3 { margin: 10px 0 6px; }
-.p-office .card p, .p-office .card li { color: var(--muted); font-size: 0.95rem; }
+.p-office .card, .p-vpn .card { margin: 0; }
+.p-office .card h3, .p-vpn .card h3 { margin: 10px 0 6px; }
+.p-office .card p, .p-office .card li, .p-vpn .card p, .p-vpn .card li { color: var(--muted); font-size: 0.95rem; }
 .card.feature-new { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); background: linear-gradient(180deg, var(--surface), color-mix(in srgb, var(--accent) 6%, var(--surface))); }
-.p-office .tag { margin-left: 6px; }
+.p-office .tag, .p-vpn .tag { margin-left: 6px; }
 .prose { max-width: 900px; margin: 0 auto; }
 .prose h2 { color: var(--accent-text); margin: 2.2rem 0 0.7rem; }
 .prose h3 { margin: 1.4rem 0 0.5rem; }
-.p-office a.dl, .p-office .dl {
+.p-office a.dl, .p-office .dl, .p-vpn a.dl, .p-vpn .dl {
   display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9px;
   background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 0.88rem; white-space: nowrap;
 }
-.p-office .dl:hover { filter: brightness(1.08); text-decoration: none; }
-.p-office .size { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 3px; }
+.p-office .dl:hover, .p-vpn .dl:hover { filter: brightness(1.08); text-decoration: none; }
+.p-office .size, .p-vpn .size { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 3px; }
 .big-download { text-align: center; margin: 8px 0 26px; }
 .cta { margin: 48px 0 0; padding: 0; }
 .cta-box { background: var(--hero-grad); color: #fff; border-radius: 22px; padding: 36px 28px; text-align: center; box-shadow: var(--shadow-lg); }
@@ -716,6 +722,7 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
 .yp-project-card.accent-violet { border-top-color: #6a4ce0; }
 .yp-project-card.accent-blue { border-top-color: #c98a1b; }
 .yp-project-card.accent-teal { border-top-color: #2563eb; }
+.yp-project-card.accent-indigo { border-top-color: #4f46e5; }
 .yp-project-card#game-mod, .yp-project-card[id*="game"] { border-top-color: #7c4dff; }
 .yp-project-head { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
 .yp-project-title-wrap { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 240px; }
@@ -803,7 +810,7 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
   .hero-split .hero-cta { justify-content: center; }
   .hero-split .hero-lead, .hero-split p { margin-left: auto; }
   .book-tilt { max-width: 340px; transform: none; }
-  .p-office .stats { grid-template-columns: repeat(2, 1fr); }
+  .p-office .stats, .p-vpn .stats { grid-template-columns: repeat(2, 1fr); }
   .product-actions .btn-ghost { display: none; }
 }
 @media (max-width: 860px) {
@@ -825,7 +832,7 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
   .product-brand { flex: 1 1 auto; font-size: 1rem; }
   .tabs { order: 3; flex: 1 0 100%; margin: 0 -20px; padding: 0 16px 8px; }
   .tab[aria-current="page"]::after { bottom: -8px; }
-  .p-office .toc ol { columns: 1; }
+  .p-office .toc ol, .p-vpn .toc ol { columns: 1; }
   .dl-item { grid-template-columns: 1fr; gap: 8px; }
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -841,7 +848,7 @@ html[data-theme="dark"] .theme-toggle .i-moon { display: inline; }
   .product-brand img { width: 30px; height: 30px; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
   .tabs { margin: 0 -14px; padding: 0 10px 8px; }
-  .p-office .stats { grid-template-columns: 1fr 1fr; }
+  .p-office .stats, .p-vpn .stats { grid-template-columns: 1fr 1fr; }
   .stat b { font-size: 1.35rem; }
 }
 @media (prefers-reduced-motion: reduce) {

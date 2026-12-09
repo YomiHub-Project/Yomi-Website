@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-09 (chiều) · Claude (Claude Code, máy chủ dự án) + Google Antigravity · 4 trang Yomi-VPN
+
+**Yêu cầu của chủ dự án**: "Tạo 4 trang web: Trang Chủ, Tải Xuống, Hướng Dẫn Sử Dụng, Chính Sách Quyền Riêng Tư, cả tiếng Anh lẫn tiếng Việt, rồi chuyển các trang web đó vào repo Yomi-Website"; sau đó "chia việc cho Google Antigravity mà làm".
+
+**Đã làm** (nhánh `claude/project-thread-d374b9`):
+- Sản phẩm mới `vpn` (chế độ pair) trong `tools/build_site.py`, thêm vào `SWITCHER`; màu `.p-vpn` (#4f46e5) trong `assets/yomi.css`; logo/favicon cắt tròn từ `Yomi-VPN/assets/icon/Yomi-VPN_512.png`.
+- 8 trang `yomi-vpn/{index,download,guide,privacy}.html` + `en/`: nội dung theo README, Release v0.0.1 (13 tệp, dung lượng + SHA-256 theo digest Release) và `docs/privacy.html` của repo Yomi-VPN; nêu rõ hạn chế (Windows 7/x86 chưa hỗ trợ, proxy hệ thống có thể rò WebRTC, Smart App Control chặn Setup.exe, trình duyệt Android 6).
+- Thẻ Yomi-VPN ở Giới thiệu, Liên kết (chỉ GitHub Pages + GitHub, không WordPress), README.
+- Kiểm tra: `build_site.py --check` = 0; liên kết nội bộ + #neo OK; Playwright 1366/390px sáng/tối: không lỗi JS, không tràn ngang.
+- Antigravity (đợt 3, /swarm): đối chiếu nội dung với app thật, soát giao diện và câu chữ; tóm tắt ở `audit/audit-0.0.1/antigravity/r3/SUMMARY_website_vpn.md` (thư mục Yomi-VPN trên máy chủ dự án).
+
+**Còn dở**: chưa có trang WordPress cho Yomi-VPN (xem bài học 28); chờ chủ dự án duyệt PR rồi merge vào `main` để lên GitHub Pages.
+
+---
 ## 2026-12-09 · Claude (Claude Code, máy chủ dự án) · YomiHub 0.6.9 trên website
 
 **Yêu cầu của chủ dự án**: "Hãy chỉnh sửa nội dung của các trang web của ứng dụng trên GitHub" (sau khi phát hành YomiHub v0.6.9).

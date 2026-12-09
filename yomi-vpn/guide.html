@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<!-- yomi:head:start -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4f46e5">
+<meta name="yomi-mode" content="pair">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="stylesheet" href="../assets/yomi.css">
+<script src="../assets/yomi.js"></script>
+<!-- yomi:head:end -->
+<title>Hướng Dẫn Sử Dụng Yomi-VPN – Tor, WARP, OpenVPN, WireGuard, DoH</title>
+<meta name="description" content="Hướng dẫn cài Yomi-VPN trên Android và Windows, bật Tor, Cloudflare WARP, nhập cấu hình OpenVPN/WireGuard/Xray, chọn DNS-over-HTTPS và kiểm tra rò rỉ IP.">
+<link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/guide.html">
+<link rel="alternate" hreflang="vi" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/guide.html">
+<link rel="alternate" hreflang="en" href="https://yomihub-project.github.io/Yomi-Website/yomi-vpn/en/guide.html">
+</head>
+<body class="p-vpn page-guide">
+<!-- yomi:header:start -->
+<a class="skip-link" href="#content">Bỏ qua tới nội dung</a>
+<header class="site-header">
+<div class="eco-bar">
+  <div class="container eco-inner">
+    <a class="eco-brand" href="../projects/index.html"><img src="../assets/yomi-project-logo.png" alt="" width="26" height="26"><span>Yomi-Project</span></a>
+    <nav class="eco-nav" id="eco-nav" aria-label="Các dự án">
+      <a class="eco-link" href="../index.html"><img src="../assets/icon-512.png" alt="" width="20" height="20" loading="lazy"><span>YomiHub</span></a><a class="eco-link" href="../applied-astrology/index.html"><img src="../applied-astrology/assets/logo-68.png" alt="" width="20" height="20" loading="lazy"><span>Tử Vi</span></a><a class="eco-link" href="../yomi-office/index.html"><img src="../yomi-office/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Office</span></a><a class="eco-link" href="index.html" aria-current="true"><img src="assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>VPN</span></a><a class="eco-link" href="../game-mod/index.html"><img src="../game-mod/assets/logo.png" alt="" width="20" height="20" loading="lazy"><span>Game Mod</span></a><a class="eco-link eco-text" href="../projects/index.html"><span>Giới thiệu</span></a><a class="eco-link eco-text" href="../links/index.html"><span>Liên kết</span></a>
+    </nav>
+    <div class="eco-actions">
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language"><a class="lang-opt active" aria-current="true" href="guide.html" hreflang="vi" lang="vi">VI</a><a class="lang-opt" href="en/guide.html" hreflang="en" lang="en">EN</a></div>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối"><span class="i-sun" aria-hidden="true">☀</span><span class="i-moon" aria-hidden="true">☾</span></button>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="eco-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+</div>
+<div class="product-bar">
+  <div class="container product-inner">
+    <a class="product-brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span class="product-name">Yomi-VPN</span></a>
+    <nav class="tabs" aria-label="Các trang">
+      <a class="tab" href="index.html">Trang chủ</a><a class="tab" href="download.html">Tải về</a><a class="tab" href="guide.html" aria-current="page">Hướng dẫn</a><a class="tab" href="privacy.html">Quyền riêng tư</a>
+    </nav>
+    <div class="product-actions"><a class="btn btn-ghost btn-sm" href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a><a class="btn btn-primary btn-sm" href="download.html">Tải về</a></div>
+  </div>
+</div>
+</header>
+<!-- yomi:header:end -->
+<div id="content" class="site-content">
+<main>
+    <section class="hero page-hero">
+      <div class="hero-inner">
+        <div class="hero-badge">Hướng dẫn chi tiết · Phiên bản 0.0.1</div>
+        <h1>Hướng Dẫn Sử Dụng</h1>
+        <p>Từ cài đặt trên Android &amp; Windows đến bật Tor, WARP, nhập cấu hình VPN riêng, chọn DNS mã hoá và kiểm tra rò rỉ IP.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <nav class="toc" aria-label="Mục lục">
+        <b>Mục lục</b>
+        <ol>
+          <li><a href="#cai-dat-android">Cài đặt trên Android</a></li>
+          <li><a href="#cai-dat-windows">Cài đặt trên Windows</a></li>
+          <li><a href="#bat-dich-vu">Bật một dịch vụ VPN</a></li>
+          <li><a href="#tor">Tor &amp; cầu nối</a></li>
+          <li><a href="#warp">Cloudflare WARP</a></li>
+          <li><a href="#cau-hinh-rieng">OpenVPN, WireGuard, SoftEther, Xray</a></li>
+          <li><a href="#pham-vi">Phạm vi áp dụng &amp; quốc gia</a></li>
+          <li><a href="#dns">DNS &amp; DNS-over-HTTPS</a></li>
+          <li><a href="#kiem-tra">Kiểm tra IP &amp; rò rỉ</a></li>
+          <li><a href="#cap-nhat">Cập nhật ứng dụng</a></li>
+          <li><a href="#han-che">Hạn chế đã biết</a></li>
+          <li><a href="#hoi-dap">Câu hỏi thường gặp</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <h2 id="cai-dat-android">1. Cài đặt trên Android</h2>
+        <ol class="steps">
+          <li>Mở trang <a href="download.html#android">Tải Xuống › Android</a> trên điện thoại và tải APK đúng loại máy (Android 6.0 chọn APK có chữ <b>android6</b>).</li>
+          <li>Chạm vào tệp <code>.apk</code>. Lần đầu cài ngoài Play Store, Android sẽ hỏi bật <b>Cài ứng dụng không rõ nguồn gốc</b> cho trình duyệt — bật lên rồi bấm <b>Cài đặt</b>.</li>
+          <li>Khi bật đường hầm VPN lần đầu, Android hiện hộp <b>Yêu cầu kết nối</b> — bấm <b>OK</b> để cho phép Yomi-VPN tạo đường hầm.</li>
+        </ol>
+
+        <h2 id="cai-dat-windows">2. Cài đặt trên Windows</h2>
+        <ul>
+          <li><b>Setup.exe (khuyên dùng):</b> chạy <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code> (cài vào <code>%LOCALAPPDATA%\Yomi-VPN</code>, không cần quyền Admin, có lối tắt Start Menu và trình gỡ cài đặt). Nếu SmartScreen cảnh báo, bấm <b>More info › Run anyway</b>.</li>
+          <li><b>Portable:</b> giải nén <code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code> rồi chạy <code>Yomi-VPN.exe</code>.</li>
+          <li><b>.appxbundle:</b> tải cùng thư mục 4 tệp <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> và <code>Install-Yomi-VPN.bat</code>, rồi nhấp chuột phải <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. Script thêm chứng chỉ vào kho <i>TrustedPeople</i> và cài gói.</li>
+        </ul>
+        <div class="note warn">Máy bật <b>Smart App Control</b> có thể chặn các tệp <code>.exe</code> chưa ký số (<code>Setup.exe</code> và <code>Yomi-VPN.exe</code>); hãy dùng gói <code>.appxbundle</code> kèm chứng chỉ hoặc tạm tắt Smart App Control nếu bạn tin cậy bản phát hành. <b>Windows 7 và Windows 32-bit chưa được hỗ trợ.</b></div>
+
+        <h2 id="bat-dich-vu">3. Bật một dịch vụ VPN</h2>
+        <p>Vào tab <b>VPN</b> › <b>Dịch vụ VPN</b>. Mỗi lúc chỉ chạy <b>một</b> dịch vụ: khi bạn bật dịch vụ khác, ứng dụng hiện hộp <b>Chỉ bật được 1 dịch vụ VPN</b> để hỏi xác nhận trước khi tự tắt dịch vụ cũ và chuyển sang dịch vụ mới.</p>
+        <p>Muốn nhanh nhất, vào <b>VPN › Quốc gia đích</b>, bấm <b>Chọn quốc gia</b> rồi bấm <b>Kết nối nhanh tới quốc gia này</b>: ứng dụng ưu tiên hồ sơ bạn đã có, nếu không sẽ lấy máy chủ VPN Gate phù hợp.</p>
+
+        <h2 id="tor">4. Tor &amp; cầu nối</h2>
+        <ul>
+          <li>Trong mục <b>Tor</b>, bật công tắc <b>Bật Tor</b> và chờ tiến độ khởi động đạt 100%.</li>
+          <li>Nếu mạng chặn Tor, vào mục <b>Cầu nối (khi mạng chặn Tor)</b>:
+            <ul>
+              <li><b>Android:</b> mặc định là <b>Tự động</b> (kết nối thẳng rồi thử Snowflake → obfs4 → meek), hoặc chọn cố định <b>Snowflake / obfs4 / meek</b>. Khi bật <b>Tự đổi cầu nối khi Tor bị kẹt</b>, ứng dụng tự thử cầu nối khác lúc bị kẹt và nhớ cầu nối hiệu quả trong 3 ngày.</li>
+              <li><b>Windows:</b> mặc định là <b>Tắt</b> (kết nối thẳng); khi mạng chặn hãy chọn <b>Snowflake</b>, <b>obfs4</b> hoặc <b>meek</b>.</li>
+            </ul>
+          </li>
+          <li>Bật <b>Kill switch</b> để chặn kết nối được định tuyến khi Tor chưa sẵn sàng; dùng <b>Đổi danh tính (mạch Tor mới)</b> để đổi mạch, hoặc bật <b>Tự động đổi danh tính</b> và chọn <b>Thời gian làm mới danh tính</b> (1, 5, 10, 15, 30 hoặc 60 phút).</li>
+        </ul>
+
+        <h2 id="warp">5. Cloudflare WARP</h2>
+        <p>Trong mục <b>Cloudflare WARP</b>, bật công tắc <b>Bật WARP</b>. Lần đầu, ứng dụng tự đăng ký thiết bị WARP miễn phí và lưu khoá trên máy. Nếu WARP lỗi, dùng <b>Tạo lại tài khoản WARP</b>. Trên cả Android và Windows, ứng dụng tự thử nhiều cổng UDP (2408, 500, 4500, 1701, 854) và kiểm tra kết nối qua Cloudflare để vượt mạng chặn.</p>
+
+        <h2 id="cau-hinh-rieng">6. OpenVPN, WireGuard, SoftEther, Xray</h2>
+        <ul>
+          <li><b>OpenVPN / WireGuard:</b> bấm <b>Chọn file</b> (<code>.ovpn</code> / <code>.conf</code>) hoặc <b>Dán cấu hình</b>; dùng menu từng hồ sơ để <b>Gắn quốc gia</b> hoặc <b>Đổi tên / tài khoản</b> (OpenVPN và SoftEther có thêm ô tài khoản/mật khẩu). Trên Windows, OpenVPN dùng qua <b>OpenVPN GUI</b> (OpenVPN Community) và áp cho toàn máy; WireGuard chạy trong lõi Xray tích hợp, không cần driver hay quyền Admin.</li>
+          <li><b>SoftEther VPN / VPN Gate:</b> chọn quốc gia ở <b>VPN › Quốc gia đích</b> rồi bấm <b>Tải danh sách máy chủ VPN Gate</b> (danh sách lọc theo quốc gia đó), bật <b>Tự động đổi máy chủ SoftEther</b> để tự xoay vòng theo chu kỳ, hoặc bấm <b>Thêm máy chủ SoftEther (.ovpn)</b> cho máy chủ riêng của bạn.</li>
+          <li><b>Mihon Proxy (Xray):</b> bấm <b>Dán link</b> với <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> hoặc <code>ss://</code>. Proxy cục bộ mở tại <code>127.0.0.1:10809</code> (HTTP) và <code>127.0.0.1:10808</code> (SOCKS5).</li>
+          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Proxy riêng:</b> trong mục tương ứng, bạn có thể mở app chính thức, dùng SOCKS5 của AdGuard VPN (mặc định <code>127.0.0.1:1080</code> qua <b>Chỉ YomiHub qua AdGuard VPN (SOCKS5)</b>), nhập <code>.ovpn</code> + tài khoản Urban VPN (83 vị trí), nhập cấu hình Windscribe/Hotspot Shield hoặc cấu hình <b>Proxy riêng (thay cho HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
+        </ul>
+
+        <h2 id="pham-vi">7. Phạm vi áp dụng &amp; quốc gia</h2>
+        <ul>
+          <li><b>Android (<code>VPN › VPN cho ứng dụng ngoài / toàn thiết bị</code>):</b> chọn <b>Chỉ YomiHub</b> (chỉ chính ứng dụng), <b>YomiHub và các ứng dụng đã chọn</b> (bấm <b>Chọn ứng dụng</b>, có nút lọc <b>Hiện ứng dụng hệ thống</b>), hoặc <b>Toàn bộ thiết bị</b> (mặc định). <i>Mihon Proxy (Xray)</i> và <i>Proxy riêng</i> chỉ áp dụng cho lưu lượng của Yomi-VPN.</li>
+          <li><b>Windows (<code>VPN › VPN cho toàn bộ máy tính</code>):</b> chọn <b>Chỉ YomiHub</b> (chỉ chính ứng dụng) hoặc <b>Toàn bộ máy tính</b> (mặc định). Chế độ toàn máy đặt proxy hệ thống <code>127.0.0.1:10809</code> (cho Tor, WARP, WireGuard, Mihon Proxy, Proxy riêng) và khôi phục thiết lập cũ khi tắt hoặc đóng ứng dụng; OpenVPN/SoftEther qua OpenVPN GUI luôn áp cho toàn máy.</li>
+          <li><small>Ở bản 0.0.1, các mục phạm vi trên (Android: <b>Chỉ YomiHub</b>, <b>YomiHub và các ứng dụng đã chọn</b>; Windows: <b>Chỉ YomiHub</b>) và mục AdGuard VPN còn mang chữ "YomiHub" kế thừa từ YomiHub thay vì "Yomi-VPN"; sẽ sửa ở bản sau.</small></li>
+          <li><b>Quốc gia đích (<code>VPN › Quốc gia đích</code>):</b> áp dụng cho nút thoát của Tor, máy chủ VPN Gate chọn tự động và các hồ sơ OpenVPN / WireGuard / Mihon Proxy đã gắn quốc gia. Cloudflare WARP luôn dùng máy chủ gần nhất.</li>
+        </ul>
+
+        <h2 id="dns">8. DNS &amp; DNS-over-HTTPS</h2>
+        <p>Trong tab <b>DNS</b>, bật <b>DNS-over-HTTPS (DoH)</b> rồi mở <b>Nhà cung cấp DNS</b> để chọn một trong 12 nhà cung cấp (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) hoặc chọn <b>Tuỳ chỉnh (URL DoH của bạn)</b> để nhập URL DoH riêng. Khi tắt DoH, mở <b>DNS thường (khi tắt DoH)</b> để chọn <b>Theo mạng hiện tại</b>, các mẫu như <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>, <code>94.140.14.14</code>, <code>208.67.222.222</code> hoặc <b>Nhập địa chỉ khác…</b>. Lưu ý: khi WARP bật, WARP dùng DNS <code>1.1.1.1</code>; khi OpenVPN/WireGuard bật, đường hầm dùng DNS do máy chủ VPN cấp.</p>
+
+        <h2 id="kiem-tra">9. Kiểm tra IP &amp; rò rỉ</h2>
+        <p>Trong tab <b>Kiểm tra</b> (màn hình <b>Kiểm tra kết nối</b>), bấm <b>Kiểm tra</b> để xem <b>Đường đi của ứng dụng</b>, <b>Địa chỉ IP hiện tại</b>, trạng thái <b>Cloudflare (WARP)</b>, <b>Tor</b> và <b>Kiểm tra rò rỉ DNS</b> qua đúng đường đi của ứng dụng. Để kiểm cho toàn thiết bị, mở <a href="https://ipleak.net">ipleak.net</a> hoặc <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> trong trình duyệt khi VPN đang bật.</p>
+
+        <h2 id="cap-nhat">10. Cập nhật ứng dụng</h2>
+        <p>Vào <b>Cài đặt › Kiểm tra cập nhật</b>: ứng dụng đọc GitHub Releases, chọn đúng gói cho máy bạn (Android tự phân biệt bản <code>android6</code> và ABI; Windows tải <code>Setup.exe</code>) rồi hiện nút <b>Tải và cài đặt</b> khi có bản mới. Công tắc <b>Tự kiểm tra khi mở ứng dụng</b> được bật sẵn. Trên Android chỉ cần cài đè, cấu hình được giữ nguyên.</p>
+
+        <h2 id="han-che">11. Hạn chế đã biết</h2>
+        <div class="note warn">
+          <ul>
+            <li><b>Windows, chế độ Toàn bộ máy tính</b> dùng proxy hệ thống chứ chưa phải đường hầm TUN (áp dụng cho Tor, WARP, WireGuard, Mihon Proxy/Xray và proxy riêng; OpenVPN/SoftEther chạy qua OpenVPN GUI): ứng dụng bỏ qua proxy, và WebRTC trong trình duyệt, vẫn có thể lộ IP thật. Hãy tắt WebRTC hoặc dùng tiện ích chặn rò rỉ WebRTC (hoặc dùng OpenVPN/SoftEther qua OpenVPN GUI).</li>
+            <li>Máy Windows <b>ARM64</b> chạy bản x64 qua giả lập nên có thể chậm hơn.</li>
+            <li>Trình duyệt mặc định của <b>Android 6</b> không tin chứng chỉ Let's Encrypt mới nên có thể không mở được trang tải; hãy dùng Chrome/Firefox mới hơn. Bản thân ứng dụng đã kèm chứng chỉ gốc nên không bị ảnh hưởng.</li>
+          </ul>
+        </div>
+
+        <h2 id="hoi-dap">12. Câu hỏi thường gặp</h2>
+        <h3>Yomi-VPN có máy chủ VPN riêng không?</h3>
+        <p>Không. Ứng dụng kết nối tới Tor, Cloudflare WARP, VPN Gate hoặc máy chủ/cấu hình do bạn chọn. Dự án không có máy chủ nhận lưu lượng của bạn.</p>
+        <h3>Có dùng chung với YomiHub được không?</h3>
+        <p>Có. Yomi-VPN dùng chung lõi <code>yomihub_plugin_vpn</code> với YomiHub; bạn có thể dùng tính năng VPN ngay trong YomiHub hoặc cài Yomi-VPN riêng.</p>
+        <h3>Báo lỗi ở đâu?</h3>
+        <p>Mở một mục tại <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, kèm phiên bản, thiết bị và nội dung trong <b>Cài đặt › Nhật ký ứng dụng</b> (nhớ che IP của bạn).</p>
+      </div>
+    </section>
+  </main>
+</div>
+<!-- yomi:footer:start -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="eco-brand" href="../projects/index.html"><img src="../assets/yomi-project-logo.png" alt="" width="30" height="30" loading="lazy"><span>Yomi-Project</span></a>
+        <p>Hệ sinh thái ứng dụng mã nguồn mở, miễn phí và tôn trọng quyền riêng tư cho Android, Windows và Linux.</p>
+      </div>
+      <div class="footer-col"><h2 class="footer-title"><img src="../assets/icon-512.png" alt="" width="18" height="18" loading="lazy">YomiHub</h2><ul><li><a href="../index.html">Trang chủ</a></li><li><a href="../download.html">Tải về</a></li><li><a href="../guide.html">Hướng dẫn</a></li><li><a href="../privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/YomiHub-Project/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../applied-astrology/assets/logo-68.png" alt="" width="18" height="18" loading="lazy">Yomi-Tử Vi Ứng Dụng</h2><ul><li><a href="../applied-astrology/index.html">Trang chủ</a></li><li><a href="../applied-astrology/download.html">Tải về</a></li><li><a href="../applied-astrology/guide.html">Hướng dẫn</a></li><li><a href="../applied-astrology/privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../yomi-office/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Office Open Source</h2><ul><li><a href="../yomi-office/index.html">Trang chủ</a></li><li><a href="../yomi-office/download.html">Tải về</a></li><li><a href="../yomi-office/guide.html">Hướng dẫn</a></li><li><a href="../yomi-office/privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Office-Open-Source/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-VPN</h2><ul><li><a href="index.html">Trang chủ</a></li><li><a href="download.html">Tải về</a></li><li><a href="guide.html">Hướng dẫn</a></li><li><a href="privacy.html">Quyền riêng tư</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../game-mod/assets/logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Game Mod Launcher</h2><ul><li><a href="../game-mod/index.html">Trang chủ</a></li><li><a href="../game-mod/download.html">Tải về</a></li><li><a href="../game-mod/guide.html">Hướng dẫn</a></li><li><a href="../game-mod/privacy.html">Quyền riêng tư</a></li><li><a href="../game-mod/credits.html">Tác giả</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode">GitHub</a></li><li><a href="https://github.com/YomiHub-Project/Yomi-Game-Mode/issues">Báo lỗi</a></li></ul></div><div class="footer-col"><h2 class="footer-title"><img src="../assets/yomi-project-logo.png" alt="" width="18" height="18" loading="lazy">Yomi-Project</h2><ul><li><a href="../projects/index.html">Giới thiệu</a></li><li><a href="../links/index.html">Liên kết</a></li><li><a href="https://github.com/YomiHub-Project">GitHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-note">Yomi-VPN không vận hành máy chủ VPN riêng. Cloudflare WARP, Tor, VPN Gate, AdGuard, Urban VPN, Windscribe, Hotspot Shield là nhãn hiệu/dịch vụ của chủ sở hữu tương ứng; Yomi-VPN không liên kết với họ.</p>
+      <p>© 2026 Yomi-Project · GNU GPL v3.0 · <a href="https://github.com/YomiHub-Project/Yomi-Website">Mã nguồn website</a></p>
+    </div>
+  </div>
+</footer>
+<button type="button" class="to-top" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
+<!-- yomi:footer:end -->
+</body>
+</html>
