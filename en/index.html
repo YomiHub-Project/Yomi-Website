@@ -14,7 +14,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Comics, movies, novels and your personal bookshelf</title>
-<meta name="description" content="YomiHub 0.6.7 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 4.0+) preview focus on movies and anime.">
+<meta name="description" content="YomiHub 0.6.9 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 3.0+) preview focus on movies and anime.">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Read comics and novels, watch movies and anime, and manage your print collection on Android and Windows. YumiHub Android TV focuses on movies and anime.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -56,7 +56,7 @@
 <section class="hero hero-split">
       <div class="hero-text">
         <h1>YomiHub</h1>
-        <p class="hero-lead">YomiHub is an open-source app for reading comics and novels, watching movies and anime, using Google Play Books and Booru, and managing your print collection. It runs on Android 6.0 or later and Windows 10/11 x64. The YumiHub Android TV edition focuses on movies and anime. YomiHub is built on Mangayomi with Flutter.</p>
+        <p class="hero-lead">YomiHub is an open-source app for reading comics and novels, watching movies and anime, using Google Play Books and Booru, and managing your print collection. It runs on Android 6.0 or later and Windows 10/11 x64. The YumiHub Android TV edition focuses on movies and anime, and a preview is available for Samsung TV (Tizen 3.0+). YomiHub is built on Mangayomi with Flutter.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="download.html">Download YomiHub</a>
           <a class="btn btn-secondary" href="guide.html">Read the user guide</a>
@@ -70,8 +70,47 @@
 
 
 <!-- Page content -->
-<main class="wrap"><p class="shelf-note">Version 0.6.7: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.7">release notes</a> · <a href="download.html">download</a>. Items from 0.6.4 below represent the previous version history.</p>
-  <h2 id="moi">What’s new in 0.6.7 <small>· 3 new features · 8 fixes · 4 stability improvements</small></h2>
+<main class="wrap"><p class="shelf-note">Version 0.6.9 (December 9, 2026): <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">release notes</a> · <a href="download.html">download</a>. The 0.6.7 and 0.6.4 items below are earlier version history.</p>
+  <h2 id="moi">What’s new in 0.6.9 <small>· December 9, 2026 · 3 Windows improvements · 10 Samsung TV features · 7 fixes</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>🖥️ Windows: proper install and uninstall</span><span class="badge">3 items</span></h3>
+      <ul>
+        <li><strong>Setup.exe registers with Windows</strong>: YomiHub appears in <em>Settings › Apps › Installed apps</em> and <em>Control Panel › Programs and Features</em> with its icon, version, publisher, size, install date and support links.</li>
+        <li><strong>New uninstaller <code>Uninstall YomiHub.exe</code></strong>: runs from Windows, from the Start Menu or silently with <code>/quiet</code>; removes shortcuts, program files, the install folder and the registry entry. The <em>also delete user data</em> box is off by default, so your library, settings and backups are kept.</li>
+        <li><strong>Safer Setup.exe</strong>: refuses drive roots and system folders, cleans the previous version’s files when installing over it and closes YomiHub and its helpers (Java, Xray, Tor) first; command line supports <code>/quiet</code>, <code>/D=&lt;folder&gt;</code>, <code>/nodesktop</code>, <code>/nostartmenu</code>, <code>/launch</code>.</li>
+      </ul>
+    </div>
+    <div class="card new">
+      <h3><span>📺 Samsung TV (Tizen 3.0+)</span><span class="badge">10 items</span></h3>
+      <ul>
+        <li><strong>Quick backup</strong> button in the Library.</li>
+        <li>Checkbox filters (including exclusion) and sorting for the Library.</li>
+        <li><strong>New episodes</strong> updates tab.</li>
+        <li><strong>Global search</strong> across the Library and Browse sources.</li>
+        <li>Player: server and quality picker when an episode has several sources.</li>
+        <li>D-pad seeking.</li>
+        <li>Subtitles: timing offset, load from URL, search 11 subtitle sites (through the LAN bridge).</li>
+        <li>Auto-play next episode.</li>
+        <li>Settings: Light/Dark/OLED themes, grid density, font size, more languages.</li>
+        <li><code>YomiHub-log</code> now records the app version.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Fixes</span><span class="badge">7 items</span></h3>
+      <ul>
+        <li>The library no longer freezes for 2–5 s with many titles: unread and downloaded counts on covers are computed in the background (also for reversed "unread" sorting on phones and Android TV).</li>
+        <li>Windows "Xray failed to start": waits up to 25 s, retries once and reports the real reason with Xray’s last log line.</li>
+        <li>"Backup location" no longer shows another platform’s path (e.g. <code>/storage/...</code> on Windows): it shows the default folder and asks you to choose again.</li>
+        <li>Android saves barcode/QR images through the system save dialog (or to <code>Pictures/YomiHub</code>), no longer to <code>Android/data/...</code>.</li>
+        <li>The cloud backup screen on Windows no longer shows the Android-only share-sheet text.</li>
+        <li>Personal Bookshelf: the <em>Author</em> chip comes first.</li>
+        <li>Android 6 (WebView Chromium 44): pages in the in-app browser no longer show certificate errors.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Platforms: Android 7.0+, Android 6.0 (<code>android6</code>), YumiHub Android TV, Samsung TV Tizen 3.0+ (preview, the <code>.wgt</code> installs only on TVs whose DUID is in the certificate) and Windows 10/11 x64. Windows 7/8/8.1 and 32-bit Windows are not supported; Windows 11 on ARM runs the x64 package through emulation. Full details: <a href="download.html#verify">0.6.9 release notes</a> · <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">v0.6.9 on GitHub</a> · 0.6.8: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.8">v0.6.8 on GitHub</a>.</p>
+  <h2 id="moi-067">What’s new in 0.6.7 <small>· 3 new features · 8 fixes · 4 stability improvements</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ New features &amp; stability</span><span class="badge">0.6.7</span></h3>
@@ -325,6 +364,36 @@
         <li>Track titles with MyAnimeList, AniList, Trakt and other services, or export your MyAnimeList list</li>
       </ul>
       <a class="feature-link" href="guide.html#tien-ich-khac">Read the sharing and tracking guide</a>
+    </article>
+
+    <article class="feature-item highlight">
+      <div class="feature-header">
+        <div class="feature-title-group">
+          <span class="feature-icon" aria-hidden="true">📺</span>
+          <h3 class="feature-title">Samsung TV (Tizen 3.0+)</h3>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>Preview for 2017+ Samsung Smart TVs, Movies &amp; TV only</li>
+        <li>Library with quick backup, filters, a new-episodes tab and global search</li>
+        <li>Player with server/quality picker, D-pad seeking, subtitles and auto-play next</li>
+      </ul>
+      <a class="feature-link" href="guide.html#samsung-tv">Read the Samsung TV guide</a>
+    </article>
+
+    <article class="feature-item highlight">
+      <div class="feature-header">
+        <div class="feature-title-group">
+          <span class="feature-icon" aria-hidden="true">🖥️</span>
+          <h3 class="feature-title">Windows 10/11 x64</h3>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>Setup.exe, <code>.appxbundle</code> or a ready-to-run <code>.zip</code>, all with Java and M-Extension-Server</li>
+        <li>Listed in Settings › Apps and Programs and Features, removed with <code>Uninstall YomiHub.exe</code></li>
+        <li>Uninstalling keeps your library and backups unless you choose to delete them</li>
+      </ul>
+      <a class="feature-link" href="guide.html#cai-dat">Read the Windows install and uninstall guide</a>
     </article>
   </div>
   <aside class="callout">

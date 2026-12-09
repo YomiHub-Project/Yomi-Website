@@ -4,7 +4,7 @@ Website không có bước build bắt buộc; "phát hành" = sửa số phiên
 
 | Sản phẩm | Phiên bản hiện tại (02/12/2026) | Tệp cần sửa |
 |---|---|---|
-| YomiHub | 0.6.7 | `download.html`, `en/download.html` (tên tệp, SHA-256), mục "Có gì mới" ở `index.html`, `en/index.html` |
+| YomiHub | 0.6.9 (09/12/2026) | `download.html`, `en/download.html` (tên tệp, SHA-256), mục "Có gì mới" ở `index.html`, `en/index.html` |
 | Tử Vi | v0.0.7 | `applied-astrology/download.html` (12 link `releases/download/v<ver>/…`), nút tải ở `applied-astrology/index.html` |
 | Office | v0.1.8 (25/11/2026) | `yomi-office/download.html`, `yomi-office/en/download.html`, huy hiệu ở 2 trang chủ |
 | Game Mod | v0.0.9 | `game-mod/download.html` + `game-mod/assets/gm.js` (phiên bản dự phòng, tên tệp `YomiGameModLauncher-<ver>-…`), dòng phiên bản ở `game-mod/index.html`, `guide.html` |

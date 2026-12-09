@@ -14,7 +14,7 @@
 <script src="assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Đọc truyện, xem phim, đọc tiểu thuyết &amp; Tủ Sách Cá Nhân</title>
-<meta name="description" content="YomiHub 0.6.7: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 4.0+).">
+<meta name="description" content="YomiHub 0.6.9: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Đọc truyện tranh, xem phim &amp; anime, đọc tiểu thuyết và quản lý Tủ Sách Cá Nhân – Android, Android TV, Windows.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -56,7 +56,7 @@
 <section class="hero hero-split">
       <div class="hero-text">
         <h1>YomiHub</h1>
-        <p class="hero-lead">Ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+) và Windows 10/11 x64; bản YumiHub Android TV tập trung phim &amp; anime. Xây dựng trên nhân Mangayomi (Flutter).</p>
+        <p class="hero-lead">Ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+) và Windows 10/11 x64; bản YumiHub Android TV tập trung phim &amp; anime; bản xem trước cho Samsung TV (Tizen 3.0+). Xây dựng trên nhân Mangayomi (Flutter).</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="download.html">Tải YomiHub</a>
           <a class="btn btn-secondary" href="guide.html">Xem hướng dẫn sử dụng</a>
@@ -70,8 +70,47 @@
 
 
 
-<main class="wrap"><p class="shelf-note">Bản 0.6.7: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.7">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
-  <h2 id="moi">Có gì mới trong 0.6.7 <small>· 3 tính năng mới · 8 lỗi đã sửa · 4 cải tiến</small></h2>
+<main class="wrap"><p class="shelf-note">Bản 0.6.9 (09/12/2026): <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
+  <h2 id="moi">Có gì mới trong 0.6.9 <small>· 09/12/2026 · 3 cải tiến Windows · 10 tính năng Samsung TV · 7 lỗi đã sửa</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>🖥️ Windows: cài và gỡ đầy đủ</span><span class="badge">3 mục</span></h3>
+      <ul>
+        <li><strong>Setup.exe đăng ký với Windows</strong>: YomiHub hiện trong <em>Cài đặt › Ứng dụng › Ứng dụng đã cài</em> và <em>Control Panel › Programs and Features</em>, có biểu tượng, phiên bản, nhà phát hành, dung lượng, ngày cài và liên kết hỗ trợ.</li>
+        <li><strong>Trình gỡ cài đặt mới <code>Uninstall YomiHub.exe</code></strong>: gỡ từ Windows, từ Start Menu (<em>Gỡ cài đặt YomiHub</em>) hoặc im lặng bằng <code>/quiet</code>; dọn lối tắt, tệp chương trình, thư mục cài và khoá đăng ký. Ô <em>Xoá cả dữ liệu người dùng</em> mặc định để trống nên thư viện, cài đặt và bản sao lưu được giữ lại.</li>
+        <li><strong>Setup.exe an toàn hơn</strong>: không cho cài vào gốc ổ đĩa hay thư mục hệ thống, cài đè dọn đúng tệp của bản trước, đóng YomiHub và các tiến trình phụ (Java, Xray, Tor) trước khi cài; dòng lệnh hỗ trợ <code>/quiet</code>, <code>/D=&lt;thư mục&gt;</code>, <code>/nodesktop</code>, <code>/nostartmenu</code>, <code>/launch</code>.</li>
+      </ul>
+    </div>
+    <div class="card new">
+      <h3><span>📺 Samsung TV (Tizen 3.0+)</span><span class="badge">10 mục</span></h3>
+      <ul>
+        <li>Nút <strong>Sao lưu nhanh</strong> trong Thư viện.</li>
+        <li>Lọc và sắp xếp Thư viện bằng ô chọn (có loại trừ).</li>
+        <li>Tab <strong>Cập nhật tập mới</strong>.</li>
+        <li><strong>Tìm kiếm toàn cục</strong> trong Thư viện và Duyệt nguồn.</li>
+        <li>Trình phát: chọn máy chủ và chất lượng khi tập có nhiều nguồn.</li>
+        <li>Tua bằng D-pad.</li>
+        <li>Phụ đề: chỉnh lệch thời gian, nạp từ URL, tìm trên 11 trang phụ đề (qua Cầu nối LAN).</li>
+        <li>Tự phát tập tiếp theo.</li>
+        <li>Cài đặt: chủ đề Sáng/Tối/OLED, mật độ lưới, cỡ chữ, thêm ngôn ngữ.</li>
+        <li>Nhật ký <code>YomiHub-log</code> ghi kèm phiên bản.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Lỗi đã sửa</span><span class="badge">7 mục</span></h3>
+      <ul>
+        <li>Thư viện không còn treo 2–5 giây khi có nhiều truyện/phim: số chương chưa đọc và đã tải trên thẻ bìa được tính nền (cả sắp xếp "chưa đọc" đảo chiều trên điện thoại và Android TV).</li>
+        <li>Windows báo "Xray không khởi động được": chờ tối đa 25 giây, tự thử lại một lần và báo rõ lý do kèm dòng log cuối của Xray.</li>
+        <li>"Vị trí sao lưu" không còn hiện đường dẫn của nền tảng khác (vd. <code>/storage/...</code> trên Windows): hiện thư mục mặc định và nhắc chọn lại.</li>
+        <li>Android lưu ảnh mã vạch/QR qua hộp thoại chọn nơi lưu của hệ thống (hoặc vào <code>Pictures/YomiHub</code>), không còn vào <code>Android/data/...</code>.</li>
+        <li>Màn Sao lưu đám mây trên Windows không còn hiện câu "bảng chia sẻ của Android".</li>
+        <li>Tủ Sách Cá Nhân: chip lọc <em>Tác giả</em> đứng đầu hàng chip.</li>
+        <li>Android 6 (WebView Chromium 44): trang trong trình duyệt của ứng dụng không còn báo lỗi chứng chỉ.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Nền tảng: Android 7.0+, Android 6.0 (<code>android6</code>), YumiHub Android TV, Samsung TV Tizen 3.0+ (bản xem trước, gói <code>.wgt</code> chỉ cài được trên TV có DUID trong chứng chỉ) và Windows 10/11 x64. Không hỗ trợ Windows 7/8/8.1 và Windows 32-bit; Windows 11 ARM chạy gói x64 qua giả lập. Đầy đủ: <a href="download.html#verify">ghi chú phát hành 0.6.9</a> · <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">trang phát hành v0.6.9</a> · bản 0.6.8: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.8">trang phát hành v0.6.8</a>.</p>
+  <h2 id="moi-067">Có gì mới trong 0.6.7 <small>· 3 tính năng mới · 8 lỗi đã sửa · 4 cải tiến</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Tính năng mới &amp; ổn định</span><span class="badge">0.6.7</span></h3>
@@ -325,6 +364,36 @@
         <li>Trình theo dõi MyAnimeList, AniList, Trakt…; xuất danh sách MyAnimeList</li>
       </ul>
       <a class="feature-link" href="guide.html#tien-ich-khac">Xem hướng dẫn Chia sẻ &amp; Theo dõi</a>
+    </article>
+
+    <article class="feature-item highlight">
+      <div class="feature-header">
+        <div class="feature-title-group">
+          <span class="feature-icon" aria-hidden="true">📺</span>
+          <h3 class="feature-title">Samsung TV (Tizen 3.0+)</h3>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>Bản xem trước cho Smart TV Samsung đời 2017 trở đi, chỉ gồm Phim &amp; Điện ảnh</li>
+        <li>Thư viện có sao lưu nhanh, bộ lọc, tab cập nhật tập mới, tìm kiếm toàn cục</li>
+        <li>Trình phát chọn máy chủ/chất lượng, tua bằng D-pad, phụ đề, tự phát tập tiếp</li>
+      </ul>
+      <a class="feature-link" href="guide.html#samsung-tv">Xem hướng dẫn Samsung TV</a>
+    </article>
+
+    <article class="feature-item highlight">
+      <div class="feature-header">
+        <div class="feature-title-group">
+          <span class="feature-icon" aria-hidden="true">🖥️</span>
+          <h3 class="feature-title">Windows 10/11 x64</h3>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>Setup.exe, gói <code>.appxbundle</code> hoặc <code>.zip</code> chạy ngay, đều kèm Java và M-Extension-Server</li>
+        <li>Hiện trong Cài đặt › Ứng dụng và Programs and Features, gỡ bằng <code>Uninstall YomiHub.exe</code></li>
+        <li>Gỡ cài đặt giữ lại thư viện và bản sao lưu, trừ khi bạn chọn xoá</li>
+      </ul>
+      <a class="feature-link" href="guide.html#cai-dat">Xem hướng dẫn cài và gỡ trên Windows</a>
     </article>
   </div>
   <aside class="callout">

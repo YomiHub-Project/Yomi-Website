@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-09 · Claude (Claude Code, máy chủ dự án) · YomiHub 0.6.9 trên website
+
+**Yêu cầu của chủ dự án**: "Hãy chỉnh sửa nội dung của các trang web của ứng dụng trên GitHub" (sau khi phát hành YomiHub v0.6.9).
+
+**Đã làm** (8 trang YomiHub, VI + EN cùng id):
+- `download.html`, `en/download.html`: mọi liên kết sang `v0.6.9`; điền dung lượng + SHA-256 cho 18 tệp (đối chiếu digest của GitHub Release); thêm SHA-256 cho gói `.wgt` Samsung TV; ghi chú gỡ cài đặt Windows + giới hạn Windows 10/11 x64; liên kết `TECHNICAL_UPDATE_NOTES.md` (tệp thứ 19 của Release).
+- `index.html`, `en/index.html`: mục "Có gì mới trong 0.6.9" (3 cải tiến Windows, 10 tính năng Samsung TV, 7 lỗi đã sửa – theo changelog 0.6.9); mục 0.6.7 chuyển thành lịch sử (`id="moi-067"`); thêm 2 thẻ tính năng Samsung TV và Windows; mô tả SEO sửa Tizen 4.0+ → 3.0+.
+- `guide.html`, `en/guide.html`: cài Windows (thư mục mặc định, cài đè, giới hạn), mục mới **Gỡ cài đặt trên Windows** (`#go-cai-dat-windows`), Samsung TV thêm tính năng 0.6.9 và mục **Cài gói .wgt lên TV** (`#cai-wgt`).
+- `privacy.html`, `en/privacy.html`: không đổi (URL cố định cho Google OAuth).
+
+**Còn dở**: chưa chạy `wp_export.py` (máy không có Python) → bản WordPress của YomiHub (ID 4–11) vẫn là 0.6.7.
+
+---
 ## 2026-12-02 · Claude (Opus 5.5, Claude app + Claude Code) · Hợp nhất giao diện, WordPress, A.I Brain
 
 **Yêu cầu của chủ dự án**
