@@ -79,58 +79,64 @@
         <ol class="steps">
           <li>Open <a href="download.html#android">Download › Android</a> on your phone and get the APK for your device (on Android 6.0 pick the one labelled <b>android6</b>).</li>
           <li>Tap the <code>.apk</code>. The first time you install outside Play Store, Android asks you to allow <b>Install unknown apps</b> for your browser — allow it, then tap <b>Install</b>.</li>
-          <li>The first time you turn on a VPN, Android shows a <b>Connection request</b> — tap <b>OK</b> to let Yomi-VPN create the tunnel.</li>
+          <li>The first time you turn on a VPN tunnel, Android shows a <b>Connection request</b> — tap <b>OK</b> to let Yomi-VPN create the tunnel.</li>
         </ol>
 
         <h2 id="install-windows">2. Install on Windows</h2>
         <ul>
-          <li><b>Setup.exe (recommended):</b> run <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code>. If SmartScreen warns you, click <b>More info › Run anyway</b>.</li>
+          <li><b>Setup.exe (recommended):</b> run <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code> (installs to <code>%LOCALAPPDATA%\Yomi-VPN</code> with no admin rights needed, Start menu shortcut and uninstaller). If SmartScreen warns you, click <b>More info › Run anyway</b>.</li>
           <li><b>Portable:</b> unzip <code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code> and run <code>Yomi-VPN.exe</code>.</li>
-          <li><b>.appxbundle:</b> put <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> and <code>Install-Yomi-VPN.bat</code> in one folder, then right-click <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. The script adds the certificate to <i>Trusted Root</i> and installs the package.</li>
+          <li><b>.appxbundle:</b> put the 4 files <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> and <code>Install-Yomi-VPN.bat</code> in one folder, then right-click <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. The script adds the certificate to <i>TrustedPeople</i> and installs the package.</li>
         </ul>
-        <div class="note warn">PCs with <b>Smart App Control</b> on block the unsigned Setup.exe — use the portable or .appxbundle package. <b>Windows 7 and 32-bit Windows are not supported.</b></div>
+        <div class="note warn">PCs with <b>Smart App Control</b> on may block unsigned <code>.exe</code> files (<code>Setup.exe</code> and <code>Yomi-VPN.exe</code>); use the <code>.appxbundle</code> package with its certificate, or disable Smart App Control only if you trust this release. <b>Windows 7 and 32-bit Windows are not supported.</b></div>
 
         <h2 id="turn-on">3. Turn on a VPN service</h2>
-        <p>Go to <b>VPN › VPN services</b>. Only <b>one</b> service runs at a time: when you turn on another one, the app warns you and turns the old one off.</p>
-        <p>For the quickest start, pick a <b>Target country</b> and tap <b>Quick connect</b>: the app uses one of your saved profiles first, otherwise a matching VPN Gate server.</p>
+        <p>Go to <b>VPN › VPN service</b>. Only <b>one</b> service runs at a time: when you turn on another one, the app shows an <b>Only 1 VPN service can be enabled</b> dialog asking you to confirm before turning the old one off and switching.</p>
+        <p>For the quickest start, go to <b>VPN › Target country</b>, tap <b>Choose country</b>, then tap <b>Quick connect to this country</b>: the app uses one of your saved profiles first, otherwise a matching VPN Gate server.</p>
 
         <h2 id="tor">4. Tor &amp; bridges</h2>
         <ul>
-          <li>Turn on <b>Tor</b> and wait for the bootstrap progress to reach 100%.</li>
-          <li>If your network blocks Tor, keep bridges on <b>Auto</b> or pick <b>Snowflake / obfs4 / meek</b>. When it stalls, the app switches bridges by itself and remembers the one that worked for 3 days.</li>
-          <li>The <b>kill switch</b> blocks traffic until Tor is ready; use <b>New identity</b> to switch circuits, or rotate automatically every 1–1440 minutes.</li>
+          <li>In <b>Tor</b>, turn on <b>Enable Tor</b> and wait for the bootstrap progress to reach 100%.</li>
+          <li>If your network blocks Tor, open <b>Bridges (when the network blocks Tor)</b>:
+            <ul>
+              <li><b>Android:</b> defaults to <b>Automatic</b> (direct first, then Snowflake → obfs4 → meek), or pick <b>Snowflake / obfs4 / meek</b>. With <b>Switch bridge automatically when Tor is stuck</b> on, the app switches bridges if bootstrap stalls and remembers the working one for 3 days.</li>
+              <li><b>Windows:</b> defaults to <b>Off</b> (direct connection); pick <b>Snowflake</b>, <b>obfs4</b> or <b>meek</b> if Tor is blocked.</li>
+            </ul>
+          </li>
+          <li>Turn on <b>Kill switch</b> to block routed traffic while Tor isn't ready; use <b>New identity (new Tor circuit)</b> to switch circuits, or turn on <b>Auto change identity</b> and pick an <b>Identity refresh interval</b> (1, 5, 10, 15, 30 or 60 min).</li>
         </ul>
 
         <h2 id="warp">5. Cloudflare WARP</h2>
-        <p>Turn on <b>Cloudflare WARP</b>. The first time, the app registers a free WARP device and keeps the key on your device. If WARP fails, use <b>Recreate WARP account</b>. On Android the app tries several UDP ports to get through blocking networks.</p>
+        <p>In <b>Cloudflare WARP</b>, turn on <b>Enable WARP</b>. The first time, the app registers a free WARP device and keeps the key on your device. If WARP fails, use <b>Recreate WARP account</b>. On both Android and Windows, the app tries several UDP ports (2408, 500, 4500, 1701, 854) and checks connectivity through Cloudflare to get past blocking networks.</p>
 
         <h2 id="own-config">6. OpenVPN, WireGuard, SoftEther, Xray</h2>
         <ul>
-          <li><b>OpenVPN / WireGuard:</b> tap <b>Choose file</b> (<code>.ovpn</code> / <code>.conf</code>) or <b>Paste config</b>; set the name, username, password and country for each profile.</li>
-          <li><b>SoftEther / VPN Gate:</b> load the <b>VPN Gate</b> list, filter by country, pick a server or turn on automatic rotation.</li>
-          <li><b>Xray:</b> tap <b>Paste link</b> with a <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> or <code>ss://</code> link. The local proxy listens on <code>127.0.0.1:10809</code> (HTTP) and <code>127.0.0.1:10808</code> (SOCKS5).</li>
-          <li><b>AdGuard, Urban VPN, Windscribe, Hotspot Shield, own proxy:</b> enter your own config or account in the matching section.</li>
+          <li><b>OpenVPN / WireGuard:</b> tap <b>Choose file</b> (<code>.ovpn</code> / <code>.conf</code>) or <b>Paste config</b>; use the profile menu to <b>Assign country</b> or <b>Rename / account</b> (OpenVPN and SoftEther also accept username/password). On Windows, OpenVPN runs through <b>OpenVPN GUI</b> (OpenVPN Community) and covers the whole computer; WireGuard runs in the built-in Xray core without a driver or admin rights.</li>
+          <li><b>SoftEther VPN / VPN Gate:</b> tap <b>Load VPN Gate server list</b> to filter by country, turn on <b>Auto switch SoftEther server</b> to rotate automatically on an interval, or tap <b>Add SoftEther server (.ovpn)</b> for your own server.</li>
+          <li><b>Mihon Proxy (Xray):</b> tap <b>Paste link</b> with a <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> or <code>ss://</code> link. The local proxy listens on <code>127.0.0.1:10809</code> (HTTP) and <code>127.0.0.1:10808</code> (SOCKS5).</li>
+          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Custom proxy:</b> in the matching section, open the official app, use AdGuard VPN's SOCKS5 mode (default <code>127.0.0.1:1080</code> via <b>Yomi-VPN only via AdGuard VPN (SOCKS5)</b>), import your Urban VPN <code>.ovpn</code> + account (83 locations), import Windscribe/Hotspot Shield configs, or set up <b>Custom proxy (instead of HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
         </ul>
 
         <h2 id="scope">7. Scope &amp; country</h2>
         <ul>
-          <li><b>Android:</b> <b>Yomi-VPN only</b>, <b>Yomi-VPN and selected apps</b> (system apps can be filtered), or the <b>whole device</b>. <small>(In 0.0.1 the <b>Yomi-VPN only</b> option is still mislabelled "YomiHub only"; this will be fixed in the next version.)</small></li>
-          <li><b>Windows:</b> <b>Yomi-VPN only</b> or the <b>whole computer</b>. Whole-computer mode sets the system proxy and restores your old settings when you turn it off or close the app.</li>
+          <li><b>Android (<code>VPN › VPN for external apps / whole device</code>):</b> pick <b>Yomi-VPN only</b>, <b>Yomi-VPN and the selected apps</b> (tap <b>Choose app</b>; includes <b>Show system apps</b>), or <b>Whole device</b> (default). <small>(In 0.0.1 the <b>Yomi-VPN only</b> option is still mislabelled "YomiHub only"; this will be fixed in the next version.)</small> <i>Mihon Proxy (Xray)</i> and <i>Custom proxy</i> apply to Yomi-VPN's own traffic only.</li>
+          <li><b>Windows (<code>VPN › VPN for the whole computer</code>):</b> pick <b>Yomi-VPN only</b> or <b>Whole computer</b> (default). Whole-computer mode sets the system proxy to <code>127.0.0.1:10809</code> (for Tor, WARP, WireGuard, Mihon Proxy, Custom proxy) and restores your old settings when you turn it off or close the app; OpenVPN/SoftEther via OpenVPN GUI always cover the whole computer.</li>
+          <li><b>Target country (<code>VPN › Target country</code>):</b> applies to Tor exit nodes, automatically picked VPN Gate servers, and country-tagged OpenVPN / WireGuard / Mihon Proxy profiles. Cloudflare WARP always uses the nearest server.</li>
         </ul>
 
         <h2 id="dns">8. DNS &amp; DNS-over-HTTPS</h2>
-        <p>In the <b>DNS</b> tab, turn on <b>DNS-over-HTTPS (DoH)</b> and pick one of 12 providers (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) or enter your own DoH URL. With DoH off you can still choose plain DNS such as <code>1.1.1.1</code>, <code>8.8.8.8</code> or <code>9.9.9.9</code>.</p>
+        <p>In the <b>DNS</b> tab, turn on <b>DNS-over-HTTPS (DoH)</b> and open <b>DNS provider</b> to pick one of 12 providers (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) or <b>Custom (your DoH URL)</b> to enter your own DoH URL. With DoH off, open <b>Regular DNS (when DoH is off)</b> to choose <b>Follow current network</b>, presets like <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>, <code>94.140.14.14</code>, <code>208.67.222.222</code>, or <b>Enter another address…</b>. Note: when WARP is on, it uses Cloudflare's <code>1.1.1.1</code> DNS; OpenVPN/WireGuard use the DNS pushed by the VPN server.</p>
 
         <h2 id="check">9. Check your IP &amp; leaks</h2>
-        <p>In the <b>Check</b> tab, tap <b>Check</b> to see your public IP, WARP/Tor status and the DNS server resolving for you. For a second opinion, open <a href="https://ipleak.net">ipleak.net</a> or <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> in your browser.</p>
+        <p>In the <b>Check</b> tab (<b>Connection check</b>), tap <b>Check</b> to view <b>App route</b>, <b>Current IP address</b>, <b>Cloudflare (WARP)</b>, <b>Tor</b> and <b>DNS leak test</b> through the app's own route. To check the whole device, open <a href="https://ipleak.net">ipleak.net</a> or <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> in your browser while the VPN is on.</p>
 
         <h2 id="updates">10. Updating the app</h2>
-        <p>Go to <b>Settings › Check for updates</b>: the app reads GitHub Releases and downloads the right package for your device. On Android just install over the old version; your settings are kept.</p>
+        <p>Go to <b>Settings › Check for updates</b>: the app reads GitHub Releases, picks the right package for your device (Android distinguishes <code>android6</code> and CPU ABI; Windows picks <code>Setup.exe</code>) and shows <b>Download and install</b> when a new version is out. <b>Check automatically on launch</b> is on by default. On Android just install over the old version; your settings are kept.</p>
 
         <h2 id="limitations">11. Known limitations</h2>
         <div class="note warn">
           <ul>
-            <li><b>Windows whole-computer mode</b> uses the system proxy, not a TUN tunnel: apps that ignore the proxy, and WebRTC in browsers, can still reveal your real IP. Turn off WebRTC or use a WebRTC-leak blocker.</li>
+            <li><b>Windows whole-computer mode</b> uses the system proxy, not a TUN tunnel: apps that ignore the proxy, and WebRTC in browsers, can still reveal your real IP. Turn off WebRTC or use a WebRTC-leak blocker (or use OpenVPN/SoftEther via OpenVPN GUI).</li>
             <li>Windows <b>ARM64</b> PCs run the x64 build under emulation, so it can be slower.</li>
             <li>The stock <b>Android 6</b> browser does not trust newer Let's Encrypt certificates, so it may fail to open the download page; use a newer Chrome/Firefox. The app ships its own root certificates and is not affected.</li>
           </ul>
@@ -142,7 +148,7 @@
         <h3>Does it work with YomiHub?</h3>
         <p>Yes. Yomi-VPN shares the <code>yomihub_plugin_vpn</code> core with YomiHub; you can use the VPN features inside YomiHub or install Yomi-VPN on its own.</p>
         <h3>Where do I report a bug?</h3>
-        <p>Open an issue at <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, with your version, device and the contents of <b>App log</b> (hide your IP first).</p>
+        <p>Open an issue at <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, with your version, device and the contents of <b>Settings › App log</b> (hide your IP first).</p>
       </div>
     </section>
   </main>

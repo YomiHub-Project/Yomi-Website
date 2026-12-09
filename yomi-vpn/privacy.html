@@ -68,25 +68,27 @@
         <ul>
           <li><b>Máy chủ VPN, proxy, DNS/DoH do bạn chọn</b> (hồ sơ OpenVPN, WireGuard, SoftEther, Xray, proxy riêng, nhà cung cấp DoH hoặc máy chủ FlareSolverr của bạn).</li>
           <li><b>Mạng Tor</b> (và cầu nối Snowflake/obfs4/meek) khi bạn bật Tor.</li>
-          <li><b>Cloudflare WARP</b> (<code>api.cloudflareclient.com</code> và điểm cuối WARP) khi bạn bật WARP, để đăng ký thiết bị miễn phí và định tuyến lưu lượng.</li>
-          <li><b>VPN Gate</b> (<code>vpngate.net</code>, dự án của Đại học Tsukuba) khi bạn tải danh sách máy chủ công khai.</li>
-          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) để kiểm tra và tải bản cập nhật.</li>
-          <li><b>Kiểm tra kết nối</b>: chỉ khi bạn bấm <b>Kiểm tra</b>, ứng dụng gửi yêu cầu tới <code>ipinfo.io</code>, <code>cloudflare.com</code>, <code>check.torproject.org</code> và <code>edns.ip-api.com</code>.</li>
+          <li><b>Cloudflare WARP</b> (<code>api.cloudflareclient.com</code>, điểm cuối WARP và trang kiểm tra <code>www.cloudflare.com/cdn-cgi/trace</code>) khi bạn bật WARP, để đăng ký thiết bị miễn phí, xác minh đường hầm và định tuyến lưu lượng.</li>
+          <li><b>Kiểm tra đường hầm WireGuard / Xray</b>: khi kết nối WireGuard hoặc Xray (Mihon Proxy), ứng dụng kiểm tra thông mạng qua <code>www.gstatic.com/generate_204</code> bên trong đường hầm.</li>
+          <li><b>VPN Gate</b> (<code>vpngate.net</code>, dự án của Đại học Tsukuba) khi bạn tải hoặc làm mới danh sách máy chủ công khai.</li>
+          <li><b>GitHub</b> (<code>api.github.com</code>, <code>github.com</code>) để kiểm tra và tải bản cập nhật khi bật <b>Tự kiểm tra khi mở ứng dụng</b> hoặc khi bạn bấm <b>Kiểm tra cập nhật</b>.</li>
+          <li><b>Kiểm tra kết nối &amp; kiểm tra proxy</b>: chỉ khi bạn bấm <b>Kiểm tra</b>, ứng dụng gửi yêu cầu tới <code>ipinfo.io</code> (dự phòng <code>ip-api.com</code>, <code>api.ipify.org</code> nếu bị chặn), <code>cloudflare.com</code>, <code>check.torproject.org</code> và <code>edns.ip-api.com</code>; khi bạn bấm <b>Kiểm tra proxy</b>, ứng dụng hỏi <code>api.ipify.org</code>.</li>
         </ul>
         <p>Như mọi kết nối Internet, các dịch vụ này nhìn thấy địa chỉ IP gửi yêu cầu và xử lý nó theo chính sách riêng của họ. Nhà cung cấp VPN/proxy bạn chọn có thể thấy lưu lượng của bạn — hãy chọn nhà cung cấp bạn tin tưởng.</p>
 
         <h2 id="luu-tru">3. Khoá và cấu hình được lưu trên máy</h2>
         <ul>
           <li><b>Khoá WireGuard &amp; WARP</b> (khoá riêng X25519, mã thiết bị, token) được tạo và lưu trong bộ nhớ ứng dụng; khoá riêng không bao giờ gửi tới Yomi-Project hay bên thứ ba.</li>
-          <li><b>Hồ sơ VPN</b> bạn nhập (<code>.ovpn</code>, <code>.conf</code>, liên kết Xray, tài khoản) được lưu cục bộ; tài khoản Urban VPN được bảo vệ bằng kho lưu trữ an toàn của hệ điều hành.</li>
+          <li><b>Hồ sơ VPN</b> bạn nhập (<code>.ovpn</code>, <code>.conf</code>, liên kết Xray, tài khoản) được lưu cục bộ; chứng chỉ và tài khoản Urban VPN được bảo vệ bằng kho lưu trữ an toàn của hệ điều hành (<code>FlutterSecureStorage</code>).</li>
           <li><b>Nhật ký ứng dụng</b> và dữ liệu WebView chỉ nằm trên máy để bạn tự xem và xoá.</li>
         </ul>
 
         <h2 id="quyen">4. Quyền hệ thống</h2>
         <ul>
-          <li><b>Quyền VPN (Android VpnService):</b> chỉ dùng khi bạn bật một đường hầm (WARP, OpenVPN, WireGuard, SoftEther hoặc Tor cho ứng dụng khác/toàn thiết bị).</li>
-          <li><b>Danh sách ứng dụng đã cài (Android):</b> chỉ đọc trên máy để bạn chọn ứng dụng đi qua hoặc bỏ qua VPN.</li>
-          <li><b>Proxy hệ thống (Windows):</b> ở chế độ Toàn bộ máy tính, ứng dụng sao lưu thiết lập proxy hiện tại, áp dụng <code>127.0.0.1:10809</code> rồi khôi phục khi tắt hoặc đóng ứng dụng.</li>
+          <li><b>Quyền VPN (Android <code>VpnService</code>):</b> chỉ dùng khi bạn bật một đường hầm (WARP, OpenVPN, WireGuard, SoftEther hoặc Tor cho ứng dụng khác/toàn thiết bị).</li>
+          <li><b>Danh sách ứng dụng đã cài (Android <code>QUERY_ALL_PACKAGES</code>):</b> chỉ đọc trên máy để bạn chọn ứng dụng đi qua hoặc bỏ qua VPN.</li>
+          <li><b>Cài đặt gói cập nhật (Android <code>REQUEST_INSTALL_PACKAGES</code>):</b> chỉ dùng khi bạn chọn cài gói APK cập nhật tải từ GitHub Releases.</li>
+          <li><b>Proxy hệ thống (Windows):</b> ở chế độ <b>Toàn bộ máy tính</b>, ứng dụng sao lưu thiết lập proxy WinINet hiện tại, áp dụng <code>127.0.0.1:10809</code> rồi khôi phục khi tắt hoặc đóng ứng dụng.</li>
         </ul>
 
         <h2 id="tre-em">5. Trẻ em</h2>

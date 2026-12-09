@@ -67,7 +67,7 @@
           <ul>
             <li><b>Điện thoại Android 7.0 trở lên:</b> hầu hết máy dùng <code>arm64-v8a</code>; máy 32-bit đời cũ dùng <code>armeabi-v7a</code>; giả lập/Chromebook Intel dùng <code>x86_64</code>.</li>
             <li><b>Android 6.0 (Marshmallow):</b> bắt buộc chọn APK có chữ <b>android6</b> đúng loại CPU.</li>
-            <li><b>Windows 10 / 11:</b> <b>Setup.exe</b> để cài có lối tắt và trình gỡ cài đặt; <b>portable.zip</b> để giải nén là chạy; <b>.appxbundle</b> nếu bạn muốn gói ứng dụng kiểu Microsoft Store.</li>
+            <li><b>Windows 10 / 11 (64-bit x64; ARM64 chạy qua giả lập):</b> <b>Setup.exe</b> để cài có lối tắt và trình gỡ cài đặt; <b>portable.zip</b> để giải nén là chạy; <b>.appxbundle</b> nếu bạn muốn gói ứng dụng kiểu Microsoft Store. <b>Windows 7 và 32-bit (x86) chưa hỗ trợ.</b></li>
           </ul>
         </div>
 
@@ -126,7 +126,7 @@
               <td>Giải nén vào thư mục bất kỳ (hoặc USB) rồi chạy <code>Yomi-VPN.exe</code>, không cần cài.</td>
             </tr>
             <tr>
-              <td><b>Gói <code>.appxbundle</code></b><br><small>Windows 10 / 11</small></td>
+              <td><b>Gói <code>.appxbundle</code></b><br><small>Windows 10 / 11 · x64</small></td>
               <td><a class="dl" href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/Yomi-VPN-0.0.1-windows.appxbundle">⬇️ .appxbundle</a><span class="size">41.6 MB</span></td>
               <td>Cần thêm <a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/Yomi-VPN-RootCA.cer">Yomi-VPN-RootCA.cer</a> và script <a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/Install-Yomi-VPN.bat">Install-Yomi-VPN.bat</a> (<a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/Install-Yomi-VPN.ps1">.ps1</a>) — xem <a href="guide.html#cai-dat-windows">hướng dẫn</a>.</td>
             </tr>
@@ -138,13 +138,13 @@
         <div class="note warn">
           <b>Lưu ý với Windows:</b>
           <ul>
-            <li>Bản 0.0.1 chưa được ký số thương mại, nên SmartScreen có thể cảnh báo — bấm <b>More info › Run anyway</b>. Nếu máy bật <b>Smart App Control</b>, Windows sẽ chặn Setup.exe; hãy dùng bản portable hoặc .appxbundle.</li>
+            <li>Bản 0.0.1 chưa được ký số thương mại, nên SmartScreen có thể cảnh báo — bấm <b>More info › Run anyway</b>. Nếu máy bật <b>Smart App Control</b>, Windows có thể chặn các tệp <code>.exe</code> chưa ký số (<code>Setup.exe</code> và <code>Yomi-VPN.exe</code>); hãy dùng gói <code>.appxbundle</code> kèm chứng chỉ hoặc tạm tắt Smart App Control nếu bạn tin cậy bản phát hành.</li>
             <li><b>Windows 7 và Windows 32-bit (x86) chưa được hỗ trợ.</b></li>
           </ul>
         </div>
 
         <h2 id="sha256">🔐 Kiểm tra toàn vẹn SHA-256</h2>
-        <p>So sánh mã băm của tệp đã tải với bảng dưới đây (hoặc tệp <a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/SHA256SUMS.txt">SHA256SUMS.txt</a>).
+        <p>So sánh mã băm của 13 tệp phát hành v0.0.1 với bảng dưới đây (hoặc tệp <a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/download/v0.0.1/SHA256SUMS.txt">SHA256SUMS.txt</a>).
           Trên Windows chạy <code>certutil -hashfile &lt;tệp&gt; SHA256</code>, trên Linux/macOS chạy <code>sha256sum &lt;tệp&gt;</code>.</p>
       </div>
 
@@ -152,15 +152,19 @@
         <table class="sha-table">
           <thead><tr><th>Tệp</th><th>Dung lượng</th><th>SHA-256</th></tr></thead>
           <tbody>
-            <tr><td><code>Yomi-VPN-0.0.1-arm64-v8a.apk</code></td><td>35.7 MB</td><td><code class="hash">9170a3c36ab055751099d239c08aed1363ead569f4dc5adc0d55d3bf6de9e874</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-armeabi-v7a.apk</code></td><td>35.8 MB</td><td><code class="hash">ad757fbcb21cf00cd22e84498eb6197e23ba4ecfc8266e06754d87d0372fbe5a</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-x86_64.apk</code></td><td>38.2 MB</td><td><code class="hash">238588911aefff44d0a347dd0a154081db5fe4a8414d4544be07287e1fc84add</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-android6-arm64-v8a.apk</code></td><td>36.0 MB</td><td><code class="hash">d45305127241224d0529878bdc44abe6597835aafd3045f98095bbd15ae79054</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-android6-armeabi-v7a.apk</code></td><td>36.0 MB</td><td><code class="hash">143fe9e443e8baeeff7c8b7a68b086e6a3ce9f6434705f7c3143ecb5b2e1bff2</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-android6-x86_64.apk</code></td><td>38.4 MB</td><td><code class="hash">1aa41ab8eb6eae57e9f157697df9a41ecc3234b4eafe3f11d85b51d3d6e30fa3</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code></td><td>41.3 MB</td><td><code class="hash">71fc3e7bb728ea400bd4f01e21cf71fd96e2339210cdf3f4e711d804b628a9b8</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code></td><td>40.5 MB</td><td><code class="hash">29b10bb5538029586742bd0d5cafbefb978b901d566d553fa3f456e7fb400feb</code></td></tr>
-            <tr><td><code>Yomi-VPN-0.0.1-windows.appxbundle</code></td><td>41.6 MB</td><td><code class="hash">e2acaf7468cc0b642f09b353ec2ebfba40f868aea3563ff908069c0b1e73c0a5</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-arm64-v8a.apk</code></td><td>35.7 MB<br><small>37,474,111 B</small></td><td><code class="hash" data-sha="9170a3c36ab055751099d239c08aed1363ead569f4dc5adc0d55d3bf6de9e874">9170a3c36ab055751099d239c08aed1363ead569f4dc5adc0d55d3bf6de9e874</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-armeabi-v7a.apk</code></td><td>35.8 MB<br><small>37,507,523 B</small></td><td><code class="hash" data-sha="ad757fbcb21cf00cd22e84498eb6197e23ba4ecfc8266e06754d87d0372fbe5a">ad757fbcb21cf00cd22e84498eb6197e23ba4ecfc8266e06754d87d0372fbe5a</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-x86_64.apk</code></td><td>38.2 MB<br><small>40,010,559 B</small></td><td><code class="hash" data-sha="238588911aefff44d0a347dd0a154081db5fe4a8414d4544be07287e1fc84add">238588911aefff44d0a347dd0a154081db5fe4a8414d4544be07287e1fc84add</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-android6-arm64-v8a.apk</code></td><td>36.0 MB<br><small>37,741,964 B</small></td><td><code class="hash" data-sha="d45305127241224d0529878bdc44abe6597835aafd3045f98095bbd15ae79054">d45305127241224d0529878bdc44abe6597835aafd3045f98095bbd15ae79054</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-android6-armeabi-v7a.apk</code></td><td>36.0 MB<br><small>37,771,394 B</small></td><td><code class="hash" data-sha="143fe9e443e8baeeff7c8b7a68b086e6a3ce9f6434705f7c3143ecb5b2e1bff2">143fe9e443e8baeeff7c8b7a68b086e6a3ce9f6434705f7c3143ecb5b2e1bff2</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-android6-x86_64.apk</code></td><td>38.4 MB<br><small>40,278,760 B</small></td><td><code class="hash" data-sha="1aa41ab8eb6eae57e9f157697df9a41ecc3234b4eafe3f11d85b51d3d6e30fa3">1aa41ab8eb6eae57e9f157697df9a41ecc3234b4eafe3f11d85b51d3d6e30fa3</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code></td><td>41.3 MB<br><small>43,266,560 B</small></td><td><code class="hash" data-sha="71fc3e7bb728ea400bd4f01e21cf71fd96e2339210cdf3f4e711d804b628a9b8">71fc3e7bb728ea400bd4f01e21cf71fd96e2339210cdf3f4e711d804b628a9b8</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code></td><td>40.5 MB<br><small>42,447,855 B</small></td><td><code class="hash" data-sha="29b10bb5538029586742bd0d5cafbefb978b901d566d553fa3f456e7fb400feb">29b10bb5538029586742bd0d5cafbefb978b901d566d553fa3f456e7fb400feb</code></td></tr>
+            <tr><td><code>Yomi-VPN-0.0.1-windows.appxbundle</code></td><td>41.6 MB<br><small>43,614,416 B</small></td><td><code class="hash" data-sha="e2acaf7468cc0b642f09b353ec2ebfba40f868aea3563ff908069c0b1e73c0a5">e2acaf7468cc0b642f09b353ec2ebfba40f868aea3563ff908069c0b1e73c0a5</code></td></tr>
+            <tr><td><code>Yomi-VPN-RootCA.cer</code></td><td>854 B</td><td><code class="hash" data-sha="b4b5b10d981bf61091e0924ea5a0abbf06122b676e660d428da54710297a6ec1">b4b5b10d981bf61091e0924ea5a0abbf06122b676e660d428da54710297a6ec1</code></td></tr>
+            <tr><td><code>Install-Yomi-VPN.bat</code></td><td>267 B</td><td><code class="hash" data-sha="caeef25ee30649e458343784fb766e1c392461442791b5df0bba494746215a42">caeef25ee30649e458343784fb766e1c392461442791b5df0bba494746215a42</code></td></tr>
+            <tr><td><code>Install-Yomi-VPN.ps1</code></td><td>583 B</td><td><code class="hash" data-sha="4b542ed1c8bb0de511d07801208292bcc688ea2ac3a37b84ed5754dd8bb6b0df">4b542ed1c8bb0de511d07801208292bcc688ea2ac3a37b84ed5754dd8bb6b0df</code></td></tr>
+            <tr><td><code>SHA256SUMS.txt</code></td><td>1,000 B</td><td><code class="hash" data-sha="ea33c9251681f5785f9cd5539b5d8bd1311a54cacd84871ab9b856a061b5c56f">ea33c9251681f5785f9cd5539b5d8bd1311a54cacd84871ab9b856a061b5c56f</code></td></tr>
           </tbody>
         </table>
       </div>
@@ -169,7 +173,8 @@
         <h2 id="yeu-cau">💻 Yêu cầu hệ thống</h2>
         <ul>
           <li><b>Android:</b> 6.0 (API 23) trở lên; khoảng 100 MB trống. Chế độ toàn thiết bị cần cho phép yêu cầu kết nối VPN của Android.</li>
-          <li><b>Windows:</b> Windows 10 hoặc 11, 64-bit; khoảng 150 MB trống. Tor, WARP, WireGuard và Xray chạy không cần cài driver hay quyền Admin; OpenVPN/SoftEther dùng qua OpenVPN GUI.</li>
+          <li><b>Windows:</b> Windows 10 hoặc 11 64-bit (x64; máy ARM64 chạy bản x64 qua giả lập); khoảng 150 MB trống. Tor, WARP, WireGuard và Xray chạy không cần cài driver hay quyền Admin; OpenVPN/SoftEther dùng qua OpenVPN GUI.</li>
+          <li><b>Chưa hỗ trợ:</b> Windows 7 và Windows 32-bit (x86).</li>
         </ul>
         <ul>
           <li><a href="https://github.com/YomiHub-Project/Yomi-VPN/releases/tag/v0.0.1"><b>Ghi chú phát hành v0.0.1</b></a></li>

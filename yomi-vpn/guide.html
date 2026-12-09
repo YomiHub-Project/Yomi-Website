@@ -79,58 +79,64 @@
         <ol class="steps">
           <li>Mở trang <a href="download.html#android">Tải Xuống › Android</a> trên điện thoại và tải APK đúng loại máy (Android 6.0 chọn APK có chữ <b>android6</b>).</li>
           <li>Chạm vào tệp <code>.apk</code>. Lần đầu cài ngoài Play Store, Android sẽ hỏi bật <b>Cài ứng dụng không rõ nguồn gốc</b> cho trình duyệt — bật lên rồi bấm <b>Cài đặt</b>.</li>
-          <li>Khi bật VPN lần đầu, Android hiện hộp <b>Yêu cầu kết nối</b> — bấm <b>OK</b> để cho phép Yomi-VPN tạo đường hầm.</li>
+          <li>Khi bật đường hầm VPN lần đầu, Android hiện hộp <b>Yêu cầu kết nối</b> — bấm <b>OK</b> để cho phép Yomi-VPN tạo đường hầm.</li>
         </ol>
 
         <h2 id="cai-dat-windows">2. Cài đặt trên Windows</h2>
         <ul>
-          <li><b>Setup.exe (khuyên dùng):</b> chạy <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code>. Nếu SmartScreen cảnh báo, bấm <b>More info › Run anyway</b>.</li>
+          <li><b>Setup.exe (khuyên dùng):</b> chạy <code>Yomi-VPN-0.0.1-windows-x64-Setup.exe</code> (cài vào <code>%LOCALAPPDATA%\Yomi-VPN</code>, không cần quyền Admin, có lối tắt Start Menu và trình gỡ cài đặt). Nếu SmartScreen cảnh báo, bấm <b>More info › Run anyway</b>.</li>
           <li><b>Portable:</b> giải nén <code>Yomi-VPN-0.0.1-windows-x64-portable.zip</code> rồi chạy <code>Yomi-VPN.exe</code>.</li>
-          <li><b>.appxbundle:</b> tải cùng thư mục 3 tệp <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> và <code>Install-Yomi-VPN.bat</code>, rồi nhấp chuột phải <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. Script cài chứng chỉ vào <i>Trusted Root</i> và cài gói.</li>
+          <li><b>.appxbundle:</b> tải cùng thư mục 4 tệp <code>Yomi-VPN-0.0.1-windows.appxbundle</code>, <code>Yomi-VPN-RootCA.cer</code>, <code>Install-Yomi-VPN.ps1</code> và <code>Install-Yomi-VPN.bat</code>, rồi nhấp chuột phải <code>Install-Yomi-VPN.bat</code> › <b>Run as administrator</b>. Script thêm chứng chỉ vào kho <i>TrustedPeople</i> và cài gói.</li>
         </ul>
-        <div class="note warn">Máy bật <b>Smart App Control</b> sẽ chặn Setup.exe chưa ký số — hãy dùng bản portable hoặc .appxbundle. <b>Windows 7 và Windows 32-bit chưa được hỗ trợ.</b></div>
+        <div class="note warn">Máy bật <b>Smart App Control</b> có thể chặn các tệp <code>.exe</code> chưa ký số (<code>Setup.exe</code> và <code>Yomi-VPN.exe</code>); hãy dùng gói <code>.appxbundle</code> kèm chứng chỉ hoặc tạm tắt Smart App Control nếu bạn tin cậy bản phát hành. <b>Windows 7 và Windows 32-bit chưa được hỗ trợ.</b></div>
 
         <h2 id="bat-dich-vu">3. Bật một dịch vụ VPN</h2>
-        <p>Vào tab <b>VPN › Dịch vụ VPN</b>. Mỗi lúc chỉ chạy <b>một</b> dịch vụ: khi bạn bật dịch vụ khác, ứng dụng cảnh báo và tự tắt dịch vụ cũ.</p>
-        <p>Muốn nhanh nhất, chọn <b>Quốc gia đích</b> rồi bấm <b>Kết nối nhanh</b>: ứng dụng ưu tiên hồ sơ bạn đã có, nếu không sẽ lấy máy chủ VPN Gate phù hợp.</p>
+        <p>Vào tab <b>VPN › Dịch vụ VPN</b>. Mỗi lúc chỉ chạy <b>một</b> dịch vụ: khi bạn bật dịch vụ khác, ứng dụng hiện hộp <b>Chỉ bật được 1 dịch vụ VPN</b> để hỏi xác nhận trước khi tự tắt dịch vụ cũ và chuyển sang dịch vụ mới.</p>
+        <p>Muốn nhanh nhất, vào <b>VPN › Quốc gia đích</b>, bấm <b>Chọn quốc gia</b> rồi bấm <b>Kết nối nhanh tới quốc gia này</b>: ứng dụng ưu tiên hồ sơ bạn đã có, nếu không sẽ lấy máy chủ VPN Gate phù hợp.</p>
 
         <h2 id="tor">4. Tor &amp; cầu nối</h2>
         <ul>
-          <li>Bật công tắc <b>Tor</b> và chờ tiến độ khởi động đạt 100%.</li>
-          <li>Nếu mạng chặn Tor, giữ cầu nối ở <b>Tự động</b> hoặc chọn <b>Snowflake / obfs4 / meek</b>. Khi bị kẹt, ứng dụng tự chuyển sang cầu nối khác và nhớ cầu nối hiệu quả trong 3 ngày.</li>
-          <li><b>Kill switch</b> chặn kết nối khi Tor chưa sẵn sàng; dùng <b>Danh tính mới</b> để đổi mạch, hoặc đặt tự đổi theo chu kỳ 1–1440 phút.</li>
+          <li>Trong mục <b>Tor</b>, bật công tắc <b>Bật Tor</b> và chờ tiến độ khởi động đạt 100%.</li>
+          <li>Nếu mạng chặn Tor, vào mục <b>Cầu nối (khi mạng chặn Tor)</b>:
+            <ul>
+              <li><b>Android:</b> mặc định là <b>Tự động</b> (kết nối thẳng rồi thử Snowflake → obfs4 → meek), hoặc chọn cố định <b>Snowflake / obfs4 / meek</b>. Khi bật <b>Tự đổi cầu nối khi Tor bị kẹt</b>, ứng dụng tự thử cầu nối khác lúc bị kẹt và nhớ cầu nối hiệu quả trong 3 ngày.</li>
+              <li><b>Windows:</b> mặc định là <b>Tắt</b> (kết nối thẳng); khi mạng chặn hãy chọn <b>Snowflake</b>, <b>obfs4</b> hoặc <b>meek</b>.</li>
+            </ul>
+          </li>
+          <li>Bật <b>Kill switch</b> để chặn kết nối được định tuyến khi Tor chưa sẵn sàng; dùng <b>Đổi danh tính (mạch Tor mới)</b> để đổi mạch, hoặc bật <b>Tự động đổi danh tính</b> và chọn <b>Thời gian làm mới danh tính</b> (1, 5, 10, 15, 30 hoặc 60 phút).</li>
         </ul>
 
         <h2 id="warp">5. Cloudflare WARP</h2>
-        <p>Bật công tắc <b>Cloudflare WARP</b>. Lần đầu, ứng dụng tự đăng ký thiết bị WARP miễn phí và lưu khoá trên máy. Nếu WARP lỗi, dùng <b>Tạo lại tài khoản WARP</b>. Trên Android ứng dụng tự thử nhiều cổng UDP để vượt mạng chặn.</p>
+        <p>Trong mục <b>Cloudflare WARP</b>, bật công tắc <b>Bật WARP</b>. Lần đầu, ứng dụng tự đăng ký thiết bị WARP miễn phí và lưu khoá trên máy. Nếu WARP lỗi, dùng <b>Tạo lại tài khoản WARP</b>. Trên cả Android và Windows, ứng dụng tự thử nhiều cổng UDP (2408, 500, 4500, 1701, 854) và kiểm tra kết nối qua Cloudflare để vượt mạng chặn.</p>
 
         <h2 id="cau-hinh-rieng">6. OpenVPN, WireGuard, SoftEther, Xray</h2>
         <ul>
-          <li><b>OpenVPN / WireGuard:</b> bấm <b>Chọn file</b> (<code>.ovpn</code> / <code>.conf</code>) hoặc <b>Dán cấu hình</b>; đặt tên, tài khoản, mật khẩu và quốc gia cho từng hồ sơ.</li>
-          <li><b>SoftEther / VPN Gate:</b> bấm tải danh sách <b>VPN Gate</b>, lọc theo quốc gia, chọn máy chủ hoặc bật tự xoay vòng.</li>
-          <li><b>Xray:</b> bấm <b>Dán link</b> với <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> hoặc <code>ss://</code>. Proxy cục bộ mở tại <code>127.0.0.1:10809</code> (HTTP) và <code>127.0.0.1:10808</code> (SOCKS5).</li>
-          <li><b>AdGuard, Urban VPN, Windscribe, Hotspot Shield, proxy riêng:</b> nhập cấu hình hoặc tài khoản của bạn trong mục tương ứng.</li>
+          <li><b>OpenVPN / WireGuard:</b> bấm <b>Chọn file</b> (<code>.ovpn</code> / <code>.conf</code>) hoặc <b>Dán cấu hình</b>; dùng menu từng hồ sơ để <b>Gắn quốc gia</b> hoặc <b>Đổi tên / tài khoản</b> (OpenVPN và SoftEther có thêm ô tài khoản/mật khẩu). Trên Windows, OpenVPN dùng qua <b>OpenVPN GUI</b> (OpenVPN Community) và áp cho toàn máy; WireGuard chạy trong lõi Xray tích hợp, không cần driver hay quyền Admin.</li>
+          <li><b>SoftEther VPN / VPN Gate:</b> bấm <b>Tải danh sách máy chủ VPN Gate</b> để lọc theo quốc gia, bật <b>Tự động đổi máy chủ SoftEther</b> để tự xoay vòng theo chu kỳ, hoặc bấm <b>Thêm máy chủ SoftEther (.ovpn)</b> cho máy chủ riêng của bạn.</li>
+          <li><b>Mihon Proxy (Xray):</b> bấm <b>Dán link</b> với <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code> hoặc <code>ss://</code>. Proxy cục bộ mở tại <code>127.0.0.1:10809</code> (HTTP) và <code>127.0.0.1:10808</code> (SOCKS5).</li>
+          <li><b>AdGuard VPN, Urban VPN, Windscribe, Hotspot Shield, Proxy riêng:</b> trong mục tương ứng, bạn có thể mở app chính thức, dùng SOCKS5 của AdGuard VPN (mặc định <code>127.0.0.1:1080</code> qua <b>Chỉ Yomi-VPN qua AdGuard VPN (SOCKS5)</b>), nhập <code>.ovpn</code> + tài khoản Urban VPN (83 vị trí), nhập cấu hình Windscribe/Hotspot Shield hoặc cấu hình <b>Proxy riêng (thay cho HolaVPN)</b> (<code>Proxy HTTP(S) / SOCKS5</code>).</li>
         </ul>
 
         <h2 id="pham-vi">7. Phạm vi áp dụng &amp; quốc gia</h2>
         <ul>
-          <li><b>Android:</b> <b>Chỉ Yomi-VPN</b>, <b>Yomi-VPN và các ứng dụng đã chọn</b> (có lọc ứng dụng hệ thống), hoặc <b>Toàn bộ thiết bị</b>. <small>(Ở bản 0.0.1, mục <b>Chỉ Yomi-VPN</b> còn hiện nhầm là "Chỉ YomiHub"; sẽ sửa ở bản sau.)</small></li>
-          <li><b>Windows:</b> <b>Chỉ Yomi-VPN</b> hoặc <b>Toàn bộ máy tính</b>. Chế độ toàn máy đặt proxy hệ thống và khôi phục thiết lập cũ khi tắt hoặc đóng ứng dụng.</li>
+          <li><b>Android (<code>VPN › VPN cho ứng dụng ngoài / toàn thiết bị</code>):</b> chọn <b>Chỉ Yomi-VPN</b>, <b>Yomi-VPN và các ứng dụng đã chọn</b> (bấm <b>Chọn ứng dụng</b>, có nút lọc <b>Hiện ứng dụng hệ thống</b>), hoặc <b>Toàn bộ thiết bị</b> (mặc định). <small>(Ở bản 0.0.1, mục <b>Chỉ Yomi-VPN</b> còn hiện nhầm là "Chỉ YomiHub"; sẽ sửa ở bản sau.)</small> <i>Mihon Proxy (Xray)</i> và <i>Proxy riêng</i> chỉ áp dụng cho lưu lượng của Yomi-VPN.</li>
+          <li><b>Windows (<code>VPN › VPN cho toàn bộ máy tính</code>):</b> chọn <b>Chỉ Yomi-VPN</b> hoặc <b>Toàn bộ máy tính</b> (mặc định). Chế độ toàn máy đặt proxy hệ thống <code>127.0.0.1:10809</code> (cho Tor, WARP, WireGuard, Mihon Proxy, Proxy riêng) và khôi phục thiết lập cũ khi tắt hoặc đóng ứng dụng; OpenVPN/SoftEther qua OpenVPN GUI luôn áp cho toàn máy.</li>
+          <li><b>Quốc gia đích (<code>VPN › Quốc gia đích</code>):</b> áp dụng cho nút thoát của Tor, máy chủ VPN Gate chọn tự động và các hồ sơ OpenVPN / WireGuard / Mihon Proxy đã gắn quốc gia. Cloudflare WARP luôn dùng máy chủ gần nhất.</li>
         </ul>
 
         <h2 id="dns">8. DNS &amp; DNS-over-HTTPS</h2>
-        <p>Trong tab <b>DNS</b>, bật <b>DNS-over-HTTPS (DoH)</b> và chọn một trong 12 nhà cung cấp (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) hoặc nhập URL DoH riêng. Khi tắt DoH, bạn vẫn chọn được DNS thường như <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>.</p>
+        <p>Trong tab <b>DNS</b>, bật <b>DNS-over-HTTPS (DoH)</b> rồi mở <b>Nhà cung cấp DNS</b> để chọn một trong 12 nhà cung cấp (Cloudflare, Google, AdGuard, Quad9, AliDNS, DNSPod, 360 DNS, Quad101, Mullvad, ControlD, Njalla, Shecan) hoặc chọn <b>Tuỳ chỉnh (URL DoH của bạn)</b> để nhập URL DoH riêng. Khi tắt DoH, mở <b>DNS thường (khi tắt DoH)</b> để chọn <b>Theo mạng hiện tại</b>, các mẫu như <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>, <code>94.140.14.14</code>, <code>208.67.222.222</code> hoặc <b>Nhập địa chỉ khác…</b>. Lưu ý: khi WARP bật, WARP dùng DNS <code>1.1.1.1</code>; khi OpenVPN/WireGuard bật, đường hầm dùng DNS do máy chủ VPN cấp.</p>
 
         <h2 id="kiem-tra">9. Kiểm tra IP &amp; rò rỉ</h2>
-        <p>Trong tab <b>Kiểm tra</b>, bấm <b>Kiểm tra</b> để xem IP công khai, trạng thái WARP/Tor và máy chủ DNS đang phân giải. Muốn kiểm tra thêm, mở <a href="https://ipleak.net">ipleak.net</a> hoặc <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> trong trình duyệt.</p>
+        <p>Trong tab <b>Kiểm tra</b> (màn hình <b>Kiểm tra kết nối</b>), bấm <b>Kiểm tra</b> để xem <b>Đường đi của ứng dụng</b>, <b>Địa chỉ IP hiện tại</b>, trạng thái <b>Cloudflare (WARP)</b>, <b>Tor</b> và <b>Kiểm tra rò rỉ DNS</b> qua đúng đường đi của ứng dụng. Để kiểm cho toàn thiết bị, mở <a href="https://ipleak.net">ipleak.net</a> hoặc <a href="https://www.dnsleaktest.com">dnsleaktest.com</a> trong trình duyệt khi VPN đang bật.</p>
 
         <h2 id="cap-nhat">10. Cập nhật ứng dụng</h2>
-        <p>Vào <b>Cài đặt › Kiểm tra cập nhật</b>: ứng dụng đọc GitHub Releases và tải đúng gói cho máy bạn. Trên Android chỉ cần cài đè, cấu hình được giữ nguyên.</p>
+        <p>Vào <b>Cài đặt › Kiểm tra cập nhật</b>: ứng dụng đọc GitHub Releases, chọn đúng gói cho máy bạn (Android tự phân biệt bản <code>android6</code> và ABI; Windows tải <code>Setup.exe</code>) rồi hiện nút <b>Tải và cài đặt</b> khi có bản mới. Công tắc <b>Tự kiểm tra khi mở ứng dụng</b> được bật sẵn. Trên Android chỉ cần cài đè, cấu hình được giữ nguyên.</p>
 
         <h2 id="han-che">11. Hạn chế đã biết</h2>
         <div class="note warn">
           <ul>
-            <li><b>Windows, chế độ Toàn bộ máy tính</b> dùng proxy hệ thống chứ chưa phải đường hầm TUN: ứng dụng bỏ qua proxy, và WebRTC trong trình duyệt, vẫn có thể lộ IP thật. Hãy tắt WebRTC hoặc dùng tiện ích chặn rò rỉ WebRTC.</li>
+            <li><b>Windows, chế độ Toàn bộ máy tính</b> dùng proxy hệ thống chứ chưa phải đường hầm TUN: ứng dụng bỏ qua proxy, và WebRTC trong trình duyệt, vẫn có thể lộ IP thật. Hãy tắt WebRTC hoặc dùng tiện ích chặn rò rỉ WebRTC (hoặc dùng OpenVPN/SoftEther qua OpenVPN GUI).</li>
             <li>Máy Windows <b>ARM64</b> chạy bản x64 qua giả lập nên có thể chậm hơn.</li>
             <li>Trình duyệt mặc định của <b>Android 6</b> không tin chứng chỉ Let's Encrypt mới nên có thể không mở được trang tải; hãy dùng Chrome/Firefox mới hơn. Bản thân ứng dụng đã kèm chứng chỉ gốc nên không bị ảnh hưởng.</li>
           </ul>
@@ -142,7 +148,7 @@
         <h3>Có dùng chung với YomiHub được không?</h3>
         <p>Có. Yomi-VPN dùng chung lõi <code>yomihub_plugin_vpn</code> với YomiHub; bạn có thể dùng tính năng VPN ngay trong YomiHub hoặc cài Yomi-VPN riêng.</p>
         <h3>Báo lỗi ở đâu?</h3>
-        <p>Mở một mục tại <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, kèm phiên bản, thiết bị và nội dung trong <b>Nhật ký ứng dụng</b> (nhớ che IP của bạn).</p>
+        <p>Mở một mục tại <a href="https://github.com/YomiHub-Project/Yomi-VPN/issues">GitHub Issues</a>, kèm phiên bản, thiết bị và nội dung trong <b>Cài đặt › Nhật ký ứng dụng</b> (nhớ che IP của bạn).</p>
       </div>
     </section>
   </main>
