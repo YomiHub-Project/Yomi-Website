@@ -2,13 +2,14 @@
 
 ## Tổng quan
 
-Website tĩnh thuần HTML/CSS/JS, không framework, không bước build bắt buộc khi xem. 27 trang HTML thuộc 5 "sản phẩm":
+Website tĩnh thuần HTML/CSS/JS, không framework, không bước build bắt buộc khi xem. 35 trang HTML thuộc 6 "sản phẩm":
 
 | ID | Sản phẩm | Thư mục | Chế độ ngôn ngữ | Trang | Màu nhấn |
 |---|---|---|---|---|---|
 | `hub` | YomiHub | gốc + `en/` | **pair** (2 tệp vi/en) | index, download, guide, privacy | tím `#6a4ce0` |
 | `aa` | Yomi-Tử Vi Ứng Dụng | `applied-astrology/` | **bi** (song ngữ trong 1 tệp) | index, download, guide, privacy | vàng kim `#c98a1b` |
 | `office` | Yomi-Office Open Source | `yomi-office/` + `yomi-office/en/` | **pair** | index, download, guide, privacy | xanh `#2563eb` |
+| `vpn` | Yomi-VPN | `yomi-vpn/` + `yomi-vpn/en/` | **pair** | index, download, guide, privacy | chàm `#4f46e5` (09/12/2026; chưa có bản WordPress) |
 | `gm` | Yomi-Game Mod Launcher | `game-mod/` | **bi** | index, download, guide, privacy, credits | violet `#7c4dff` |
 | `yp` | Yomi-Project | `projects/`, `links/` | **bi** | about (=projects), links | xanh lam `#2371e1` |
 
