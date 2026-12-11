@@ -14,7 +14,7 @@
 <script src="assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Đọc truyện, xem phim, đọc tiểu thuyết &amp; Tủ Sách Cá Nhân</title>
-<meta name="description" content="YomiHub 0.6.9: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
+<meta name="description" content="YomiHub 0.7.0: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Đọc truyện tranh, xem phim &amp; anime, đọc tiểu thuyết và quản lý Tủ Sách Cá Nhân – Android, Android TV, Windows.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,31 @@
 
 
 
-<main class="wrap"><p class="shelf-note">Bản 0.6.9 (09/12/2026): <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
-  <h2 id="moi">Có gì mới trong 0.6.9 <small>· 09/12/2026 · 3 cải tiến Windows · 10 tính năng Samsung TV · 7 lỗi đã sửa</small></h2>
+<main class="wrap"><p class="shelf-note">Bản 0.7.0: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
+  <h2 id="moi">Có gì mới trong 0.7.0 <small>· 11/12/2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.0</span></h3>
+      <ul>
+        <li><strong>Logo mới</strong> cho mọi gói: biểu tượng Android (kèm biểu tượng theo chủ đề Android 13+), màn chờ, YomiHub.exe, Setup.exe, ảnh gói <code>.appxbundle</code>, biểu tượng Samsung TV và banner mới cho YumiHub Android TV.</li>
+        <li><strong>Đăng nhập Google Drive trên Windows</strong> hiện hộp chờ với các nút <em>Mở lại trình duyệt</em>, <em>Chép liên kết</em>, <em>Hủy</em>; báo rõ nếu trình duyệt không mở được.</li>
+        <li><strong>Đóng YomiHub trên Windows tức thì</strong>: cửa sổ ẩn ngay, Java, Tor và Xray dừng ngay, tiến trình kết thúc hẳn; proxy hệ thống được trả lại trước khi thoát.</li>
+        <li><strong>Samsung TV gần bản Android TV hơn</strong>: tỉ lệ khung hình, tốc độ phát, phụ đề, bỏ qua đoạn mở đầu, thư viện dạng hàng TV, kho thật có công tắc 18+, sao lưu/khôi phục.</li>
+        <li>Nhật ký gọn hơn (mỗi nguồn/kho lỗi chỉ ghi 1 cảnh báo mỗi phiên); bộ lọc nguồn vừa màn hình nhỏ; chuỗi mới dịch đủ 66 ngôn ngữ.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Lỗi đã sửa</span><span class="badge">0.7.0</span></h3>
+      <ul>
+        <li>Sao lưu Google Drive báo &quot;Bản dựng này chưa có cấu hình đăng nhập Google&quot; và Dropbox đăng nhập lỗi ở 0.6.9: mọi gói nay có sẵn cấu hình đăng nhập.</li>
+        <li>Sao lưu Google Drive/OneDrive/Dropbox lỗi HTTP 400 &quot;invalid_grant&quot; dù vẫn hiện &quot;Đã kết nối&quot;: app xóa phiên hết hạn và nhắc kết nối lại.</li>
+        <li>Văng ứng dụng khi lọc nhóm dịch ở trang chi tiết; lỗi Short Video khi lướt nhanh rồi thoát.</li>
+        <li>Kho Suwayomi báo &quot;Invalid repository index&quot; 14 lần mỗi lần mở app.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Gói Windows <code>.appxbundle</code> cần chạy <code>Install-YomiHub.bat</code> bằng quyền quản trị một lần để tin cậy chứng chỉ. Đầy đủ: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">trang phát hành v0.7.0</a>.</p>
+  <h2 id="moi-069">Có gì mới trong 0.6.9 <small>· 09/12/2026 · 3 cải tiến Windows · 10 tính năng Samsung TV · 7 lỗi đã sửa</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>🖥️ Windows: cài và gỡ đầy đủ</span><span class="badge">3 mục</span></h3>

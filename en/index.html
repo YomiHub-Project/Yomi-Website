@@ -14,7 +14,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Comics, movies, novels and your personal bookshelf</title>
-<meta name="description" content="YomiHub 0.6.9 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 3.0+) preview focus on movies and anime.">
+<meta name="description" content="YomiHub 0.7.0 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 3.0+) preview focus on movies and anime.">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Read comics and novels, watch movies and anime, and manage your print collection on Android and Windows. YumiHub Android TV focuses on movies and anime.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,31 @@
 
 
 <!-- Page content -->
-<main class="wrap"><p class="shelf-note">Version 0.6.9 (December 9, 2026): <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.6.9">release notes</a> · <a href="download.html">download</a>. The 0.6.7 and 0.6.4 items below are earlier version history.</p>
-  <h2 id="moi">What’s new in 0.6.9 <small>· December 9, 2026 · 3 Windows improvements · 10 Samsung TV features · 7 fixes</small></h2>
+<main class="wrap"><p class="shelf-note">Version 0.7.0: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">release notes</a> · <a href="download.html">download</a>. Items from 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
+  <h2 id="moi">What’s new in 0.7.0 <small>· December 11, 2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.0</span></h3>
+      <ul>
+        <li><strong>New logo</strong> across every package: Android icons (plus a themed icon on Android 13+), splash screen, YomiHub.exe, Setup.exe, <code>.appxbundle</code> tiles, the Samsung TV icon and a new YumiHub Android TV banner.</li>
+        <li><strong>Google Drive sign-in on Windows</strong> shows a waiting dialog with <em>Open browser again</em>, <em>Copy link</em> and <em>Cancel</em>, and reports a browser that fails to open.</li>
+        <li><strong>Closing YomiHub on Windows is instant</strong>: the window hides at once, Java, Tor and Xray stop, the process really ends, and the system proxy is restored first.</li>
+        <li><strong>Samsung TV is closer to Android TV</strong>: aspect ratio, playback speed, subtitles, skip intro, TV-row library, real catalogs with an 18+ switch, backup and restore.</li>
+        <li>Quieter logs (one warning per broken source/repository per session); the source filter fits small screens; new strings in all 66 languages.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Fixes</span><span class="badge">0.7.0</span></h3>
+      <ul>
+        <li>Google Drive &quot;this build has no Google sign-in configuration&quot; and broken Dropbox sign-in in 0.6.9: every package now ships with the sign-in configuration.</li>
+        <li>Google Drive/OneDrive/Dropbox backups failing with HTTP 400 &quot;invalid_grant&quot; while still showing “Connected”: the expired sign-in is cleared and you are asked to reconnect.</li>
+        <li>Crash when filtering scanlators on the detail page; Short Video error after fast scrolling.</li>
+        <li>Suwayomi repository &quot;Invalid repository index&quot; repeated 14 times on every start.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">The Windows <code>.appxbundle</code> needs <code>Install-YomiHub.bat</code> run once as administrator to trust the certificate. Full details: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">v0.7.0 release page</a>.</p>
+  <h2 id="moi-069">What’s new in 0.6.9 <small>· December 9, 2026 · 3 Windows improvements · 10 Samsung TV features · 7 fixes</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>🖥️ Windows: proper install and uninstall</span><span class="badge">3 items</span></h3>
