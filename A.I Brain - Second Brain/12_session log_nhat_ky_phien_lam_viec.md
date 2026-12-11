@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-11 · Claude (Claude Code, máy chủ dự án) · YomiHub 0.7.0 trên website
+
+**Yêu cầu của chủ dự án**: phát hành YomiHub 0.7.0 theo quy trình 03, gồm link và SHA trên Yomi-Website.
+
+**Đã làm** (commit `c4b513d`):
+- `download.html`, `en/download.html`: 18 link sang `v0.7.0`; dung lượng và SHA-256 điền sẵn từ `output\0.7.0`, đối chiếu `digest` Release (19/19 khớp).
+- `index.html`, `en/index.html`: mục "Có gì mới trong 0.7.0"; mục 0.6.9 chuyển thành lịch sử (`id="moi-069"`).
+- `projects/index.html`, `links/index.html`: huy hiệu v0.7.0.
+- `build_site.py --check` cho 35 trang, cần cập nhật 0. GitHub Pages đã lên (4 trang HTTP 200, không còn link v0.6.9).
+
+**Còn dở**:
+- WordPress chưa cập nhật 0.7.0. `wp_export.py hub` vẫn xuất menu trỏ `github.io/.../yomi-vpn` (bài học 28), nên không commit `wp-export/` và không ghi lên WordPress.
+- Lần đầu tôi sửa trên bản clone cũ (0.6.7), xem bài học 29. Bản đó để ở nhánh cục bộ `bak-web070-tren-ban-cu`, có thể xoá.
+
+---
 ## 2026-12-09 (chiều) · Claude (Claude Code, máy chủ dự án) + Google Antigravity · 4 trang Yomi-VPN
 
 **Yêu cầu của chủ dự án**: "Tạo 4 trang web: Trang Chủ, Tải Xuống, Hướng Dẫn Sử Dụng, Chính Sách Quyền Riêng Tư, cả tiếng Anh lẫn tiếng Việt, rồi chuyển các trang web đó vào repo Yomi-Website"; sau đó "chia việc cho Google Antigravity mà làm".
