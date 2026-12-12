@@ -2,8 +2,8 @@
 <html lang="vi"
   data-title-vi="Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher"
   data-title-en="User Guide &amp; Extension Catalog – Yomi-Game Mod Launcher"
-  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.8 và Kho Extension Game Mod chính thức (14 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod)."
-  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.0.8 plus the official Game Mod Extension Catalog (14 games, repo URL copy, skin Mod Menu, FOMOD, archive extraction, 15 mod sources).">
+  data-desc-vi="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.1.1 trên Windows, Android, Linux và Kho Extension Game Mod chính thức (14 game)."
+  data-desc-en="Setup and usage guide for Yomi-Game Mod Launcher 0.1.1 on Windows, Android, Linux plus the official Game Mod Extension Catalog (14 games).">
 <head>
 <!-- yomi:head:start -->
 <meta charset="utf-8">
@@ -16,7 +16,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>Hướng Dẫn &amp; Kho Extension – Yomi-Game Mod Launcher</title>
-<meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.0.8 và Kho Extension Game Mod chính thức (14 game, link thêm repo extension, Mod Menu skin, FOMOD, giải nén, 15 nguồn tìm mod).">
+<meta name="description" content="Hướng dẫn cài đặt, sử dụng Yomi-Game Mod Launcher 0.1.1 trên Windows, Android, Linux và Kho Extension Game Mod chính thức (14 game).">
 <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html">
 </head>
 <body class="p-gm page-guide">
@@ -56,13 +56,14 @@
     <div class="page-head">
       <h1><span class="vi-only">Hướng Dẫn Sử Dụng &amp; Kho Extension</span><span class="en-only">User Guide &amp; Extension Catalog</span></h1>
       <p>
-        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.0.8 trên Windows và Linux: cài đặt, thêm kho extension, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
-        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.0.8 on Windows and Linux: installation, extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
+        <span class="vi-only">Hướng dẫn đầy đủ cho Yomi-Game Mod Launcher v0.1.1 trên Windows, Android và Linux: cài đặt, kho extension 14 game, quản lý mod skin, FOMOD và tìm mod trên 15 nguồn.</span>
+        <span class="en-only">Complete guide for Yomi-Game Mod Launcher v0.1.1 on Windows, Android and Linux: installation, 14-game extension catalog, skin mod management, FOMOD, and 15 mod sources.</span>
       </p>
     </div>
 
     <nav class="toc" aria-label="Mục lục / Contents">
-      <a href="#android"><span class="vi-only">Android (dự kiến 0.0.9)</span><span class="en-only">Android (planned for 0.0.9)</span></a>
+      <a href="#moi-0-1-1"><span class="vi-only">★ Mới trong 0.1.1</span><span class="en-only">★ New in 0.1.1</span></a>
+      <a href="#android"><span class="vi-only">Android 6.0+</span><span class="en-only">Android 6.0+</span></a>
       <a href="#cai-dat"><span class="vi-only">1. Cài đặt (Win &amp; Linux)</span><span class="en-only">1. Installing (Win &amp; Linux)</span></a>
       <a href="#kho-extension"><span class="vi-only">2. Kho Extension Game Mod</span><span class="en-only">2. Extension Catalog</span></a>
       <a href="#mod-menu"><span class="vi-only">3. Mod Menu (Skin) &amp; FOMOD</span><span class="en-only">3. Skin Mod Menu &amp; FOMOD</span></a>
@@ -72,14 +73,14 @@
     </nav>
 
     <section class="card" id="android">
-      <h2><span class="vi-only">Android (dự kiến 0.0.9)</span><span class="en-only">Android (planned for 0.0.9)</span></h2>
+      <h2><span class="vi-only">Android 6.0+ (từ 0.0.9 · cập nhật 0.1.1)</span><span class="en-only">Android 6.0+ (since 0.0.9 · updated in 0.1.1)</span></h2>
       <div class="vi-only">
-        <p>Ứng dụng Android dự kiến hỗ trợ Android 6.0 trở lên để quản lý, tìm và tải mod. Khi phát hành, chọn APK phù hợp với kiến trúc thiết bị tại <a href="download.html">trang tải về</a>. Chỉ cài APK từ nguồn bạn tin cậy.</p>
-        <p>Các tính năng chỉ có trên PC sẽ được đánh dấu “Chỉ có trên Windows”. Xem thông tin bản phát hành để biết tính năng thực tế và hướng dẫn cập nhật.</p>
+        <p>Ứng dụng Android hỗ trợ Android 6.0 (API 23) trở lên để quản lý, tìm, tải mod trực tiếp (kể cả qua WebView trong app từ 0.1.0), giải nén <code>.zip</code>/<code>.7z</code>/<code>.rar</code>/<code>.tar.*</code>/tệp chia phần và sử dụng Menu Mods 51 mục. Tải gói APK đúng kiến trúc thiết bị (<code>arm64-v8a</code>, <code>armeabi-v7a</code> hoặc <code>x86_64</code>) tại <a href="download.html">trang tải về</a>.</p>
+        <p>Các tính năng chỉ chạy trên máy tính (như chạy file game hay F10 3Dmigoto trực tiếp) được đánh dấu “Chỉ có trên Windows”. Bản 0.1.1 nâng cấp adaptive logo 108 dp, lọc texture xem trước, sắp xếp IMM 4.8.11, kiểm tra cập nhật GameBanana theo lô và tối ưu INI an toàn.</p>
       </div>
       <div class="en-only">
-        <p>The planned Android app supports Android 6.0 or newer for managing, finding and downloading mods. Once released, choose the APK matching your device architecture on the <a href="download.html">download page</a>. Install APKs only from trusted sources.</p>
-        <p>PC-only features will be marked “Windows only”. Check the release notes for actual functionality and update instructions.</p>
+        <p>The Android app supports Android 6.0 (API 23) or newer for managing, searching, and downloading mods directly (including via the built-in WebView browser since 0.1.0), extracting <code>.zip</code>/<code>.7z</code>/<code>.rar</code>/<code>.tar.*</code>/split archives, and browsing the 51-item Mods menu. Choose the APK matching your device ABI (<code>arm64-v8a</code>, <code>armeabi-v7a</code>, or <code>x86_64</code>) on the <a href="download.html">download page</a>.</p>
+        <p>PC-only features (such as launching games or sending F10 directly to 3Dmigoto) are marked “Windows only”. Version 0.1.1 adds an updated 108 dp adaptive logo, preview texture filtering, IMM 4.8.11 sorting, batch GameBanana update checks, and safe INI optimization.</p>
       </div>
     </section>
 
@@ -89,13 +90,13 @@
         <h3>🪟 Windows 7 SP1 → 11</h3>
         <ul>
           <li><strong>Setup.exe (khuyên dùng)</strong>: tải ở <a href="download.html">Trang Tải Về</a> và chạy. Bộ cài tự chọn đúng bản x86, x64 hoặc ARM64. Nếu SmartScreen cảnh báo chứng chỉ tự ký, bấm <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
+          <li><strong>MSI (x64 / x86 / ARM64)</strong>: dùng chung thư mục cài với Setup.exe nhưng chặn cài đè lẫn nhau (gỡ loại cũ trước khi đổi sang loại mới).</li>
           <li><strong>Portable (.zip)</strong>: giải nén vào thư mục bất kỳ (kể cả USB). Tệp <code>portable.txt</code> đi kèm giúp lưu toàn bộ dữ liệu vào thư mục <code>Data\</code> ngay cạnh ứng dụng.</li>
           <li><strong>MSIX (.appxbundle, Windows 10 1809+ / 11)</strong>: cài <a href="download.html#cert-guide">chứng chỉ <code>Yomi-Project.cer</code></a> một lần (Admin), rồi mở tệp <code>.appxbundle</code>.</li>
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: <code>chmod +x YomiGameModLauncher-0.0.7-x86_64.AppImage</code> rồi chạy trực tiếp.</li>
-          <li><strong>tar.gz</strong>: giải nén và chạy <code>./install.sh</code> để cài vào <code>~/.local/share/yomi-game-mod-launcher/</code> (gỡ bằng <code>./install.sh --uninstall</code>).</li>
+          <li><strong>tar.gz</strong>: tải <code>YomiGameModLauncher-0.1.1-Linux-x86_64.tar.gz</code>, giải nén và chạy <code>./install.sh</code> để cài vào <code>~/.local/share/yomi-game-mod-launcher/</code> (gỡ bằng <code>./install.sh --uninstall</code>).</li>
           <li><strong>Game Steam Proton</strong>: chạy <code>yomi-game-mod-launcher --steam-appid &lt;AppID&gt;</code> để launcher chạy chung prefix Wine/Proton với game giúp 3Dmigoto nạp đúng DLL.</li>
         </ul>
       </div>
@@ -104,13 +105,13 @@
         <h3>🪟 Windows 7 SP1 → 11</h3>
         <ul>
           <li><strong>Setup.exe (recommended)</strong>: download from the <a href="download.html">Download page</a> and run it. It auto-selects x86, x64, or ARM64. If SmartScreen warns about a self-signed certificate, click <span class="ui">More info</span> › <span class="ui">Run anyway</span>.</li>
+          <li><strong>MSI (x64 / x86 / ARM64)</strong>: installs to the same folder as Setup.exe; each installer refuses to overwrite the other (uninstall the existing kind first).</li>
           <li><strong>Portable (.zip)</strong>: extract anywhere (even a USB drive). The included <code>portable.txt</code> keeps all config, mods, and logs inside the local <code>Data\</code> folder.</li>
           <li><strong>MSIX (.appxbundle, Windows 10 1809+ / 11)</strong>: install <a href="download.html#cert-guide"><code>Yomi-Project.cer</code></a> once as Administrator, then open the <code>.appxbundle</code> file.</li>
         </ul>
         <h3>🐧 Linux x86_64 (Wine ≥ 8 / Proton)</h3>
         <ul>
-          <li><strong>AppImage</strong>: run <code>chmod +x YomiGameModLauncher-0.0.7-x86_64.AppImage</code> and launch it directly.</li>
-          <li><strong>tar.gz</strong>: extract and run <code>./install.sh</code> to register the app menu entry and CLI command (uninstall via <code>./install.sh --uninstall</code>).</li>
+          <li><strong>tar.gz</strong>: download <code>YomiGameModLauncher-0.1.1-Linux-x86_64.tar.gz</code>, extract and run <code>./install.sh</code> to register the app menu entry and CLI command (uninstall via <code>./install.sh --uninstall</code>).</li>
           <li><strong>Steam Proton games</strong>: pass <code>--steam-appid &lt;AppID&gt;</code> so the launcher runs inside the game's Wine/Proton prefix for 3Dmigoto injection.</li>
         </ul>
       </div>
@@ -156,6 +157,34 @@
         <div class="en-only">
           <strong>Could not fetch <code>./extensions.json</code> directly</strong> (common when opening local HTML via <code>file://</code> or before the catalog file is generated locally). Over HTTPS/GitHub Pages, all 14 official extensions (7 3Dmigoto games + 7 Asset/Skin games) render dynamically here with icons, versions, repositories, and notices.
         </div>
+      </div>
+    </section>
+
+    <section class="card" id="moi-0-1-1">
+      <h2><span class="vi-only">★ Mới trong 0.1.1: Lọc preview &amp; GIF Windows, IMM 4.8.11, Batch Update, Tối ưu INI &amp; Adaptive Logo</span><span class="en-only">★ New in 0.1.1: Preview Filtering &amp; Windows GIF, IMM 4.8.11, Batch Updates, Safe INI Optimization &amp; Adaptive Logo</span></h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>Lọc texture xem trước &amp; đa ảnh xem trước (multi-preview)</strong>: tự động bỏ qua các tệp texture/normal/lightmap khi chọn ảnh đại diện mod và hỗ trợ chuyển qua lại nhiều ảnh xem trước của cùng một mod trên cả Windows và Android.</li>
+          <li><strong>GIF động trên Windows</strong>: hiển thị và phát ảnh xem trước <code>.gif</code> động trực tiếp trong trang chi tiết mod trên Windows (song hành cùng Android từ 0.1.0).</li>
+          <li><strong>Sắp xếp &amp; lọc IMM 4.8.11</strong>: áp dụng các chế độ sắp xếp, lọc danh sách mod mới theo Integrated Mod Manager v4.8.11.</li>
+          <li><strong>Kiểm tra cập nhật GameBanana theo lô</strong>: quét kiểm tra phiên bản mới hàng loạt cho toàn bộ mod đã cài từ GameBanana.</li>
+          <li><strong>Tối ưu INI an toàn (<code>optimize_mods</code>)</strong>: dọn và tối ưu cấu hình <code>.ini</code> của mod, tự động tạo bản sao lưu <code>.yomi.bak</code> trước khi ghi.</li>
+          <li><strong>Kiểm tra read-only cho Arknights: Endfield</strong>: kiểm tra tệp/thư mục chỉ đọc hoặc đang bị khoá khi cài/bật mod Endfield để thông báo chính xác.</li>
+          <li><strong>Hash Blue Archive Unity 6</strong>: cập nhật nhận diện và sửa hash AssetBundle cho Blue Archive trên Unity 6.</li>
+          <li><strong>Adaptive Logo 0.1.1</strong>: cập nhật bộ icon Android (mipmap 48/72/96/144/192 px, adaptive 108 dp với vùng an toàn 66 dp) và icon Windows/MSIX đồng bộ.</li>
+        </ul>
+      </div>
+      <div class="en-only">
+        <ul>
+          <li><strong>Preview texture filtering &amp; multi-preview</strong>: automatically skips texture/normal/lightmap files when picking mod thumbnails and lets you cycle through multiple preview images on both Windows and Android.</li>
+          <li><strong>Animated GIF previews on Windows</strong>: renders and plays animated <code>.gif</code> previews directly in the Windows mod details panel (matching Android support from 0.1.0).</li>
+          <li><strong>IMM 4.8.11 sorting &amp; filtering</strong>: brings Integrated Mod Manager v4.8.11 sorting and filtering modes to your mod library.</li>
+          <li><strong>Batch GameBanana update checks</strong>: checks all installed GameBanana mods for newer releases in one batch operation.</li>
+          <li><strong>Safe INI optimization (<code>optimize_mods</code>)</strong>: optimizes mod <code>.ini</code> files safely and always creates a <code>.yomi.bak</code> backup before modifying anything.</li>
+          <li><strong>Arknights: Endfield read-only check</strong>: detects read-only or locked files when installing/enabling Endfield mods and reports clear diagnostics.</li>
+          <li><strong>Blue Archive Unity 6 hash support</strong>: updated AssetBundle hash matching and repair for Blue Archive on Unity 6.</li>
+          <li><strong>Adaptive logo 0.1.1</strong>: refreshed Android adaptive launcher icon (48–192 px mipmaps, 66 dp safe zone on 108 dp canvas) and matching Windows/MSIX assets.</li>
+        </ul>
       </div>
     </section>
 

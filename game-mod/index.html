@@ -2,8 +2,8 @@
 <html lang="vi"
   data-title-vi="Yomi-Game Mod Launcher – Trình khởi chạy &amp; quản lý mod native"
   data-title-en="Yomi-Game Mod Launcher – Native Mod Launcher &amp; Manager"
-  data-desc-vi="Yomi-Game Mod Launcher: quản lý mod trên Windows và Linux; từ 0.0.9 có thêm Android, MSI và kho 14 game."
-  data-desc-en="Yomi-Game Mod Launcher: mod management for Windows and Linux; since 0.0.9 also Android, MSI and a 14-game catalog.">
+  data-desc-vi="Yomi-Game Mod Launcher 0.1.1: quản lý mod trên Windows 7+, Android 6.0+ và Linux (Wine/Proton) với kho 14 game."
+  data-desc-en="Yomi-Game Mod Launcher 0.1.1: mod management for Windows 7+, Android 6.0+ and Linux (Wine/Proton) with a 14-game catalog.">
 <head>
 <!-- yomi:head:start -->
 <meta charset="utf-8">
@@ -16,7 +16,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>Yomi-Game Mod Launcher – Trình khởi chạy &amp; quản lý mod native</title>
-<meta name="description" content="Yomi-Game Mod Launcher: quản lý mod trên Windows và Linux; từ 0.0.9 có thêm Android, MSI và kho 14 game.">
+<meta name="description" content="Yomi-Game Mod Launcher 0.1.1: quản lý mod trên Windows 7+, Android 6.0+ và Linux (Wine/Proton) với kho 14 game.">
 <link rel="canonical" href="https://yomihub-project.github.io/Yomi-Website/game-mod/">
 </head>
 <body class="p-gm page-index">
@@ -55,8 +55,8 @@
   <main>
     <section class="hero">
       <div class="hero-badge">
-        <span class="vi-only">🎮 Windows native · Linux qua Wine/Proton · 0.0.9 đang phát triển</span>
-        <span class="en-only">🎮 Native Windows · Linux via Wine/Proton · 0.0.9 in development</span>
+        <span class="vi-only">🎮 Phiên bản 0.1.1 · Windows native · Android 6.0+ · Linux (Wine/Proton)</span>
+        <span class="en-only">🎮 Version 0.1.1 · Native Windows · Android 6.0+ · Linux (Wine/Proton)</span>
       </div>
 
       <h1>
@@ -65,14 +65,14 @@
       </h1>
 
       <p>
-        <span class="vi-only">Bản Windows dùng C++17 &amp; Win32 API. Kho gồm 14 game (mới trong 0.0.9: League of Legends, The Witcher 3). Bản Android 6.0+ (Kotlin) có từ 0.0.9.</span>
-        <span class="en-only">The Windows app uses C++17 &amp; Win32 API. The catalog covers 14 games (new in 0.0.9: League of Legends, The Witcher 3). An Android 6.0+ app (Kotlin) is available since 0.0.9.</span>
+        <span class="vi-only">Bản Windows dùng C++17 &amp; Win32 API (Setup, MSI, Portable, MSIX). Kho Extension tách biệt gồm 14 game, hỗ trợ Android 6.0+ (Kotlin) và Linux qua Wine/Proton.</span>
+        <span class="en-only">The Windows app uses C++17 &amp; Win32 API (Setup, MSI, Portable, MSIX). The isolated Extension Catalog covers 14 games, alongside Android 6.0+ (Kotlin) and Linux via Wine/Proton.</span>
       </p>
 
       <div class="hero-buttons">
         <a href="download.html" class="btn-primary">
-          <span class="vi-only">⬇️ Tải Về</span>
-          <span class="en-only">⬇️ Download</span>
+          <span class="vi-only">⬇️ Tải Về v0.1.1</span>
+          <span class="en-only">⬇️ Download v0.1.1</span>
         </a>
         <a href="guide.html#kho-extension" class="btn-secondary">
           <span class="vi-only">🧩 Kho Extension (14 Game)</span>
@@ -85,11 +85,46 @@
       </div>
 
       <div class="platforms-bar">
-        <div class="platform-item">🪟 Windows 7 SP1+ (x86 / x64) · Windows 10/11 (ARM64) · Setup / Portable / MSIX</div>
-        <div class="platform-item">🐧 Linux x86_64 (Wine ≥ 8 / Proton · AppImage &amp; tar.gz)</div>
-        <div class="platform-item">📱 <span class="vi-only">Mới 0.0.9: Android 6.0+ &amp; MSI</span><span class="en-only">New in 0.0.9: Android 6.0+ &amp; MSI</span></div>
+        <div class="platform-item">🪟 Windows 7 SP1+ (x86 / x64) · Windows 10/11 (ARM64) · Setup / MSI / Portable / MSIX</div>
+        <div class="platform-item">🐧 Linux x86_64 (Wine ≥ 8 / Proton · tar.gz)</div>
+        <div class="platform-item">📱 Android 6.0+ (arm64-v8a / armeabi-v7a / x86_64)</div>
         <div class="platform-item">🛡️ <span class="vi-only">Chỉ mod hình ảnh/skin · Không cheat</span><span class="en-only">Visual/skin mods only · No cheats</span></div>
         <div class="platform-item">📦 <span class="vi-only">Giải nén 10+ định dạng</span><span class="en-only">10+ archive formats</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="moi-0-1-1" style="margin-bottom:2.2rem;">
+      <h2>
+        <span class="vi-only">✨ Mới trong 0.1.1</span>
+        <span class="en-only">✨ New in 0.1.1</span>
+      </h2>
+      <div class="vi-only">
+        <ul>
+          <li><strong>Lọc texture xem trước &amp; đa ảnh preview</strong>: tự động bỏ qua ảnh texture/normal/lightmap rác khi chọn ảnh đại diện mod và hỗ trợ chuyển xem nhiều ảnh preview cho mỗi mod (Windows &amp; Android).</li>
+          <li><strong>Ảnh GIF động trên Windows</strong>: phát ảnh xem trước <code>.gif</code> động trực tiếp trong trang chi tiết mod trên Windows (song hành cùng Android từ 0.1.0).</li>
+          <li><strong>Sắp xếp &amp; lọc IMM 4.8.11</strong>: bổ sung các chế độ sắp xếp, lọc danh sách mod mới theo chuẩn Integrated Mod Manager v4.8.11.</li>
+          <li><strong>Kiểm tra cập nhật GameBanana theo lô</strong>: kiểm tra bản mod mới hàng loạt cho toàn bộ mod cài từ GameBanana trong một lần bấm.</li>
+          <li><strong>Tối ưu INI an toàn (<code>optimize_mods</code>)</strong>: dọn và tối ưu cấu hình <code>.ini</code> cho mod an toàn, luôn tạo bản sao lưu <code>.yomi.bak</code> trước khi sửa.</li>
+          <li><strong>Kiểm tra read-only cho Arknights: Endfield</strong>: tự kiểm tra thuộc tính chỉ đọc / khoá tệp khi cài hoặc bật mod Endfield để báo lỗi rõ ràng.</li>
+          <li><strong>Hỗ trợ hash Blue Archive Unity 6</strong>: cập nhật cơ chế nhận diện và sửa hash AssetBundle cho Blue Archive bản Unity 6.</li>
+          <li><strong>Adaptive Logo 0.1.1</strong>: hoàn thiện bộ icon và adaptive logo Android (mipmap 48–192 px, vùng an toàn 66 dp / 108 dp) cùng icon Windows/MSIX đồng bộ.</li>
+        </ul>
+      </div>
+      <div class="en-only">
+        <ul>
+          <li><strong>Preview texture filtering &amp; multi-preview</strong>: automatically filters out texture/normal/lightmap junk images when picking thumbnails and lets you browse multiple preview images per mod (Windows &amp; Android).</li>
+          <li><strong>Animated GIF previews on Windows</strong>: plays animated <code>.gif</code> previews directly inside the Windows mod view (matching Android support from 0.1.0).</li>
+          <li><strong>IMM 4.8.11 sorting &amp; filtering</strong>: brings Integrated Mod Manager v4.8.11 sorting and filtering modes to your mod list.</li>
+          <li><strong>Batch GameBanana update checks</strong>: check updates across all installed GameBanana mods in a single batch run.</li>
+          <li><strong>Safe INI optimization (<code>optimize_mods</code>)</strong>: optimizes mod <code>.ini</code> configs safely with automatic <code>.yomi.bak</code> backups before any write.</li>
+          <li><strong>Endfield read-only check</strong>: detects read-only or locked files when applying Arknights: Endfield mods instead of failing silently.</li>
+          <li><strong>Blue Archive Unity 6 hash support</strong>: updated AssetBundle hash detection and repair for Blue Archive on Unity 6.</li>
+          <li><strong>Adaptive logo 0.1.1</strong>: refreshed Android adaptive icons (48–192 px mipmaps, 66 dp safe zone in 108 dp canvas) and unified Windows/MSIX icons.</li>
+        </ul>
+      </div>
+      <div class="cta-row">
+        <a href="download.html" class="btn-primary"><span class="vi-only">⬇️ Tải v0.1.1</span><span class="en-only">⬇️ Download v0.1.1</span></a>
+        <a href="guide.html#moi-0-1-1" class="btn-secondary"><span class="vi-only">Xem chi tiết trong Hướng Dẫn</span><span class="en-only">Read details in User Guide</span></a>
       </div>
     </section>
 
@@ -131,12 +166,12 @@
       <div class="feature-card">
         <div class="feature-icon">🧩</div>
         <h3>
-          <span class="vi-only">Kho Extension tách biệt: 14 game</span>
-          <span class="en-only">Isolated Extension Catalog: 14 games</span>
+          <span class="vi-only">Kho Extension chống trùng lặp: 14 game</span>
+          <span class="en-only">Deduplicated Extension Catalog: 14 games</span>
         </h3>
         <p>
-          <span class="vi-only">Kho có 12 game hiện có và 2 extension League of Legends, The Witcher 3 yêu cầu launcher 0.0.9.</span>
-          <span class="en-only">The catalog has 12 existing games and two extensions for League of Legends and The Witcher 3 requiring launcher 0.0.9.</span>
+          <span class="vi-only">Kho nội dung theo SHA-256 giúp cập nhật chỉ tải tệp thay đổi (không tải trùng). Đủ 14 game từ Genshin Impact, Honkai, WuWa, ZZZ, Endfield tới League of Legends và The Witcher 3.</span>
+          <span class="en-only">SHA-256 content-addressed storage downloads only changed files during updates. All 14 games from Genshin Impact, Honkai, WuWa, ZZZ, and Endfield to League of Legends and The Witcher 3 are supported.</span>
         </p>
       </div>
 
@@ -183,8 +218,8 @@
           <span class="en-only">Search Across 15 Mod Sources</span>
         </h3>
         <p>
-          <span class="vi-only">Tích hợp GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge (API), cùng Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge và AyakaMods (chỉ hiện khi bật xác nhận 18+).</span>
-          <span class="en-only">Built-in API search for GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge, plus browser search for Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, and AyakaMods (18+ opt-in).</span>
+          <span class="vi-only">Tích hợp API GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge, cùng trình duyệt trong app (WebView2/WebView) cho Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge và AyakaMods (18+ tuỳ chọn).</span>
+          <span class="en-only">Built-in API search for GameBanana, Nexus Mods, Modrinth, Thunderstore, SpaceDock, ModWorkshop, CurseForge, plus in-app browser (WebView2/WebView) for Steam Workshop, GTA5-Mods, ModDB, Mod The Sims, Planet Minecraft, Flightsim.to, RuneForge, and AyakaMods (18+ opt-in).</span>
         </p>
       </div>
 
@@ -210,7 +245,7 @@
         <span class="vi-only">Mỗi game là một tệp dữ liệu <code>extension.json</code> riêng biệt (thư mục Importer, Mods, Presets và màu nhấn riêng, không bao giờ lẫn mod giữa các game). Xem chi tiết phiên bản &amp; repo từng extension ở <a href="guide.html#kho-extension">Hướng Dẫn › Kho Extension Game Mod</a>.</span>
         <span class="en-only">Each game is defined by an isolated <code>extension.json</code> manifest with separate Importer, Mods, Presets folders and accent color. View live versions and repositories in <a href="guide.html#kho-extension">User Guide › Extension Catalog</a>.</span>
       </p>
-      <p><span class="vi-only">League of Legends và The Witcher 3 yêu cầu bản 0.0.9 đang phát triển.</span><span class="en-only">League of Legends and The Witcher 3 require the in-development 0.0.9 release.</span></p>
+      <p><span class="vi-only">Tất cả 14 game đều đã sẵn sàng trong phiên bản 0.1.1 trên Windows, Android và Linux.</span><span class="en-only">All 14 games are supported in version 0.1.1 across Windows, Android, and Linux.</span></p>
       <div class="game-pills">
         <span class="game-pill">Genshin Impact (GIMI)</span>
         <span class="game-pill">Honkai Impact 3rd (HIMI)</span>
@@ -224,8 +259,8 @@
         <span class="game-pill">Aether Gazer (Asset Skin)</span>
         <span class="game-pill">The Seven Deadly Sins (Asset Skin)</span>
         <span class="game-pill">Grand Theft Auto V (Story Mode Skin)</span>
-        <span class="game-pill">League of Legends (0.0.9)</span>
-        <span class="game-pill">The Witcher 3 (0.0.9)</span>
+        <span class="game-pill">League of Legends (Skin)</span>
+        <span class="game-pill">The Witcher 3 (Mod / FOMOD)</span>
       </div>
 
       <div class="cta-row">
