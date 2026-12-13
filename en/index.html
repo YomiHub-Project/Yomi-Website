@@ -14,7 +14,7 @@
 <script src="../assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Comics, movies, novels and your personal bookshelf</title>
-<meta name="description" content="YomiHub 0.7.0 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 3.0+) preview focus on movies and anime.">
+<meta name="description" content="YomiHub 0.7.1 brings comics, movies, anime, novels, Google Play Books, Booru and a personal bookshelf to Android 6.0+ and Windows 10/11 x64. YumiHub Android TV and the Samsung TV (Tizen 3.0+) preview focus on movies and anime.">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Read comics and novels, watch movies and anime, and manage your print collection on Android and Windows. YumiHub Android TV focuses on movies and anime.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,32 @@
 
 
 <!-- Page content -->
-<main class="wrap"><p class="shelf-note">Version 0.7.0: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">release notes</a> · <a href="download.html">download</a>. Items from 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
-  <h2 id="moi">What’s new in 0.7.0 <small>· December 11, 2026</small></h2>
+<main class="wrap"><p class="shelf-note">Version 0.7.1: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">release notes</a> · <a href="download.html">download</a>. Items from 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
+    <h2 id="moi">What’s new in 0.7.1 <small>· December 13, 2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.1</span></h3>
+      <ul>
+        <li><strong>Video stream failure diagnostics</strong>: probes the master playlist, variant, and initial video segment on <code>Failed to open http...</code> to report HTTP 403 blocks, HTML challenge pages, or network blocks with server/VPN guidance.</li>
+        <li><strong>Automatic ISP DNS block bypass for video</strong>: detects domains blocked by ISP DNS (<code>Failed to resolve hostname</code>) and routes HLS playlists and segments through <strong>DNS-over-HTTPS</strong> + local proxy across Android, Android TV, and Windows.</li>
+        <li><strong>Inline <code>data:base64</code> HLS playback</strong> across Android and Windows with automatic temporary file cleanup on exit.</li>
+        <li><strong>Clear notice for disabled or removed sources</strong>: tapping a chapter whose source is uninstalled/disabled now shows the source name and recovery steps instead of doing nothing.</li>
+        <li><strong>Android TV &amp; Samsung TV (Tizen 3.0+)</strong>: hides 8 additional non-anime surfaces on Android TV; pure-ES5 Tizen <code>0.7.1</code> fixes Mobile/PC backup import and adds real anime catalogs.</li>
+        <li><strong>Packaging &amp; Release updates</strong>: restores <code>yomihub_bridge</code> Gradle bundling on Windows, updates GitHub Projects Used, bumps Android <code>versionCode</code> (arm64 <code>12065</code>, armeabi-v7a <code>11065</code>, x86_64 <code>14065</code>) above 4064, and completes 2179/2179 strings across all <strong>66/66</strong> languages.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Fixes</span><span class="badge">0.7.1</span></h3>
+      <ul>
+        <li><strong>History</strong> wrong sort order in grid view, empty <code>&#39;&#39;</code> date crashes from sync/restore, missing entries after chapter removal, and expanded case- and Vietnamese-diacritic-insensitive title/chapter/source search.</li>
+        <li><strong>Large backup restore UI freezes</strong> (batched writes with frame yields) and chapter list dialog <code>RangeError -1</code> crash.</li>
+        <li><strong>Source home &amp; image loading</strong>: safer <code>Marquee</code> layout constraints, quieter dead-repository warnings, and progressive image host backoff (<code>30s → 2m → 5m</code>).</li>
+        <li>Reduced UI-thread sync I/O in the anime player and classified <code>ffurl_read</code> socket errors as warnings.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Known / deferred to 0.7.2: background notices overlapping video, central Notifications screen, same-session chapter bookmark state, and direct MP4 DoH proxy; Windows <code>.appxbundle</code> requires running <code>Install-YomiHub.bat</code> as administrator to trust the certificate. Full details: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">v0.7.1 release page</a>.</p>
+  <h2 id="moi-070">What’s new in 0.7.0 <small>· December 11, 2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.0</span></h3>
@@ -93,7 +117,7 @@
       </ul>
     </div>
   </div>
-  <p class="shelf-note">The Windows <code>.appxbundle</code> needs <code>Install-YomiHub.bat</code> run once as administrator to trust the certificate. Full details: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">v0.7.0 release page</a>.</p>
+  <p class="shelf-note">The Windows <code>.appxbundle</code> needs <code>Install-YomiHub.bat</code> run once as administrator to trust the certificate. Full details: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">v0.7.1 release page</a>.</p>
   <h2 id="moi-069">What’s new in 0.6.9 <small>· December 9, 2026 · 3 Windows improvements · 10 Samsung TV features · 7 fixes</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">

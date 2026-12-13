@@ -14,7 +14,7 @@
 <script src="assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Đọc truyện, xem phim, đọc tiểu thuyết &amp; Tủ Sách Cá Nhân</title>
-<meta name="description" content="YomiHub 0.7.0: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
+<meta name="description" content="YomiHub 0.7.1: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Đọc truyện tranh, xem phim &amp; anime, đọc tiểu thuyết và quản lý Tủ Sách Cá Nhân – Android, Android TV, Windows.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,32 @@
 
 
 
-<main class="wrap"><p class="shelf-note">Bản 0.7.0: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
-  <h2 id="moi">Có gì mới trong 0.7.0 <small>· 11/12/2026</small></h2>
+<main class="wrap"><p class="shelf-note">Bản 0.7.1: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
+    <h2 id="moi">Có gì mới trong 0.7.1 <small>· 13/12/2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.1</span></h3>
+      <ul>
+        <li><strong>Chẩn đoán lỗi phát video HTTP / HLS</strong>: tự kiểm tra lại playlist &amp; đoạn video đầu để báo rõ lỗi Cloudflare 403, trang chặn HTML hoặc mất kết nối khi gặp <code>Failed to open http...</code>.</li>
+        <li><strong>Tự vượt chặn DNS nhà mạng khi xem phim</strong>: tự phát hiện tên miền bị DNS nhà mạng chặn (lỗi <code>Failed to resolve hostname</code>) và chuyển qua <strong>DNS-over-HTTPS</strong> + proxy nội bộ cho luồng HLS trên Android, Android TV và Windows.</li>
+        <li><strong>Hỗ trợ playlist <code>data:base64</code> nội tuyến</strong> trong trình phát video trên cả Android và Windows, tự dọn tệp tạm khi thoát.</li>
+        <li><strong>Thông báo rõ khi mở chương của nguồn chưa bật / đã gỡ</strong>: hiện tên nguồn và hướng dẫn bật lại hoặc chuyển bộ thay vì không phản hồi.</li>
+        <li><strong>Android TV &amp; Samsung TV (Tizen 3.0+)</strong>: ẩn thêm 8 màn hình non-anime trên TV; bản Tizen <code>0.7.1</code> thuần ES5 sửa nhập sao lưu Mobile/PC và bổ sung kho anime thật.</li>
+        <li><strong>Đóng gói &amp; bản phát hành</strong>: khôi phục <code>yomihub_bridge</code> trên Windows, cập nhật danh sách Dự án GitHub, nâng <code>versionCode</code> Android (arm64 <code>12065</code>, armeabi-v7a <code>11065</code>, x86_64 <code>14065</code>) và đồng bộ <strong>66/66</strong> ngôn ngữ đủ 2179/2179 chuỗi.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Lỗi đã sửa</span><span class="badge">0.7.1</span></h3>
+      <ul>
+        <li><strong>Lịch Sử</strong> hiển thị sai thứ tự ở dạng Lưới, lỗi ngày rỗng <code>&#39;&#39;</code> từ đồng bộ, mất mục khi chương bị xoá và mở rộng tìm kiếm theo bộ/chương/nguồn <strong>không phân biệt dấu tiếng Việt</strong>.</li>
+        <li><strong>Khôi phục sao lưu lớn</strong> gây đơ giao diện (nay chia lô nhường khung hình) và lỗi <code>RangeError -1</code> ở hộp thoại Danh sách chương.</li>
+        <li><strong>Trang nguồn &amp; hình ảnh</strong>: chống văng <code>Marquee</code> trên màn hình hẹp, hạ spam nhật ký kho lỗi / kho 404 và lùi luỹ tiến host ảnh lỗi (<code>30s → 2m → 5m</code>).</li>
+        <li>Trình phát anime giảm đọc/ghi đồng bộ trên luồng UI và phân loại đúng lỗi socket <code>ffurl_read</code>.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Đã biết / hoãn sang 0.7.2: thông báo nền che video, nút &quot;Thông báo&quot; mới, đánh dấu chương cũ cùng phiên và MP4 trực tiếp qua DoH; gói Windows <code>.appxbundle</code> cần chạy <code>Install-YomiHub.bat</code> bằng quyền quản trị để cài chứng chỉ. Đầy đủ: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">trang phát hành v0.7.1</a>.</p>
+  <h2 id="moi-070">Có gì mới trong 0.7.0 <small>· 11/12/2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.0</span></h3>
@@ -93,7 +117,7 @@
       </ul>
     </div>
   </div>
-  <p class="shelf-note">Gói Windows <code>.appxbundle</code> cần chạy <code>Install-YomiHub.bat</code> bằng quyền quản trị một lần để tin cậy chứng chỉ. Đầy đủ: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.0">trang phát hành v0.7.0</a>.</p>
+  <p class="shelf-note">Gói Windows <code>.appxbundle</code> cần chạy <code>Install-YomiHub.bat</code> bằng quyền quản trị một lần để tin cậy chứng chỉ. Đầy đủ: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">trang phát hành v0.7.1</a>.</p>
   <h2 id="moi-069">Có gì mới trong 0.6.9 <small>· 09/12/2026 · 3 cải tiến Windows · 10 tính năng Samsung TV · 7 lỗi đã sửa</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
