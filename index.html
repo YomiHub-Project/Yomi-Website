@@ -14,7 +14,7 @@
 <script src="assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Đọc truyện, xem phim, đọc tiểu thuyết &amp; Tủ Sách Cá Nhân</title>
-<meta name="description" content="YomiHub 0.7.1: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
+<meta name="description" content="YomiHub 0.7.2: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Đọc truyện tranh, xem phim &amp; anime, đọc tiểu thuyết và quản lý Tủ Sách Cá Nhân – Android, Android TV, Windows.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,31 @@
 
 
 
-<main class="wrap"><p class="shelf-note">Bản 0.7.1: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
-    <h2 id="moi">Có gì mới trong 0.7.1 <small>· 13/12/2026</small></h2>
+<main class="wrap"><p class="shelf-note">Bản 0.7.2: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.7.1, 0.7.0, 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
+        <h2 id="moi">Có gì mới trong 0.7.2 <small>· 14/12/2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.2</span></h3>
+      <ul>
+        <li><strong>Nút Thông báo tập trung (Quả chuông)</strong>: đặt ngay dưới <em>Thư viện</em> trên thanh dọc và ngay sau <em>Thư viện</em> trên thanh dưới di động; gom toàn bộ <code>botToast</code> / <code>yhToastText</code> / <code>SnackBar</code> vào <code>YhNotificationCenter</code> (tối đa 300 mục / 7 ngày, gộp trùng 30 s, che bí mật, giữ nút hành động gốc), chấm dứt thông báo che phim và nội dung đọc.</li>
+        <li><strong>Bố cục mới &quot;Mẫu Thư Viện&quot; &amp; &quot;Mẫu Extension&quot;</strong>: mặc định cho cả 3 kiểu giao diện (Old / Shiori / New) kèm công tắc chuyển về bố cục cũ trong <em>Cài đặt › Giao diện</em>; hàng Lịch sử tách riêng theo từng thư viện; Extension hiện hàng Phổ Biến &amp; Mới Nhất (hỗ trợ D-pad TV).</li>
+        <li><strong>Logo Phương án A (96 tệp)</strong>: nền gradient + huy hiệu không tấm trắng cho Android 8+ adaptive icon; huy hiệu <strong>92%</strong> nền trong suốt cho Android 6/7, Splash, Android TV banner, Tizen <code>117×117</code> và Windows <code>.ico</code> / AppX.</li>
+        <li><strong>Samsung TV Tizen <code>0.7.2</code> (thuần ES5)</strong>: đạt <code>check_es5.mjs</code> 12/12 tệp, đồng bộ nút Thông báo dưới Thư viện, bố cục Mẫu Thư Viện / Mẫu Extension kèm công tắc Cũ/Mới và icon Phương án A.</li>
+        <li><strong>Ngôn ngữ &amp; đóng gói</strong>: dịch đủ 26 chuỗi mới cho 65 ngôn ngữ (66/66 tệp), nâng mã Android <code>versionCode</code> cơ sở <code>10066</code>; Windows phát hành 3 gói x64 (<code>Setup.exe</code>, portable <code>.zip</code>, <code>.appxbundle</code>; Win11 ARM64 chạy giả lập x64; không hỗ trợ Win7/x86/ARM32).</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Lỗi đã sửa</span><span class="badge">0.7.2</span></h3>
+      <ul>
+        <li><strong>Trình phát &amp; mạng</strong>: tự thử lại 1 lần sau <code>1,2 s</code> khi mở luồng qua proxy cục bộ; ẩn vòng quay và hiện nút <em>Thử lại / Đổi máy chủ</em> khi thất bại; định tuyến video MP4/WebM trực tiếp qua <strong>DNS-over-HTTPS</strong> (<code>/yh_seg</code>); bổ sung nền tảng cầu proxy HTTP/2 (<code>/yh_h2</code>, nối vào trình phát ở 0.7.3).</li>
+        <li><strong>Issue #3</strong>: bắt <code>TypeError</code> khi Android khôi phục màn <code>/mangaHome</code> thiếu dữ liệu, mở rộng giải mã <code>data:base64</code> sang Mini Player / Short Video / Booru / Downloader, tự thử lại khi <em>Cập nhật tất cả</em> gặp timeout (tối đa 2 lần).</li>
+        <li><strong>Nhật ký 12–14/12 (L1–L6)</strong>: giảm khựng UI ở <code>/animePlayerView</code> &amp; sao lưu, tính thống kê huy hiệu thư viện trên isolate, lọc đúng mức thiếu bộ nhớ <code>onTrimMemory</code>, gộp kho chết / Suwayomi sai định dạng về 1 dòng/phiên, nhớ vBook mã hóa 1 lần và bỏ spam log 404 icon tiện ích.</li>
+        <li><strong>Rà soát mã &amp; hộp danh sách chương</strong>: giữ thanh điều hướng khi mở Thông báo ở Old/Shiori, tải bất đồng bộ hàng Lịch sử, làm mới đánh dấu/đã đọc trong hộp danh sách chương cùng phiên.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Đã biết: trên Windows, nguồn phim tự chuyển qua Tor (ví dụ RoPhim) có thể báo &quot;Danh sách video trống&quot; – đang điều tra cho 0.7.3; gói Windows <code>.appxbundle</code> cần chạy <code>Install-YomiHub.bat</code> quyền quản trị để cài chứng chỉ gốc; cầu HTTP/2 <code>/yh_h2</code> chưa nối tự động vào trình phát (dự kiến 0.7.3); đánh dấu chương đang đọc trong hộp danh sách chương cập nhật biểu tượng thanh trên cùng khi mở lại chương; Windows ARM64 chưa có bản gốc. Đầy đủ: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">trang phát hành v0.7.2</a>.</p>
+  <h2 id="moi-071">Có gì mới trong 0.7.1 <small>· 13/12/2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.1</span></h3>

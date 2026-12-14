@@ -70,8 +70,31 @@
 
 
 <!-- Page content -->
-<main class="wrap"><p class="shelf-note">Version 0.7.1: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.1">release notes</a> · <a href="download.html">download</a>. Items from 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
-    <h2 id="moi">What’s new in 0.7.1 <small>· December 13, 2026</small></h2>
+<main class="wrap"><p class="shelf-note">Version 0.7.2: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">release notes</a> · <a href="download.html">download</a>. Items from 0.7.1, 0.7.0, 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
+        <h2 id="moi">What’s new in 0.7.2 <small>· December 14, 2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.2</span></h3>
+      <ul>
+        <li><strong>Central Notification Bell</strong>: placed right below <em>Library</em> on the vertical rail and right after <em>Library</em> on mobile bottom navigation; routes <code>botToast</code>, <code>yhToastText</code>, and <code>SnackBar</code> into <code>YhNotificationCenter</code> (up to 300 items / 7 days, 30s deduplication, sensitive-data redaction, original actions) so notices no longer cover videos or reading content.</li>
+        <li><strong>New &quot;Library Template&quot; &amp; &quot;Extension Template&quot; Layouts</strong>: enabled by default across all 3 UI styles (Old / Shiori / New) with an Appearance toggle to revert anytime; per-library horizontal History strips; Popular &amp; Latest rows on extensions with TV D-pad support.</li>
+        <li><strong>Option A App Logo (96 assets)</strong>: gradient adaptive background + borderless badge foreground on Android 8+; <strong>92%</strong> transparent-background badge across Android 6/7 legacy, Splash, Android TV banner, Tizen <code>117×117</code>, and Windows <code>.ico</code> / AppX tiles.</li>
+        <li><strong>Samsung TV Tizen <code>0.7.2</code> (pure ES5)</strong>: passes <code>check_es5.mjs</code> 12/12, adds Notification bell below Library, Library/Extension templates + Classic/New toggle, and Option A icon.</li>
+        <li><strong>Localization &amp; Packaging</strong>: 26 new strings translated for all 65 non-English locales (66/66 files), Android base <code>versionCode</code> <code>10066</code>; Windows x64 <code>Setup.exe</code>, portable <code>.zip</code>, and <code>.appxbundle</code> (Win11 ARM64 uses x64 emulation; Win7/x86/ARM32 unsupported).</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Fixes</span><span class="badge">0.7.2</span></h3>
+      <ul>
+        <li><strong>Player &amp; Networking</strong>: automatic 1.2s single retry on initial local-proxy open failures, hiding the spinner and showing <em>Retry / Switch server</em> on failure; routes direct MP4/WebM streams over <strong>DNS-over-HTTPS</strong> (<code>/yh_seg</code>); adds local HTTP/2 proxy groundwork (<code>/yh_h2</code>, player wiring planned for 0.7.3).</li>
+        <li><strong>Issue #3</strong>: catches <code>TypeError</code> on Android process-restored <code>/mangaHome</code> routes, extends <code>data:base64</code> HLS cleanup to Mini Player / Short Video / Booru / Downloader, and retries timed-out extensions up to 2 times in <em>Update all</em>.</li>
+        <li><strong>Dec 12–14 Activity Logs (L1–L6)</strong>: moves auxiliary player/backup persistence off the UI thread, computes library badge stats via isolate, filters non-critical <code>onTrimMemory</code> levels, collapses dead/invalid repos to 1 summary line/session, warns once per encrypted vBook, and suppresses 404 icon log spam.</li>
+        <li><strong>Code Review &amp; Chapter List</strong>: preserves navigation bars on Notifications in Classic/Shiori, loads Library History strip asynchronously, and reflects same-session bookmark/read changes in the reader chapter list dialog.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Known issues: on Windows, video sources auto-routed through Tor (e.g. RoPhim) may show &quot;Empty video list&quot; – under investigation for 0.7.3; Windows <code>.appxbundle</code> requires running <code>Install-YomiHub.bat</code> as Administrator for the root certificate; <code>/yh_h2</code> is not yet wired into the player (planned for 0.7.3); bookmarking the current chapter in the dialog updates the top-bar icon when reopened; no native Windows ARM64 build. Full details: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">v0.7.2 release page</a>.</p>
+  <h2 id="moi-071">What’s new in 0.7.1 <small>· December 13, 2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.1</span></h3>
