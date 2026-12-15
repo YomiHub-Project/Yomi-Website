@@ -70,8 +70,31 @@
 
 
 <!-- Page content -->
-<main class="wrap"><p class="shelf-note">Version 0.7.2: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">release notes</a> · <a href="download.html">download</a>. Items from 0.7.1, 0.7.0, 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
-        <h2 id="moi">What’s new in 0.7.2 <small>· December 14, 2026</small></h2>
+<main class="wrap"><p class="shelf-note">Version 0.7.3: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.3">release notes</a> · <a href="download.html">download</a>. Items from 0.7.2, 0.7.1, 0.7.0, 0.6.9, 0.6.7 and 0.6.4 below are earlier versions.</p>
+        <h2 id="moi">What’s new in 0.7.3 <small>· December 15, 2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.3</span></h3>
+      <ul>
+        <li><strong>HTTP/2 bridge <code>/yh_h2</code> wired into the player</strong>: HTTP/2-only streams (e.g. <code>streamc.xyz</code>, 403 over HTTP/1.1) now play through the local bridge; certificate checks are skipped only for allow-listed hosts.</li>
+        <li><strong>Extension filters</strong>: nested Sort/Select/Text/sub-groups from Mihon/Aniyomi/Kotatsu are shown (choices as checkboxes, Text stays a text field); new 10-section filter sheet with an old/new switch.</li>
+        <li><strong>Cleaner Library</strong>: removed the duplicate "Filter" pill at the top of the Library template – use the filter icon in the top bar (turns yellow while filtering).</li>
+        <li><strong>Samsung TV Tizen <code>0.7.3</code></strong> (ES5 12/12) with a <em>Default video quality</em> setting; YumiHub Android TV hides more Comic/Novel/Play Books/Booru entry points.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Fixes</span><span class="badge">0.7.3</span></h3>
+      <ul>
+        <li><strong>Reader crash loop</strong> on chapters with zero pages (<code>RangeError</code> / <code>Invalid argument(s): 0</code> / <code>Null check</code> in the 14/12 log): now shows "No pages" and logs one line.</li>
+        <li><strong>Windows – JavaScript sources over Tor (e.g. RoPhim)</strong> no longer hit <code>Stack Overflow</code> → "empty video list" (non-recursive QuickJS polling).</li>
+        <li><strong>Player &amp; reader</strong>: periodic position saves use async database writes; empty chapters no longer jump to the next chapter; double-page mode no longer saves wrong progress; recommendations only accept AniList matches above a title-similarity threshold.</li>
+        <li><strong>Backup &amp; cloud</strong>: browser-history/VPN switches honoured, merge restore keeps local category display, cloud retention for WebDAV, Rclone, MediaFire, Telegram; fixed browser history not being saved after creating a backup.</li>
+        <li><strong>Quieter logs</strong>: dead repos once a day, low-memory only on real pressure, one-line source errors.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Known: Windows 7, x86 and ARM32 are not supported (Flutter); Windows ARM64 not tested on real hardware; the Samsung TV <code>.wgt</code> installs only on TVs whose DUID is in the certificate.</p>
+        <h2 id="moi-072">What’s new in 0.7.2 <small>· December 14, 2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Improvements &amp; new features</span><span class="badge">0.7.2</span></h3>

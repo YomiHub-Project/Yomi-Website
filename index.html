@@ -14,7 +14,7 @@
 <script src="assets/yomi.js"></script>
 <!-- yomi:head:end -->
 <title>YomiHub – Đọc truyện, xem phim, đọc tiểu thuyết &amp; Tủ Sách Cá Nhân</title>
-<meta name="description" content="YomiHub 0.7.2: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
+<meta name="description" content="YomiHub 0.7.3: ứng dụng mã nguồn mở gom mọi thứ để đọc và xem vào một nơi: truyện tranh, phim &amp; anime, tiểu thuyết, Google Play Sách, Booru và Tủ Sách Cá Nhân – chạy trên Android (6.0+), Android TV (YumiHub Android TV), Windows 10/11 x64 và bản xem trước Samsung TV (Tizen 3.0+).">
 <meta property="og:title" content="YomiHub">
 <meta property="og:description" content="Đọc truyện tranh, xem phim &amp; anime, đọc tiểu thuyết và quản lý Tủ Sách Cá Nhân – Android, Android TV, Windows.">
 <meta property="og:image" content="https://yomihub-project.github.io/Yomi-Website/assets/icon-512.png">
@@ -70,8 +70,31 @@
 
 
 
-<main class="wrap"><p class="shelf-note">Bản 0.7.2: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.2">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.7.1, 0.7.0, 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
-        <h2 id="moi">Có gì mới trong 0.7.2 <small>· 14/12/2026</small></h2>
+<main class="wrap"><p class="shelf-note">Bản 0.7.3: <a href="https://github.com/YomiHub-Project/YomiHub-Project/releases/tag/v0.7.3">ghi chú phát hành</a> · <a href="download.html">tải về</a>. Các mục 0.7.2, 0.7.1, 0.7.0, 0.6.9, 0.6.7 và 0.6.4 bên dưới là lịch sử phiên bản trước.</p>
+        <h2 id="moi">Có gì mới trong 0.7.3 <small>· 15/12/2026</small></h2>
+  <div class="whatsnew-grid">
+    <div class="card new">
+      <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.3</span></h3>
+      <ul>
+        <li><strong>Cầu HTTP/2 <code>/yh_h2</code> nối vào trình phát</strong>: luồng chỉ nhận HTTP/2 (ví dụ <code>streamc.xyz</code>, trả 403 với HTTP/1.1) tự phát qua cầu cục bộ; chỉ bỏ kiểm chứng chỉ với máy chủ trong danh sách cho phép.</li>
+        <li><strong>Bộ lọc tiện ích</strong>: mục lồng trong nhóm (Sắp xếp, Chọn, Văn bản, nhóm con) của Mihon/Aniyomi/Kotatsu hiện đủ – lựa chọn dạng ô chọn, ô Văn bản giữ dạng nhập chữ; bộ lọc mới 10 nhóm kèm công tắc Cũ/Mới.</li>
+        <li><strong>Thư viện gọn hơn</strong>: bỏ nút "Bộ lọc" ở đầu Mẫu Thư Viện – dùng biểu tượng lọc trên thanh trên cùng (chuyển vàng khi đang lọc).</li>
+        <li><strong>Samsung TV Tizen <code>0.7.3</code></strong> (ES5 12/12) với chọn <em>Chất lượng video mặc định</em>; YumiHub Android TV ẩn thêm các đường vào Truyện tranh, Tiểu thuyết, Play Books, Booru.</li>
+      </ul>
+    </div>
+    <div class="card fix">
+      <h3><span>🐛 Lỗi đã sửa</span><span class="badge">0.7.3</span></h3>
+      <ul>
+        <li><strong>Trình đọc văng lặp</strong> khi chương không có trang nào (<code>RangeError</code> / <code>Invalid argument(s): 0</code> / <code>Null check</code> trong nhật ký 14/12): nay hiện khung "Không có trang" và ghi 1 dòng nhật ký.</li>
+        <li><strong>Windows – tiện ích JavaScript qua Tor (ví dụ RoPhim)</strong> không còn <code>Stack Overflow</code> → "Danh sách video trống" (bộ đếm giờ QuickJS không đệ quy).</li>
+        <li><strong>Trình phát &amp; trình đọc</strong>: lưu vị trí xem định kỳ bằng ghi cơ sở dữ liệu bất đồng bộ; chương rỗng không tự nhảy chương kế; chế độ hai trang không lưu nhầm tiến độ; Đề Xuất chỉ nhận kết quả AniList vượt ngưỡng khớp tên.</li>
+        <li><strong>Sao lưu &amp; đám mây</strong>: tôn trọng công tắc lịch sử web/VPN, khôi phục gộp giữ cách hiển thị danh mục, xoá bản cũ theo số bản đã đặt (WebDAV, Rclone, MediaFire, Telegram); sửa lịch sử trình duyệt không ghi được sau khi tạo bản sao lưu.</li>
+        <li><strong>Nhật ký gọn hơn</strong>: kho tiện ích đã chết chỉ 1 dòng/ngày, "thiếu bộ nhớ" chỉ ghi khi thật sự thiếu, lỗi nguồn còn 1 dòng hướng dẫn.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="shelf-note">Đã biết: Windows 7, x86 và ARM 32-bit không hỗ trợ (Flutter); Windows ARM64 chưa kiểm trên máy thật; gói Samsung TV <code>.wgt</code> chỉ cài được trên TV có DUID trong chứng chỉ.</p>
+        <h2 id="moi-072">Có gì mới trong 0.7.2 <small>· 14/12/2026</small></h2>
   <div class="whatsnew-grid">
     <div class="card new">
       <h3><span>✨ Cải tiến &amp; tính năng mới</span><span class="badge">0.7.2</span></h3>
