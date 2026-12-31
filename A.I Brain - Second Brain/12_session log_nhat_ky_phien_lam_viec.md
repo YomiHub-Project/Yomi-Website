@@ -4,6 +4,14 @@
 
 ---
 
+## 2027-01-01 · Claude (Claude Code, máy chủ dự án) · Gói TV của YomiHub 0.7.6 đổi tên
+
+**Yêu cầu của chủ dự án**: cập nhật Release mới với tên TV đúng là YomiHub.
+
+**Đã làm**: `download.html`, `en/download.html`: liên kết, dung lượng, SHA-256 của ba APK Android TV và gói Samsung TV sang tệp `YomiHub-*`; tên hiển thị YumiHub đổi thành YomiHub ở các trang VI/EN. Giữ `YumiHub-SamsungTV-0.6.9.wgt` trong trang hướng dẫn vì đó là tên tệp thật của bản cũ.
+
+**Còn dở**: chưa cập nhật các trang WordPress.
+
 ## 2026-12-11 · Claude (Claude Code, máy chủ dự án) · YomiHub 0.7.0 trên website
 
 **Yêu cầu của chủ dự án**: phát hành YomiHub 0.7.0 theo quy trình 03, gồm link và SHA trên Yomi-Website.
